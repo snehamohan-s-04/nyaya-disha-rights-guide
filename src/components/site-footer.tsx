@@ -2,6 +2,7 @@ import { Link } from "@tanstack/react-router";
 import { ExternalLink, Scale } from "lucide-react";
 import { helplines, officialResources, topics } from "@/data/content";
 import { useLanguage } from "@/lib/i18n";
+import { OfficialResourceLink } from "@/components/official-resource-link";
 
 const footerTopicIds = [
   "cyber",
@@ -118,19 +119,19 @@ export function SiteFooter() {
             </h2>
             <ul className="mt-4 space-y-2.5 text-sm">
               {officialResources.map((resource) => (
-                <li key={resource.url}>
-                  <a
-                    href={resource.url}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="inline-flex items-start gap-1.5 text-primary-foreground/80 transition-colors hover:text-gold"
+                <li key={resource.name.en}>
+                  <OfficialResourceLink
+                    destination={resource}
+                    className={resource.url
+                      ? "inline-flex items-start gap-1.5 text-primary-foreground/80 transition-colors hover:text-gold"
+                      : "flex flex-col items-start gap-1 text-primary-foreground/80 [&>span:last-child]:text-primary-foreground/70"}
                   >
                     {bi(resource.name)}
-                    <ExternalLink
+                    {resource.url && <ExternalLink
                       className="mt-0.5 h-3.5 w-3.5 shrink-0"
                       aria-hidden="true"
-                    />
-                  </a>
+                    />}
+                  </OfficialResourceLink>
                 </li>
               ))}
             </ul>

@@ -1,6 +1,7 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { ExternalLink, PhoneCall } from "lucide-react";
 import { helpSteps } from "@/data/content";
+import { verifiedResources } from "@/data/official-resource-links";
 import { useLanguage } from "@/lib/i18n";
 
 export const Route = createFileRoute("/legal-help")({
@@ -74,7 +75,7 @@ function LegalHelp() {
               {t("help.aidText")}
             </p>
             <a
-              href="https://nalsa.gov.in"
+              href={verifiedResources.aid.url}
               target="_blank"
               rel="noopener noreferrer"
               className="mt-6 inline-flex items-center gap-2 rounded-md bg-primary px-6 py-3 text-base font-bold text-primary-foreground transition-colors hover:bg-primary/90"

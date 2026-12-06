@@ -1,3 +1,4 @@
+import { verifiedResources, reviewResources, type ResourceDestination } from "@/data/official-resource-links";
 import type { Bilingual } from "@/lib/i18n";
 
 /*
@@ -716,6 +717,7 @@ export interface Helpline {
   what: Bilingual;
   when: Bilingual;
   website?: string;
+  websiteReview?: Bilingual;
   emergency?: boolean;
 }
 
@@ -731,7 +733,7 @@ export const helplines: Helpline[] = [
       en: "Any life-threatening emergency — crime in progress, fire, serious injury.",
       kn: "ಜೀವಕ್ಕೆ ಅಪಾಯವಿರುವ ಯಾವುದೇ ತುರ್ತು ಪರಿಸ್ಥಿತಿ — ನಡೆಯುತ್ತಿರುವ ಅಪರಾಧ, ಬೆಂಕಿ, ಗಂಭೀರ ಗಾಯ.",
     },
-    website: "https://112.gov.in",
+    websiteReview: reviewResources.emergency.review,
     emergency: true,
   },
   {
@@ -745,7 +747,7 @@ export const helplines: Helpline[] = [
       en: "OTP fraud, UPI fraud, fake calls or messages, online shopping fraud — call within the first hour.",
       kn: "OTP ವಂಚನೆ, UPI ವಂಚನೆ, ನಕಲಿ ಕರೆ ಅಥವಾ ಸಂದೇಶಗಳು, ಆನ್‌ಲೈನ್ ಶಾಪಿಂಗ್ ವಂಚನೆ — ಮೊದಲ ಒಂದು ಗಂಟೆಯಲ್ಲಿ ಕರೆ ಮಾಡಿ.",
     },
-    website: "https://cybercrime.gov.in",
+    websiteReview: reviewResources.cyber.review,
   },
   {
     number: "181",
@@ -758,7 +760,7 @@ export const helplines: Helpline[] = [
       en: "Harassment, domestic violence, or when a woman needs guidance or shelter.",
       kn: "ಕಿರುಕುಳ, ಗೃಹ ಹಿಂಸೆ, ಅಥವಾ ಮಹಿಳೆಗೆ ಮಾರ್ಗದರ್ಶನ ಅಥವಾ ವಸತಿ ಬೇಕಾದಾಗ.",
     },
-    website: "https://wcd.gov.in",
+    website: verifiedResources.womenHelp.url,
   },
   {
     number: "1098",
@@ -771,7 +773,7 @@ export const helplines: Helpline[] = [
       en: "Child labour, abuse, a missing child, or any child in distress.",
       kn: "ಬಾಲಕಾರ್ಮಿಕ, ನಿಂದನೆ, ಕಳೆದುಹೋದ ಮಗು, ಅಥವಾ ಸಂಕಷ್ಟದಲ್ಲಿರುವ ಯಾವುದೇ ಮಗು.",
     },
-    website: "https://wcd.gov.in",
+    website: verifiedResources.childHelp.url,
   },
   {
     number: "15100",
@@ -784,7 +786,7 @@ export const helplines: Helpline[] = [
       en: "When you need a lawyer or legal advice but cannot afford it.",
       kn: "ವಕೀಲರು ಅಥವಾ ಕಾನೂನು ಸಲಹೆ ಬೇಕಾದರೂ ಖರ್ಚು ವಹಿಸಲಾಗದಿದ್ದಾಗ.",
     },
-    website: "https://nalsa.gov.in",
+    website: verifiedResources.aid.url,
   },
   {
     number: "1915",
@@ -797,35 +799,34 @@ export const helplines: Helpline[] = [
       en: "Defective products, poor service, overcharging or misleading advertisements.",
       kn: "ಕೆಟ್ಟ ಸಾಮಗ್ರಿ, ಅಸಮರ್ಪಕ ಸೇವೆ, ಅತಿ ದರ ಅಥವಾ ಭ್ರಮೆಗೊಳಿಸುವ ಜಾಹೀರಾತುಗಳು.",
     },
-    website: "https://consumerhelpline.gov.in",
+    website: verifiedResources.consumerHelp.url,
   },
 ];
 
-export interface OfficialResource {
+export type OfficialResource = ResourceDestination & {
   name: Bilingual;
   desc: Bilingual;
-  url: string;
-}
+};
 
 export const officialResources: OfficialResource[] = [
   {
     name: { en: "National Legal Services Authority (NALSA)", kn: "ರಾಷ್ಟ್ರೀಯ ಕಾನೂನು ಸೇವಾ ಪ್ರಾಧಿಕಾರ (NALSA)" },
     desc: { en: "Free legal aid schemes and your legal services authority.", kn: "ಉಚಿತ ಕಾನೂನು ಸಹಾಯ ಯೋಜನೆಗಳು ಮತ್ತು ನಿಮ್ಮ ಕಾನೂನು ಸೇವಾ ಪ್ರಾಧಿಕಾರ." },
-    url: "https://nalsa.gov.in",
+    url: verifiedResources.aid.url,
   },
   {
     name: { en: "National Cyber Crime Reporting Portal", kn: "ರಾಷ್ಟ್ರೀಯ ಸೈಬರ್ ಅಪರಾಧ ವರದಿ ಪೋರ್ಟಲ್" },
     desc: { en: "Report cybercrime and online financial fraud.", kn: "ಸೈಬರ್ ಅಪರಾಧ ಮತ್ತು ಆನ್‌ಲೈನ್ ಆರ್ಥಿಕ ವಂಚನೆ ದೂರು ನೀಡಿ." },
-    url: "https://cybercrime.gov.in",
+    review: reviewResources.cyber.review,
   },
   {
     name: { en: "National Consumer Helpline", kn: "ರಾಷ್ಟ್ರೀಯ ಗ್ರಾಹಕ ಸಹಾಯವಾಣಿ" },
     desc: { en: "Consumer complaints and guidance.", kn: "ಗ್ರಾಹಕ ದೂರುಗಳು ಮತ್ತು ಮಾರ್ಗದರ್ಶನ." },
-    url: "https://consumerhelpline.gov.in",
+    url: verifiedResources.consumerHelp.url,
   },
   {
-    name: { en: "India.gov.in — National Portal of India", kn: "India.gov.in — ಭಾರತದ ರಾಷ್ಟ್ರೀಯ ಪೋರ್ಟಲ್" },
-    desc: { en: "The entry point to all government services and information.", kn: "ಎಲ್ಲಾ ಸರ್ಕಾರಿ ಸೇವೆಗಳು ಮತ್ತು ಮಾಹಿತಿಗೆ ಪ್ರವೇಶ ದ್ವಾರ." },
-    url: "https://india.gov.in",
+    name: reviewResources.indiaCode.title,
+    desc: { en: "Official catalogue of Indian legislation; website access needs review.", kn: "ಭಾರತೀಯ ಕಾನೂನುಗಳ ಅಧಿಕೃತ ಪಟ್ಟಿಕೆ; ಜಾಲತಾಣದ ಪ್ರವೇಶ ಪರಿಶೀಲನೆ ಅಗತ್ಯ." },
+    review: reviewResources.indiaCode.review,
   },
 ];

@@ -2,6 +2,7 @@ import { createFileRoute, Link } from "@tanstack/react-router";
 import { ExternalLink, Info, PhoneCall } from "lucide-react";
 import { helplines, officialResources } from "@/data/content";
 import { useLanguage } from "@/lib/i18n";
+import { OfficialResourceLink } from "@/components/official-resource-link";
 
 export const Route = createFileRoute("/helplines")({
   head: () => ({
@@ -108,6 +109,9 @@ function Helplines() {
                   <ExternalLink className="h-3.5 w-3.5" aria-hidden="true" />
                 </a>
               )}
+              {line.websiteReview && (
+                <p className="mt-4 text-sm text-muted-foreground">{bi(line.websiteReview)}</p>
+              )}
             </article>
           ))}
         </div>
@@ -124,25 +128,23 @@ function Helplines() {
           </div>
           <div className="mt-10 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
             {officialResources.map((resource) => (
-              <a
-                key={resource.url}
-                href={resource.url}
-                target="_blank"
-                rel="noopener noreferrer"
+              <OfficialResourceLink
+                key={resource.name.en}
+                destination={resource}
                 className="group flex flex-col rounded-lg border border-border bg-card p-5 transition-all hover:-translate-y-0.5 hover:border-primary/40 hover:shadow-md"
               >
-                <ExternalLink
+                {resource.url && <ExternalLink
                   className="h-5 w-5 text-primary"
                   aria-hidden="true"
-                />
+                />}
                 <h3 className="mt-3 font-bold leading-snug">{bi(resource.name)}</h3>
                 <p className="mt-2 flex-1 text-sm leading-relaxed text-muted-foreground">
                   {bi(resource.desc)}
                 </p>
-                <span className="mt-3 text-sm font-semibold text-primary underline-offset-4 group-hover:underline">
+                {resource.url && <span className="mt-3 text-sm font-semibold text-primary underline-offset-4 group-hover:underline">
                   {t("helpline.visit")}
-                </span>
-              </a>
+                </span>}
+              </OfficialResourceLink>
             ))}
           </div>
           <div className="mt-12 rounded-lg border border-border bg-card p-6 text-center">

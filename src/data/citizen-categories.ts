@@ -1,5 +1,6 @@
 import { topics, type Topic } from "@/data/content";
 import type { Bilingual } from "@/lib/i18n";
+import { verifiedResources, reviewResources, type AuditedResource } from "@/data/official-resource-links";
 
 export interface CitizenCategory {
   id: string;
@@ -9,10 +10,7 @@ export interface CitizenCategory {
   topicIds: string[];
 }
 
-export interface OfficialGuideResource {
-  title: Bilingual;
-  url: string;
-}
+export type OfficialGuideResource = AuditedResource;
 
 export interface TopicGuideDetails {
   law: Bilingual;
@@ -193,101 +191,96 @@ export const citizenCategories: CitizenCategory[] = [
   },
 ];
 
-const resource = (title: string, url: string): OfficialGuideResource => ({
-  title: { en: title, kn: title },
-  url,
-});
-
 export const topicGuideDetails: Record<string, TopicGuideDetails> = {
   constitutional: {
     law: { en: "Constitution of India, including Fundamental Rights", kn: "ಮೂಲಭೂತ ಹಕ್ಕುಗಳನ್ನು ಒಳಗೊಂಡ ಭಾರತದ ಸಂವಿಧಾನ" },
     purpose: { en: "Fundamental Rights set limits on public power and protect equality, liberty and access to constitutional remedies. The exact right depends on the facts and the provision involved.", kn: "ಮೂಲಭೂತ ಹಕ್ಕುಗಳು ಸಾರ್ವಜನಿಕ ಅಧಿಕಾರಕ್ಕೆ ಮಿತಿ ವಿಧಿಸಿ ಸಮಾನತೆ, ಸ್ವಾತಂತ್ರ್ಯ ಮತ್ತು ಸಂವಿಧಾನಾತ್ಮಕ ಪರಿಹಾರಗಳ ಪ್ರವೇಶವನ್ನು ರಕ್ಷಿಸುತ್ತವೆ. ನಿಖರ ಹಕ್ಕು ಪರಿಸ್ಥಿತಿ ಮತ್ತು ಸಂಬಂಧಿತ ವಿಧಿಯನ್ನು ಅವಲಂಬಿಸುತ್ತದೆ." },
     situations: [{ en: "A resident believes a public office treated them differently. They can keep the decision and relevant correspondence, ask the office for its reason, and seek advice about the appropriate complaint or court process.", kn: "ಸಾರ್ವಜನಿಕ ಕಚೇರಿ ತಮ್ಮನ್ನು ವಿಭಿನ್ನವಾಗಿ ನಡೆಸಿಕೊಂಡಿದೆ ಎಂದು ನಿವಾಸಿಗೆ ಅನಿಸಿದರೆ, ನಿರ್ಧಾರ ಮತ್ತು ಸಂಬಂಧಿತ ಪತ್ರವ್ಯವಹಾರವನ್ನು ಉಳಿಸಿ, ಕಾರಣ ಕೇಳಿ, ಸೂಕ್ತ ದೂರು ಅಥವಾ ನ್ಯಾಯಾಲಯದ ಪ್ರಕ್ರಿಯೆಯ ಬಗ್ಗೆ ಸಲಹೆ ಪಡೆಯಬಹುದು." }],
-    resources: [resource("Constitution of India — India Code", "https://www.indiacode.nic.in/handle/123456789/15240?lang=en&locale=en")],
+    resources: [verifiedResources.constitution],
   },
   cyber: {
     law: { en: "Information Technology Act, 2000; reporting through the National Cyber Crime Reporting Portal", kn: "ಮಾಹಿತಿ ತಂತ್ರಜ್ಞಾನ ಕಾಯ್ದೆ, 2000; ರಾಷ್ಟ್ರೀಯ ಸೈಬರ್ ಅಪರಾಧ ವರದಿ ಪೋರ್ಟಲ್ ಮೂಲಕ ದೂರು" },
     purpose: { en: "Indian law addresses specified offences involving computers and electronic communications. The facts determine which law and reporting route apply.", kn: "ಕಂಪ್ಯೂಟರ್ ಮತ್ತು ಎಲೆಕ್ಟ್ರಾನಿಕ್ ಸಂವಹನಕ್ಕೆ ಸಂಬಂಧಿಸಿದ ನಿರ್ದಿಷ್ಟ ಅಪರಾಧಗಳನ್ನು ಭಾರತೀಯ ಕಾನೂನು ಒಳಗೊಂಡಿದೆ. ಯಾವ ಕಾನೂನು ಮತ್ತು ದೂರು ಮಾರ್ಗ ಅನ್ವಯಿಸುತ್ತದೆ ಎಂಬುದು ಪರಿಸ್ಥಿತಿಯನ್ನು ಅವಲಂಬಿಸುತ್ತದೆ." },
     situations: [{ en: "A person notices an unauthorised payment. They should contact their bank or payment provider promptly, preserve transaction records, and use the official cybercrime reporting channels.", kn: "ಅನುಮತಿಯಿಲ್ಲದ ಪಾವತಿ ಕಂಡುಬಂದರೆ, ಬ್ಯಾಂಕ್ ಅಥವಾ ಪಾವತಿ ಸೇವಾ ಸಂಸ್ಥೆಯನ್ನು ತಕ್ಷಣ ಸಂಪರ್ಕಿಸಿ, ವಹಿವಾಟಿನ ದಾಖಲೆಗಳನ್ನು ಉಳಿಸಿ, ಅಧಿಕೃತ ಸೈಬರ್ ಅಪರಾಧ ದೂರು ಮಾರ್ಗಗಳನ್ನು ಬಳಸಿ." }],
-    resources: [resource("Information Technology Act — India Code", "https://www.indiacode.nic.in/handle/123456789/1999"), resource("National Cyber Crime Reporting Portal", "https://cybercrime.gov.in")],
+    resources: [verifiedResources.it, reviewResources.cyber],
   },
   consumer: {
     law: { en: "Consumer Protection Act, 2019", kn: "ಗ್ರಾಹಕ ಸಂರಕ್ಷಣಾ ಕಾಯ್ದೆ, 2019" },
     purpose: { en: "The Act provides a framework for consumer protection and resolving consumer disputes. The suitable process depends on the product, service and facts.", kn: "ಗ್ರಾಹಕರ ರಕ್ಷಣೆ ಮತ್ತು ಗ್ರಾಹಕ ವಿವಾದ ಪರಿಹಾರಕ್ಕೆ ಕಾಯ್ದೆ ಚೌಕಟ್ಟು ಒದಗಿಸುತ್ತದೆ. ಸೂಕ್ತ ಪ್ರಕ್ರಿಯೆ ಉತ್ಪನ್ನ, ಸೇವೆ ಮತ್ತು ಪರಿಸ್ಥಿತಿಯನ್ನು ಅವಲಂಬಿಸುತ್ತದೆ." },
     situations: [{ en: "A customer receives a product that does not match the order. They can keep the invoice and order details, contact the seller in writing, and seek guidance from the National Consumer Helpline.", kn: "ಆದೇಶಕ್ಕೆ ಹೊಂದದ ಉತ್ಪನ್ನ ಬಂದರೆ, ಗ್ರಾಹಕರು ಬಿಲ್ ಮತ್ತು ಆದೇಶದ ವಿವರ ಉಳಿಸಿ, ಮಾರಾಟಗಾರರನ್ನು ಬರಹದಲ್ಲಿ ಸಂಪರ್ಕಿಸಿ, ರಾಷ್ಟ್ರೀಯ ಗ್ರಾಹಕ ಸಹಾಯವಾಣಿಯಿಂದ ಮಾರ್ಗದರ್ಶನ ಪಡೆಯಬಹುದು." }],
-    resources: [resource("Consumer Protection Act — India Code", "https://www.indiacode.nic.in/handle/123456789/15256?locale=en"), resource("National Consumer Helpline", "https://consumerhelpline.gov.in/public/about")],
+    resources: [verifiedResources.consumer, verifiedResources.consumerHelp],
   },
   women: {
     law: { en: "Workplace sexual-harassment protections and the Protection of Women from Domestic Violence Act, 2005", kn: "ಕಾರ್ಯಸ್ಥಳದ ಲೈಂಗಿಕ ಕಿರುಕುಳದ ರಕ್ಷಣೆ ಮತ್ತು ಮಹಿಳೆಯರ ಗೃಹ ಹಿಂಸೆಯಿಂದ ರಕ್ಷಣಾ ಕಾಯ್ದೆ, 2005" },
     purpose: { en: "Indian laws provide routes to address sexual harassment at work and domestic violence. Which route applies depends on where the conduct happened and the circumstances.", kn: "ಕಾರ್ಯಸ್ಥಳದ ಲೈಂಗಿಕ ಕಿರುಕುಳ ಮತ್ತು ಗೃಹ ಹಿಂಸೆಯನ್ನು ಎದುರಿಸಲು ಭಾರತೀಯ ಕಾನೂನುಗಳು ಮಾರ್ಗಗಳನ್ನು ಒದಗಿಸುತ್ತವೆ. ಯಾವ ಮಾರ್ಗ ಅನ್ವಯಿಸುತ್ತದೆ ಎಂಬುದು ಘಟನೆ ನಡೆದ ಸ್ಥಳ ಮತ್ತು ಪರಿಸ್ಥಿತಿಯನ್ನು ಅವಲಂಬಿಸುತ್ತದೆ." },
     situations: [{ en: "An employee experiences unwanted conduct at work. If safe, she can preserve relevant records and ask about the workplace Internal Committee or district Local Committee process; urgent safety concerns call for immediate support.", kn: "ಉದ್ಯೋಗಿಗೆ ಕೆಲಸದ ಸ್ಥಳದಲ್ಲಿ ಅನಗತ್ಯ ವರ್ತನೆ ಎದುರಾದರೆ, ಸುರಕ್ಷಿತವಾಗಿದ್ದಲ್ಲಿ ಸಂಬಂಧಿತ ದಾಖಲೆ ಉಳಿಸಿ, ಕಾರ್ಯಸ್ಥಳದ ಆಂತರಿಕ ಸಮಿತಿ ಅಥವಾ ಜಿಲ್ಲಾ ಸ್ಥಳೀಯ ಸಮಿತಿಯ ಪ್ರಕ್ರಿಯೆ ವಿಚಾರಿಸಬಹುದು; ತುರ್ತು ಸುರಕ್ಷತಾ ಸಮಸ್ಯೆಗೆ ತಕ್ಷಣದ ಬೆಂಬಲ ಪಡೆಯಬೇಕು." }],
-    resources: [resource("Workplace Sexual Harassment Act — India Code", "https://www.indiacode.nic.in/handle/123456789/2104"), resource("Domestic Violence Act — India Code", "https://www.indiacode.nic.in/handle/123456789/2021"), resource("NALSA legal aid", "https://nalsa.gov.in/legal-aid/")],
+    resources: [verifiedResources.posh, verifiedResources.dv, verifiedResources.social, verifiedResources.womenHelp, verifiedResources.aid],
   },
   students: {
     law: { en: "Right to Education Act, 2009 and UGC anti-ragging regulations for higher education", kn: "ಶಿಕ್ಷಣದ ಹಕ್ಕು ಕಾಯ್ದೆ, 2009 ಮತ್ತು ಉನ್ನತ ಶಿಕ್ಷಣದ UGC ರ್ಯಾಗಿಂಗ್ ವಿರೋಧಿ ನಿಯಮಗಳು" },
     purpose: { en: "Indian law provides for free and compulsory elementary education for children aged 6–14 and for measures against ragging in higher educational institutions.", kn: "6–14 ವರ್ಷದ ಮಕ್ಕಳಿಗೆ ಉಚಿತ ಮತ್ತು ಕಡ್ಡಾಯ ಪ್ರಾಥಮಿಕ ಶಿಕ್ಷಣ ಹಾಗೂ ಉನ್ನತ ಶಿಕ್ಷಣ ಸಂಸ್ಥೆಗಳಲ್ಲಿ ರ್ಯಾಗಿಂಗ್ ತಡೆ ಕ್ರಮಗಳನ್ನು ಭಾರತೀಯ ಕಾನೂನು ಒದಗಿಸುತ್ತದೆ." },
     situations: [{ en: "A student faces ragging in a college. They can approach the institution's anti-ragging committee and use the National Anti-Ragging Helpline or official complaint portal.", kn: "ಕಾಲೇಜಿನಲ್ಲಿ ವಿದ್ಯಾರ್ಥಿಗೆ ರ್ಯಾಗಿಂಗ್ ಎದುರಾದರೆ, ಸಂಸ್ಥೆಯ ರ್ಯಾಗಿಂಗ್ ವಿರೋಧಿ ಸಮಿತಿಯನ್ನು ಸಂಪರ್ಕಿಸಿ ರಾಷ್ಟ್ರೀಯ ರ್ಯಾಗಿಂಗ್ ವಿರೋಧಿ ಸಹಾಯವಾಣಿ ಅಥವಾ ಅಧಿಕೃತ ದೂರು ಪೋರ್ಟಲ್ ಬಳಸಿ." }],
-    resources: [resource("Right to Education Act — India Code", "https://www.indiacode.nic.in/handle/123456789/2086"), resource("National Anti-Ragging Portal", "https://www.antiragging.in/"), resource("UGC student regulations", "https://www.ugc.gov.in/regulations/UGC_Regulations_Student")],
+    resources: [verifiedResources.rte, verifiedResources.rteRules, verifiedResources.anti, verifiedResources.antiRules, reviewResources.cyber],
   },
   workplace: {
     law: { en: "Code on Wages, 2019 and applicable workplace laws; rules and implementation may vary", kn: "ವೇತನ ಸಂಹಿತೆ, 2019 ಮತ್ತು ಅನ್ವಯಿಸುವ ಕಾರ್ಯಸ್ಥಳದ ಕಾನೂನುಗಳು; ನಿಯಮಗಳು ಮತ್ತು ಅನುಷ್ಠಾನ ಬದಲಾಗಬಹುದು" },
     purpose: { en: "Indian workplace laws address matters such as wages, safety and discrimination. Applicable requirements can depend on the work, establishment, state and commencement notifications.", kn: "ವೇತನ, ಸುರಕ್ಷತೆ ಮತ್ತು ತಾರತಮ್ಯದಂತಹ ವಿಷಯಗಳನ್ನು ಭಾರತೀಯ ಕಾರ್ಯಸ್ಥಳದ ಕಾನೂನುಗಳು ಒಳಗೊಂಡಿವೆ. ಅನ್ವಯಿಸುವ ಅವಶ್ಯಕತೆಗಳು ಕೆಲಸ, ಸಂಸ್ಥೆ, ರಾಜ್ಯ ಮತ್ತು ಜಾರಿಗೆ ಸಂಬಂಧಿಸಿದ ಅಧಿಸೂಚನೆಗಳನ್ನು ಅವಲಂಬಿಸಬಹುದು." },
     situations: [{ en: "A worker believes wages are missing or incorrect. They can compare their payslip, attendance and payment records, raise the matter in writing, and ask the relevant labour department or adviser which rule applies.", kn: "ವೇತನ ಪಾವತಿಯಾಗಿಲ್ಲ ಅಥವಾ ತಪ್ಪಾಗಿದೆ ಎಂದು ಕಾರ್ಮಿಕರಿಗೆ ಅನಿಸಿದರೆ, ವೇತನಪಟ್ಟಿ, ಹಾಜರಾತಿ ಮತ್ತು ಪಾವತಿ ದಾಖಲೆಗಳನ್ನು ಹೋಲಿಸಿ, ಬರಹದಲ್ಲಿ ವಿಷಯ ತಿಳಿಸಿ, ಯಾವ ನಿಯಮ ಅನ್ವಯಿಸುತ್ತದೆ ಎಂದು ಸಂಬಂಧಿತ ಕಾರ್ಮಿಕ ಇಲಾಖೆಯನ್ನು ಅಥವಾ ಸಲಹೆಗಾರರನ್ನು ಕೇಳಬಹುದು." }],
-    resources: [resource("Code on Wages — India Code", "https://www.indiacode.nic.in/handle/123456789/15793"), resource("NALSA legal aid", "https://nalsa.gov.in/legal-aid/")],
+    resources: [verifiedResources.wages, verifiedResources.osh, verifiedResources.social, verifiedResources.compliance, verifiedResources.aid],
   },
   property: {
     law: { en: "Property and tenancy rules vary by state, type of property and personal-law context", kn: "ಆಸ್ತಿ ಮತ್ತು ಬಾಡಿಗೆ ನಿಯಮಗಳು ರಾಜ್ಯ, ಆಸ್ತಿಯ ವಿಧ ಮತ್ತು ವೈಯಕ್ತಿಕ ಕಾನೂನು ಸಂದರ್ಭದಂತೆ ಬದಲಾಗುತ್ತವೆ" },
     purpose: { en: "Written records and applicable local rules help clarify ownership, tenancy and inheritance questions. No single rule covers every property dispute.", kn: "ಬರಹದ ದಾಖಲೆಗಳು ಮತ್ತು ಅನ್ವಯಿಸುವ ಸ್ಥಳೀಯ ನಿಯಮಗಳು ಒಡೆತನ, ಬಾಡಿಗೆ ಮತ್ತು ಆನುವಂಶಿಕ ಪ್ರಶ್ನೆಗಳನ್ನು ಸ್ಪಷ್ಟಪಡಿಸುತ್ತವೆ. ಒಂದೇ ನಿಯಮ ಎಲ್ಲ ಆಸ್ತಿ ವಿವಾದಗಳಿಗೂ ಅನ್ವಯಿಸುವುದಿಲ್ಲ." },
     situations: [{ en: "A tenant is asked to leave unexpectedly. They can keep the rental agreement, receipts and notices, and seek local advice before taking action because state rules and the agreement matter.", kn: "ಬಾಡಿಗೆದಾರರನ್ನು ಅನಿರೀಕ್ಷಿತವಾಗಿ ಮನೆ ಖಾಲಿ ಮಾಡಲು ಕೇಳಿದರೆ, ಬಾಡಿಗೆ ಒಪ್ಪಂದ, ರಸೀದಿ ಮತ್ತು ನೋಟಿಸ್ ಉಳಿಸಿ, ಕ್ರಮ ಕೈಗೊಳ್ಳುವ ಮೊದಲು ಸ್ಥಳೀಯ ಸಲಹೆ ಪಡೆಯಬಹುದು; ರಾಜ್ಯದ ನಿಯಮ ಮತ್ತು ಒಪ್ಪಂದ ಮುಖ್ಯ." }],
-    resources: [resource("NALSA legal aid and local assistance", "https://nalsa.gov.in/legal-aid/"), resource("Hindu Succession Act — India Code (where applicable)", "https://www.indiacode.nic.in/handle/123456789/1713")],
+    resources: [verifiedResources.aid, verifiedResources.karnatakaAid, reviewResources.inheritance, reviewResources.land],
   },
   police: {
     law: { en: "Bharatiya Nagarik Suraksha Sanhita, 2023 and other applicable criminal laws", kn: "ಭಾರತೀಯ ನಾಗರಿಕ ಸುರಕ್ಷಾ ಸಂಹಿತೆ, 2023 ಮತ್ತು ಅನ್ವಯಿಸುವ ಇತರ ಅಪರಾಧ ಕಾನೂನುಗಳು" },
     purpose: { en: "The Sanhita sets out criminal procedure, including how information about offences is handled. The applicable process depends on the nature of the issue and current law.", kn: "ಅಪರಾಧಗಳ ಬಗ್ಗೆ ಮಾಹಿತಿ ನಿರ್ವಹಿಸುವ ವಿಧಾನ ಸೇರಿದಂತೆ ಅಪರಾಧ ಪ್ರಕ್ರಿಯೆಯನ್ನು ಸಂಹಿತೆ ನಿರ್ಧರಿಸುತ್ತದೆ. ಅನ್ವಯಿಸುವ ಪ್ರಕ್ರಿಯೆ ಸಮಸ್ಯೆಯ ಸ್ವರೂಪ ಮತ್ತು ಪ್ರಸ್ತುತ ಕಾನೂನನ್ನು ಅವಲಂಬಿಸುತ್ತದೆ." },
     situations: [{ en: "A person wants to report an incident. They can write down the basic facts, keep relevant records, approach the police, and request local legal assistance if they need help understanding the process.", kn: "ಘಟನೆಯನ್ನು ವರದಿ ಮಾಡಲು ಬಯಸುವವರು ಮೂಲ ಸಂಗತಿಗಳನ್ನು ಬರೆಯಿರಿ, ಸಂಬಂಧಿತ ದಾಖಲೆ ಉಳಿಸಿ, ಪೊಲೀಸರನ್ನು ಸಂಪರ್ಕಿಸಿ, ಪ್ರಕ್ರಿಯೆ ಅರ್ಥಮಾಡಿಕೊಳ್ಳಲು ಸ್ಥಳೀಯ ಕಾನೂನು ಸಹಾಯ ಪಡೆಯಬಹುದು." }],
-    resources: [resource("Bharatiya Nagarik Suraksha Sanhita — India Code", "https://www.indiacode.nic.in/handle/123456789/20099"), resource("NALSA legal aid", "https://nalsa.gov.in/legal-aid/")],
+    resources: [verifiedResources.bnss, verifiedResources.aid, reviewResources.fir],
   },
   traffic: {
     law: { en: "Motor Vehicles Act, 1988 and applicable state rules", kn: "ಮೋಟಾರು ವಾಹನಗಳ ಕಾಯ್ದೆ, 1988 ಮತ್ತು ಅನ್ವಯಿಸುವ ರಾಜ್ಯ ನಿಯಮಗಳು" },
     purpose: { en: "The Act covers motor-vehicle licensing, traffic control, insurance and claims. State rules and the facts of an incident can affect the next step.", kn: "ವಾಹನ ಪರವಾನಗಿ, ಸಂಚಾರ ನಿಯಂತ್ರಣ, ವಿಮೆ ಮತ್ತು ಹಕ್ಕುಹೇಳಿಕೆಗಳನ್ನು ಕಾಯ್ದೆ ಒಳಗೊಂಡಿದೆ. ರಾಜ್ಯದ ನಿಯಮಗಳು ಮತ್ತು ಘಟನೆಯ ಸಂಗತಿಗಳು ಮುಂದಿನ ಕ್ರಮದ ಮೇಲೆ ಪರಿಣಾಮ ಬೀರುತ್ತವೆ." },
     situations: [{ en: "A driver receives a challan they believe is incorrect. They can keep the notice and related documents, check the official transport or traffic portal for the listed process, and seek advice if needed.", kn: "ತಪ್ಪಾಗಿದೆ ಎಂದು ಅನಿಸುವ ದಂಡ ಪತ್ರ ಬಂದರೆ, ಪತ್ರ ಮತ್ತು ಸಂಬಂಧಿತ ದಾಖಲೆ ಉಳಿಸಿ, ಸೂಚಿಸಿರುವ ಪ್ರಕ್ರಿಯೆಗಾಗಿ ಅಧಿಕೃತ ಸಾರಿಗೆ ಅಥವಾ ಸಂಚಾರ ಪೋರ್ಟಲ್ ಪರಿಶೀಲಿಸಿ, ಅಗತ್ಯವಿದ್ದರೆ ಸಲಹೆ ಪಡೆಯಬಹುದು." }],
-    resources: [resource("Motor Vehicles Act — India Code", "https://www.indiacode.nic.in/handle/123456789/1798"), resource("Emergency Response Support System", "https://112.gov.in")],
+    resources: [verifiedResources.motor, reviewResources.emergency],
   },
   family: {
     law: { en: "Family laws differ by issue and personal-law context; the Hindu Marriage Act is one example where applicable", kn: "ಕುಟುಂಬ ಕಾನೂನುಗಳು ವಿಷಯ ಮತ್ತು ವೈಯಕ್ತಿಕ ಕಾನೂನು ಸಂದರ್ಭದಂತೆ ಬದಲಾಗುತ್ತವೆ; ಅನ್ವಯಿಸಿದಲ್ಲಿ ಹಿಂದೂ ವಿವಾಹ ಕಾಯ್ದೆ ಒಂದು ಉದಾಹರಣೆ" },
     purpose: { en: "Family law provides processes for matters such as marriage, maintenance and child welfare. The relevant law depends on the people, issue and circumstances involved.", kn: "ವಿವಾಹ, ಜೀವನಾಂಶ ಮತ್ತು ಮಕ್ಕಳ ಕಲ್ಯಾಣದಂತಹ ವಿಷಯಗಳಿಗೆ ಕುಟುಂಬ ಕಾನೂನು ಪ್ರಕ್ರಿಯೆಗಳನ್ನು ಒದಗಿಸುತ್ತದೆ. ಸಂಬಂಧಿತ ಕಾನೂನು ವ್ಯಕ್ತಿಗಳು, ವಿಷಯ ಮತ್ತು ಸಂದರ್ಭವನ್ನು ಅವಲಂಬಿಸುತ್ತದೆ." },
     situations: [{ en: "Parents disagree about a child's arrangements. They can keep the child's needs central and seek advice from a family-law professional or Legal Services Authority about the process that applies.", kn: "ಮಗುವಿನ ವ್ಯವಸ್ಥೆಗಳ ಬಗ್ಗೆ ಪೋಷಕರಲ್ಲಿ ಭಿನ್ನಾಭಿಪ್ರಾಯವಿದ್ದರೆ, ಮಗುವಿನ ಅಗತ್ಯಗಳನ್ನು ಮುಖ್ಯವಾಗಿಟ್ಟು ಅನ್ವಯಿಸುವ ಪ್ರಕ್ರಿಯೆಗಾಗಿ ಕುಟುಂಬ ಕಾನೂನು ತಜ್ಞರು ಅಥವಾ ಕಾನೂನು ಸೇವಾ ಪ್ರಾಧಿಕಾರದಿಂದ ಸಲಹೆ ಪಡೆಯಬಹುದು." }],
-    resources: [resource("Hindu Marriage Act — India Code (where applicable)", "https://www.indiacode.nic.in/handle/123456789/1560"), resource("NALSA legal aid", "https://nalsa.gov.in/legal-aid/")],
+    resources: [verifiedResources.marriage, verifiedResources.bnss, verifiedResources.dv, verifiedResources.aid],
   },
   legalaid: {
     law: { en: "Legal Services Authorities Act, 1987; NALSA explains eligibility and how to apply", kn: "ಕಾನೂನು ಸೇವಾ ಪ್ರಾಧಿಕಾರಗಳ ಕಾಯ್ದೆ, 1987; ಅರ್ಹತೆ ಮತ್ತು ಅರ್ಜಿ ವಿಧಾನವನ್ನು NALSA ವಿವರಿಸುತ್ತದೆ" },
     purpose: { en: "The Act establishes legal-services authorities to provide free and competent legal services to people who qualify under its criteria. The authority decides individual applications.", kn: "ಕಾಯ್ದೆಯ ಮಾನದಂಡಗಳಿಗೆ ಅರ್ಹರಾದವರಿಗೆ ಉಚಿತ ಮತ್ತು ಸಮರ್ಥ ಕಾನೂನು ಸೇವೆ ಒದಗಿಸಲು ಪ್ರಾಧಿಕಾರಗಳನ್ನು ಕಾಯ್ದೆ ಸ್ಥಾಪಿಸುತ್ತದೆ. ವೈಯಕ್ತಿಕ ಅರ್ಜಿಗಳ ನಿರ್ಧಾರವನ್ನು ಪ್ರಾಧಿಕಾರವೇ ಮಾಡುತ್ತದೆ." },
     situations: [{ en: "A person needs legal help but is unsure whether they qualify. They can contact the District Legal Services Authority or consult NALSA's current eligibility and application information; this guide does not decide eligibility.", kn: "ಕಾನೂನು ಸಹಾಯ ಬೇಕಾದರೂ ಅರ್ಹತೆಯ ಬಗ್ಗೆ ಖಚಿತವಿಲ್ಲದವರು ಜಿಲ್ಲಾ ಕಾನೂನು ಸೇವಾ ಪ್ರಾಧಿಕಾರವನ್ನು ಸಂಪರ್ಕಿಸಬಹುದು ಅಥವಾ NALSA ಯ ಪ್ರಸ್ತುತ ಅರ್ಹತೆ ಮತ್ತು ಅರ್ಜಿ ಮಾಹಿತಿಯನ್ನು ನೋಡಬಹುದು; ಈ ಮಾರ್ಗದರ್ಶಿ ಅರ್ಹತೆ ನಿರ್ಧರಿಸುವುದಿಲ್ಲ." }],
-    resources: [resource("NALSA legal aid and application information", "https://nalsa.gov.in/legal-aid/"), resource("Legal Services Authorities Act — India Code", "https://www.indiacode.nic.in/handle/123456789/1925?view_type=browse")],
+    resources: [verifiedResources.aid, verifiedResources.legalAct, verifiedResources.karnatakaAid],
   },
   "child-safety": {
     law: { en: "Protection of Children from Sexual Offences Act, 2012 (POCSO Act)", kn: "ಲೈಂಗಿಕ ಅಪರಾಧಗಳಿಂದ ಮಕ್ಕಳ ರಕ್ಷಣಾ ಕಾಯ್ದೆ, 2012 (POCSO ಕಾಯ್ದೆ)" },
     purpose: { en: "The Act provides a legal framework to protect children from specified sexual offences and includes procedures designed for children.", kn: "ನಿರ್ದಿಷ್ಟ ಲೈಂಗಿಕ ಅಪರಾಧಗಳಿಂದ ಮಕ್ಕಳನ್ನು ರಕ್ಷಿಸಲು ಕಾಯ್ದೆ ಕಾನೂನು ಚೌಕಟ್ಟು ಮತ್ತು ಮಕ್ಕಳಿಗಾಗಿ ರೂಪಿಸಿದ ಪ್ರಕ್ರಿಯೆಗಳನ್ನು ಒದಗಿಸುತ್ತದೆ." },
     situations: [{ en: "A child tells a trusted adult that someone has made them feel unsafe. The adult can listen calmly, avoid pressing the child for details, and contact child-protection or emergency services for guidance.", kn: "ಯಾರೋ ಅಸುರಕ್ಷಿತ ಭಾವನೆ ಉಂಟುಮಾಡಿದ್ದಾರೆ ಎಂದು ಮಗು ನಂಬಿಕಸ್ಥ ವಯಸ್ಕರಿಗೆ ಹೇಳಿದರೆ, ವಯಸ್ಕರು ಶಾಂತವಾಗಿ ಕೇಳಿ, ಹೆಚ್ಚಿನ ವಿವರಕ್ಕೆ ಒತ್ತಾಯಿಸದೆ ಮಕ್ಕಳ ರಕ್ಷಣಾ ಅಥವಾ ತುರ್ತು ಸೇವೆಗಳಿಂದ ಮಾರ್ಗದರ್ಶನ ಪಡೆಯಬಹುದು." }],
-    resources: [resource("POCSO Act — India Code", "https://www.indiacode.nic.in/handle/123456789/2079"), resource("Child Helpline information — Government of India", "https://www.india.gov.in/spotlight/childline-1098")],
+    resources: [verifiedResources.pocso, verifiedResources.jj, verifiedResources.childLabour, verifiedResources.childHelp, verifiedResources.rte],
   },
   "senior-support": {
     law: { en: "Maintenance and Welfare of Parents and Senior Citizens Act, 2007", kn: "ಪೋಷಕರು ಮತ್ತು ಹಿರಿಯ ನಾಗರಿಕರ ಪಾಲನೆ ಮತ್ತು ಕಲ್ಯಾಣ ಕಾಯ್ದೆ, 2007" },
     purpose: { en: "The Act addresses maintenance and welfare of parents and senior citizens. Local procedures and services should be confirmed with the relevant authority.", kn: "ಪೋಷಕರು ಮತ್ತು ಹಿರಿಯ ನಾಗರಿಕರ ಪಾಲನೆ ಮತ್ತು ಕಲ್ಯಾಣವನ್ನು ಕಾಯ್ದೆ ಒಳಗೊಂಡಿದೆ. ಸ್ಥಳೀಯ ಪ್ರಕ್ರಿಯೆ ಮತ್ತು ಸೇವೆಗಳನ್ನು ಸಂಬಂಧಿತ ಪ್ರಾಧಿಕಾರದಿಂದ ಖಚಿತಪಡಿಸಿಕೊಳ್ಳಿ." },
     situations: [{ en: "An older adult needs help understanding local maintenance or welfare options. They can ask the district social-welfare office or Legal Services Authority which process applies in their area.", kn: "ಹಿರಿಯರಿಗೆ ಸ್ಥಳೀಯ ಪಾಲನೆ ಅಥವಾ ಕಲ್ಯಾಣ ಆಯ್ಕೆಗಳನ್ನು ಅರ್ಥಮಾಡಿಕೊಳ್ಳಲು ಸಹಾಯ ಬೇಕಾದರೆ, ತಮ್ಮ ಪ್ರದೇಶದಲ್ಲಿ ಯಾವ ಪ್ರಕ್ರಿಯೆ ಅನ್ವಯಿಸುತ್ತದೆ ಎಂದು ಜಿಲ್ಲಾ ಸಮಾಜ ಕಲ್ಯಾಣ ಕಚೇರಿ ಅಥವಾ ಕಾನೂನು ಸೇವಾ ಪ್ರಾಧಿಕಾರವನ್ನು ಕೇಳಬಹುದು." }],
-    resources: [resource("Senior Citizens Act — India Code", "https://www.indiacode.nic.in/handle/123456789/2033?locale=en"), resource("NALSA legal aid", "https://nalsa.gov.in/legal-aid/")],
+    resources: [verifiedResources.senior, verifiedResources.seniorSupport, verifiedResources.aid],
   },
   "farmer-rights": {
     law: { en: "Protection of Plant Varieties and Farmers’ Rights Act, 2001", kn: "ಸಸ್ಯ ತಳಿಗಳು ಮತ್ತು ರೈತರ ಹಕ್ಕುಗಳ ಸಂರಕ್ಷಣಾ ಕಾಯ್ದೆ, 2001" },
     purpose: { en: "The Act provides a framework for plant-variety protection and specified farmers’ rights, including recognition of farmers’ varieties under the applicable process.", kn: "ಅನ್ವಯಿಸುವ ಪ್ರಕ್ರಿಯೆಯಡಿ ರೈತರ ತಳಿಗಳ ಗುರುತಿಸುವಿಕೆ ಸೇರಿದಂತೆ ಸಸ್ಯ ತಳಿ ರಕ್ಷಣೆ ಮತ್ತು ನಿರ್ದಿಷ್ಟ ರೈತರ ಹಕ್ಕುಗಳಿಗೆ ಕಾಯ್ದೆ ಚೌಕಟ್ಟು ಒದಗಿಸುತ್ತದೆ." },
     situations: [{ en: "A farmer has developed or conserved a plant variety and wants to know about recognition. They can check the official Authority's current registration guidance and ask it about the applicable process.", kn: "ರೈತರು ಸಸ್ಯ ತಳಿಯನ್ನು ಅಭಿವೃದ್ಧಿಪಡಿಸಿದ್ದರೆ ಅಥವಾ ಸಂರಕ್ಷಿಸಿದ್ದರೆ ಮತ್ತು ಗುರುತಿಸುವಿಕೆ ತಿಳಿಯಬೇಕಿದ್ದರೆ, ಅಧಿಕೃತ ಪ್ರಾಧಿಕಾರದ ಪ್ರಸ್ತುತ ನೋಂದಣಿ ಮಾರ್ಗದರ್ಶನ ನೋಡಿ, ಅನ್ವಯಿಸುವ ಪ್ರಕ್ರಿಯೆಯನ್ನು ವಿಚಾರಿಸಬಹುದು." }],
-    resources: [resource("PPV&FR Authority — Act and official guidance", "https://plantauthority.gov.in/protection-plant-varieties-and-farmers-rights-act-2001"), resource("PPV&FR Act — India Code", "https://www.indiacode.nic.in/handle/123456789/1909?locale=en")],
+    resources: [verifiedResources.ppv, verifiedResources.ppvAuthority, verifiedResources.pmKisan, reviewResources.land],
   },
   "msme-payment": {
     law: { en: "Micro, Small and Medium Enterprises Development Act, 2006, including delayed-payment provisions", kn: "ತಡವಾದ ಪಾವತಿ ನಿಯಮಗಳನ್ನು ಒಳಗೊಂಡ ಸೂಕ್ಷ್ಮ, ಸಣ್ಣ ಮತ್ತು ಮಧ್ಯಮ ಉದ್ಯಮಗಳ ಅಭಿವೃದ್ಧಿ ಕಾಯ್ದೆ, 2006" },
     purpose: { en: "The Act provides a framework concerning delayed payments to micro and small enterprises. Official portal guidance describes the application route and current requirements.", kn: "ಸೂಕ್ಷ್ಮ ಮತ್ತು ಸಣ್ಣ ಉದ್ಯಮಗಳಿಗೆ ತಡವಾದ ಪಾವತಿಗಳ ಕುರಿತು ಕಾಯ್ದೆ ಚೌಕಟ್ಟು ಒದಗಿಸುತ್ತದೆ. ಅಧಿಕೃತ ಪೋರ್ಟಲ್ ಮಾರ್ಗದರ್ಶನ ಅರ್ಜಿ ಮಾರ್ಗ ಮತ್ತು ಪ್ರಸ್ತುತ ಅವಶ್ಯಕತೆಗಳನ್ನು ವಿವರಿಸುತ್ತದೆ." },
     situations: [{ en: "A small enterprise has an unpaid invoice. It can retain its order, invoice and delivery records, then check the current eligibility and filing information on MSME Samadhaan.", kn: "ಸಣ್ಣ ಉದ್ಯಮಕ್ಕೆ ಪಾವತಿಯಾಗದ ಇನ್‌ವಾಯ್ಸ್ ಇದ್ದರೆ, ಆದೇಶ, ಇನ್‌ವಾಯ್ಸ್ ಮತ್ತು ವಿತರಣೆ ದಾಖಲೆ ಉಳಿಸಿ, MSME ಸಮಾಧಾನದಲ್ಲಿ ಪ್ರಸ್ತುತ ಅರ್ಹತೆ ಮತ್ತು ಅರ್ಜಿ ಮಾಹಿತಿಯನ್ನು ಪರಿಶೀಲಿಸಬಹುದು." }],
-    resources: [resource("MSME Development Act — India Code", "https://www.indiacode.nic.in/handle/123456789/2013?locale=en"), resource("MSME Samadhaan — delayed payment information", "https://ramp.msme.gov.in/ramp/RAMP-initiative/msme-samadhaan/msme-samadhaan"), resource("MSME Samadhaan official FAQs", "https://samadhaan.msme.gov.in/MyMsme/MSEFC/FAQ.aspx")],
+    resources: [verifiedResources.msme, verifiedResources.msmeHelp, verifiedResources.msmeGuidance, verifiedResources.compliance, verifiedResources.consumerHelp, reviewResources.msmeFiling],
   },
 };
 

@@ -40,11 +40,17 @@ describe("citizen legal guides", () => {
     }
   });
 
-  it("links each guide only to official HTTPS resources", () => {
+  it("uses official HTTPS resources or explicit non-clickable review entries in every guide", () => {
     for (const [topicId, guide] of Object.entries(topicGuideDetails)) {
       expect(guide.resources.length, topicId).toBeGreaterThan(0);
       for (const resource of guide.resources) {
-        expect(resource.url, topicId).toMatch(/^https:\/\//);
+        if (resource.url) {
+          expect(resource.url, topicId).toMatch(/^https:\/\//);
+          expect(resource.review, topicId).toBeUndefined();
+        } else {
+          expect(resource.review?.en, topicId).toBeTruthy();
+          expect(resource.review?.kn, topicId).toBeTruthy();
+        }
       }
     }
   });

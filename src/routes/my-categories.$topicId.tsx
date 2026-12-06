@@ -3,6 +3,7 @@ import { createFileRoute, Link } from "@tanstack/react-router";
 import { ArrowLeft, ArrowUpRight, Bookmark, BookmarkCheck, Check, Info } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { TopicIcon } from "@/components/topic-icon";
+import { OfficialResourceLink } from "@/components/official-resource-link";
 import {
   allTopics,
   citizenCategories,
@@ -258,16 +259,16 @@ function TopicGuidePage() {
             <h2 className="font-display text-2xl font-bold text-primary">{t("guide.resources")}</h2>
             <ul className="mt-4 space-y-3">
               {guide.resources.map((resource) => (
-                <li key={resource.url}>
-                  <a
-                    href={resource.url}
-                    target="_blank"
-                    rel="noreferrer"
-                    className="inline-flex max-w-full items-start gap-2 font-semibold text-primary underline underline-offset-4"
+                <li key={resource.title.en}>
+                  <OfficialResourceLink
+                    destination={resource}
+                    className={resource.url
+                      ? "inline-flex max-w-full items-start gap-2 font-semibold text-primary underline underline-offset-4"
+                      : "flex max-w-full flex-col items-start gap-1 font-semibold text-primary"}
                   >
                     <span className="break-words">{bi(resource.title)}</span>
-                    <ArrowUpRight className="mt-1 h-4 w-4 shrink-0" aria-hidden="true" />
-                  </a>
+                    {resource.url && <ArrowUpRight className="mt-1 h-4 w-4 shrink-0" aria-hidden="true" />}
+                  </OfficialResourceLink>
                 </li>
               ))}
             </ul>
