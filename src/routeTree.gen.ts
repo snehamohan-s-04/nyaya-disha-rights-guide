@@ -19,7 +19,9 @@ import { Route as LegalHelpRouteImport } from './routes/legal-help'
 import { Route as LegalUpdatesRouteImport } from './routes/legal-updates'
 import { Route as MyCategoriesRouteImport } from './routes/my-categories'
 import { Route as UpcomingEventsRouteImport } from './routes/upcoming-events'
+import { Route as MyCategoriesIndexRouteImport } from './routes/my-categories.index'
 import { Route as MyCategoriesTopicIdRouteImport } from './routes/my-categories.$topicId'
+import { Route as MyCategoriesCategoryCategoryIdRouteImport } from './routes/my-categories.category.$categoryId'
 
 const IndexRoute = IndexRouteImport.update({
   id: '/',
@@ -72,11 +74,22 @@ const UpcomingEventsRoute = UpcomingEventsRouteImport.update({
   path: '/upcoming-events',
   getParentRoute: () => rootRouteImport,
 } as any)
+const MyCategoriesIndexRoute = MyCategoriesIndexRouteImport.update({
+  id: '/',
+  path: '/',
+  getParentRoute: () => MyCategoriesRoute,
+} as any)
 const MyCategoriesTopicIdRoute = MyCategoriesTopicIdRouteImport.update({
   id: '/$topicId',
   path: '/$topicId',
   getParentRoute: () => MyCategoriesRoute,
 } as any)
+const MyCategoriesCategoryCategoryIdRoute =
+  MyCategoriesCategoryCategoryIdRouteImport.update({
+    id: '/category/$categoryId',
+    path: '/category/$categoryId',
+    getParentRoute: () => MyCategoriesRoute,
+  } as any)
 
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
@@ -90,6 +103,8 @@ export interface FileRoutesByFullPath {
   '/my-categories': typeof MyCategoriesRouteWithChildren
   '/upcoming-events': typeof UpcomingEventsRoute
   '/my-categories/$topicId': typeof MyCategoriesTopicIdRoute
+  '/my-categories/': typeof MyCategoriesIndexRoute
+  '/my-categories/category/$categoryId': typeof MyCategoriesCategoryCategoryIdRoute
 }
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
@@ -100,9 +115,10 @@ export interface FileRoutesByTo {
   '/legal-aid-eligibility-checker': typeof LegalAidEligibilityCheckerRoute
   '/legal-help': typeof LegalHelpRoute
   '/legal-updates': typeof LegalUpdatesRoute
-  '/my-categories': typeof MyCategoriesRouteWithChildren
   '/upcoming-events': typeof UpcomingEventsRoute
   '/my-categories/$topicId': typeof MyCategoriesTopicIdRoute
+  '/my-categories': typeof MyCategoriesIndexRoute
+  '/my-categories/category/$categoryId': typeof MyCategoriesCategoryCategoryIdRoute
 }
 export interface FileRoutesById {
   __root__: typeof rootRouteImport
@@ -117,6 +133,8 @@ export interface FileRoutesById {
   '/my-categories': typeof MyCategoriesRouteWithChildren
   '/upcoming-events': typeof UpcomingEventsRoute
   '/my-categories/$topicId': typeof MyCategoriesTopicIdRoute
+  '/my-categories/': typeof MyCategoriesIndexRoute
+  '/my-categories/category/$categoryId': typeof MyCategoriesCategoryCategoryIdRoute
 }
 export interface FileRouteTypes {
   fileRoutesByFullPath: FileRoutesByFullPath
@@ -132,6 +150,8 @@ export interface FileRouteTypes {
     | '/my-categories'
     | '/upcoming-events'
     | '/my-categories/$topicId'
+    | '/my-categories/'
+    | '/my-categories/category/$categoryId'
   fileRoutesByTo: FileRoutesByTo
   to:
     | '/'
@@ -142,9 +162,10 @@ export interface FileRouteTypes {
     | '/legal-aid-eligibility-checker'
     | '/legal-help'
     | '/legal-updates'
-    | '/my-categories'
     | '/upcoming-events'
     | '/my-categories/$topicId'
+    | '/my-categories'
+    | '/my-categories/category/$categoryId'
   id:
     | '__root__'
     | '/'
@@ -158,6 +179,8 @@ export interface FileRouteTypes {
     | '/my-categories'
     | '/upcoming-events'
     | '/my-categories/$topicId'
+    | '/my-categories/'
+    | '/my-categories/category/$categoryId'
   fileRoutesById: FileRoutesById
 }
 export interface RootRouteChildren {
@@ -245,6 +268,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof UpcomingEventsRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/my-categories/': {
+      id: '/my-categories/'
+      path: '/'
+      fullPath: '/my-categories/'
+      preLoaderRoute: typeof MyCategoriesIndexRouteImport
+      parentRoute: typeof MyCategoriesRoute
+    }
     '/my-categories/$topicId': {
       id: '/my-categories/$topicId'
       path: '/$topicId'
@@ -252,15 +282,26 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof MyCategoriesTopicIdRouteImport
       parentRoute: typeof MyCategoriesRoute
     }
+    '/my-categories/category/$categoryId': {
+      id: '/my-categories/category/$categoryId'
+      path: '/category/$categoryId'
+      fullPath: '/my-categories/category/$categoryId'
+      preLoaderRoute: typeof MyCategoriesCategoryCategoryIdRouteImport
+      parentRoute: typeof MyCategoriesRoute
+    }
   }
 }
 
 interface MyCategoriesRouteChildren {
   MyCategoriesTopicIdRoute: typeof MyCategoriesTopicIdRoute
+  MyCategoriesIndexRoute: typeof MyCategoriesIndexRoute
+  MyCategoriesCategoryCategoryIdRoute: typeof MyCategoriesCategoryCategoryIdRoute
 }
 
 const MyCategoriesRouteChildren: MyCategoriesRouteChildren = {
   MyCategoriesTopicIdRoute: MyCategoriesTopicIdRoute,
+  MyCategoriesIndexRoute: MyCategoriesIndexRoute,
+  MyCategoriesCategoryCategoryIdRoute: MyCategoriesCategoryCategoryIdRoute,
 }
 
 const MyCategoriesRouteWithChildren = MyCategoriesRoute._addFileChildren(

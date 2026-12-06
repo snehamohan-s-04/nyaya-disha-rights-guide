@@ -3,12 +3,22 @@ import { createFileRoute, Link } from "@tanstack/react-router";
 import { ArrowLeft, ArrowUpRight, Bookmark, BookmarkCheck, Check, Info } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { TopicIcon } from "@/components/topic-icon";
-import { allTopics, topicFaqs, topicGuideDetails } from "@/data/citizen-categories";
+import {
+  allTopics,
+  citizenCategories,
+  topicFaqs,
+  topicGuideDetails,
+} from "@/data/citizen-categories";
 import { topicQuiz } from "@/data/topic-quiz";
 import { useTopicBookmarks } from "@/hooks/use-topic-bookmarks";
 import { useLanguage } from "@/lib/i18n";
 
 export const Route = createFileRoute("/my-categories/$topicId")({
+  validateSearch: (search: Record<string, unknown>): { category?: string } =>
+    typeof search["category"] === "string" &&
+    citizenCategories.some((item) => item.id === search["category"])
+      ? { category: search["category"] }
+      : {},
   head: ({ params }) => {
     const topic = allTopics.find((item) => item.id === params.topicId);
     const title = topic ? `${topic.title.en} | NyayaDisha` : "Legal Topic Guide | NyayaDisha";
@@ -31,6 +41,10 @@ export const Route = createFileRoute("/my-categories/$topicId")({
 
 function TopicGuidePage() {
   const { topicId } = Route.useParams();
+  const { category } = Route.useSearch();
+  const returnCategory = citizenCategories.find(
+    (item) => item.id === category && item.topicIds.includes(topicId),
+  );
   const { t, bi } = useLanguage();
   const { bookmarks, toggle, ready } = useTopicBookmarks();
   const [answers, setAnswers] = useState<Record<number, number>>({});
@@ -62,9 +76,18 @@ function TopicGuidePage() {
       <section className="border-b border-border bg-secondary/60">
         <div className="mx-auto max-w-4xl px-4 py-10 sm:px-6">
           <Button asChild variant="ghost" className="-ml-3 mb-5">
-            <Link to="/my-categories">
-              <ArrowLeft aria-hidden="true" /> {t("guide.back")}
-            </Link>
+            {returnCategory ? (
+              <Link
+                to="/my-categories/category/$categoryId"
+                params={{ categoryId: returnCategory.id }}
+              >
+                <ArrowLeft aria-hidden="true" /> {bi(returnCategory.title)}
+              </Link>
+            ) : (
+              <Link to="/my-categories">
+                <ArrowLeft aria-hidden="true" /> {t("guide.back")}
+              </Link>
+            )}
           </Button>
           <div className="flex flex-wrap items-start justify-between gap-5">
             <div className="flex min-w-0 items-start gap-4">
@@ -113,7 +136,9 @@ function TopicGuidePage() {
           </section>
 
           <section className="border-b border-border pb-8">
-            <h2 className="font-display text-2xl font-bold text-primary">{t("guide.situations")}</h2>
+            <h2 className="font-display text-2xl font-bold text-primary">
+              {t("guide.situations")}
+            </h2>
             <div className="mt-4 space-y-4">
               {guide.situations.map((situation, index) => (
                 <p key={index} className="border-l-2 border-gold pl-4 leading-relaxed">
@@ -176,7 +201,9 @@ function TopicGuidePage() {
                         }`}
                         aria-live="polite"
                       >
-                        {isCorrect && <Check className="mt-0.5 h-4 w-4 shrink-0" aria-hidden="true" />}
+                        {isCorrect && (
+                          <Check className="mt-0.5 h-4 w-4 shrink-0" aria-hidden="true" />
+                        )}
                         <span>
                           <strong>{t(isCorrect ? "guide.correct" : "guide.incorrect")}</strong>{" "}
                           {bi(question.explanation)}
@@ -188,8 +215,12 @@ function TopicGuidePage() {
               })}
             </div>
             {quizComplete && (
-              <p className="mt-6 rounded-md bg-secondary px-4 py-3 font-semibold" aria-live="polite">
-                {t("guide.quizComplete")}: {t("guide.score")} {score} {t("guide.scoreOf")} {topicQuiz.length}.
+              <p
+                className="mt-6 rounded-md bg-secondary px-4 py-3 font-semibold"
+                aria-live="polite"
+              >
+                {t("guide.quizComplete")}: {t("guide.score")} {score} {t("guide.scoreOf")}{" "}
+                {topicQuiz.length}.
               </p>
             )}
           </section>
@@ -244,7 +275,9 @@ function TopicGuidePage() {
 
           <aside className="flex gap-3 rounded-lg border border-gold/50 bg-accent p-5">
             <Info className="mt-0.5 h-5 w-5 shrink-0 text-accent-foreground" aria-hidden="true" />
-            <p className="text-sm leading-relaxed text-accent-foreground">{t("guide.disclaimer")}</p>
+            <p className="text-sm leading-relaxed text-accent-foreground">
+              {t("guide.disclaimer")}
+            </p>
           </aside>
         </div>
       </main>

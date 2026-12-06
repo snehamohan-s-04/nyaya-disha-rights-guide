@@ -2,11 +2,30 @@ import { QueryClient } from "@tanstack/react-query";
 import { createRouter, rootRouteId } from "@tanstack/react-router";
 import { describe, expect, it } from "vitest";
 
+import { citizenCategories } from "@/data/citizen-categories";
+
 import { routeTree } from "@/routeTree.gen";
 
 // Match routes without running loaders or rendering: loaders may need a server or
 // network the test run lacks, and jsdom never loads the stylesheets React waits on.
 describe("App routing", () => {
+  it("matches the category index as a separate leaf", () => {
+    const router = createRouter({ routeTree, context: { queryClient: new QueryClient() } });
+    expect(router.matchRoutes("/my-categories").at(-1)?.routeId).toBe("/my-categories/");
+  });
+
+  it.each(citizenCategories)("matches $id and each of its existing topic routes", (category) => {
+    const router = createRouter({ routeTree, context: { queryClient: new QueryClient() } });
+    const matches = router.matchRoutes(`/my-categories/category/${category.id}`);
+    expect(matches.at(-1)?.routeId).toBe("/my-categories/category/$categoryId");
+    expect(matches.at(-1)?.params).toEqual({ categoryId: category.id });
+    for (const topicId of category.topicIds) {
+      const topicMatches = router.matchRoutes(`/my-categories/${topicId}`);
+      expect(topicMatches.at(-1)?.routeId).toBe("/my-categories/$topicId");
+      expect(topicMatches.at(-1)?.params).toEqual({ topicId });
+    }
+  });
+
   it("matches a page for / instead of falling back to not found", () => {
     const router = createRouter({ routeTree, context: { queryClient: new QueryClient() } });
 

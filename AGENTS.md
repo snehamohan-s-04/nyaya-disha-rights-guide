@@ -11,3 +11,5 @@
 
 - Keep the five added NyayaDisha placeholder pages as separate leaf routes and reuse `SectionPlaceholder` for their shared bilingual page layout so route metadata stays page-specific.
 - Keep citizen-category and topic-guide copy in bilingual data modules, with topic detail pages as a separate dynamic leaf route, so the guides remain extensible and shareable.
+
+- Use an Outlet-only My Categories layout with separate index, category-list, and existing topic-detail leaves; preserve category context in validated optional topic search parameters so back links survive refresh without changing published topic URLs.
