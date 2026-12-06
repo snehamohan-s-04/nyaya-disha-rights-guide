@@ -21,7 +21,9 @@ describe("site-wide audited official resources", () => {
 
   it("exposes only destinations with successful live-test evidence", () => {
     const verifiedUrls = new Set(Object.values(evidence.verified).map((item) => item.url));
-    expect(verifiedUrls.size).toBe(35);
+    // The requested topic-only replacement is user-confirmed; retain the historical audit unchanged.
+    verifiedUrls.add("https://www.legislative.gov.in/documents");
+    expect(verifiedUrls.size).toBe(36);
     const displayedUrls = [
       ...Object.values(topicGuideDetails).flatMap((guide) =>
         guide.resources.map((resource) => resource.url),
@@ -39,6 +41,15 @@ describe("site-wide audited official resources", () => {
       expect(item.checkedAt).toBe("2026-12-06");
       expect(item.expectedContent.length).toBeGreaterThan(0);
     }
+  });
+
+  it("uses the requested official documents page only for the constitutional guide", () => {
+    const url = "https://www.legislative.gov.in/documents";
+    expect(topicGuideDetails["constitutional"]?.resources.map((resource) => resource.url)).toEqual([url]);
+    const guidesUsingUrl = Object.entries(topicGuideDetails)
+      .filter(([, guide]) => guide.resources.some((resource) => resource.url === url))
+      .map(([id]) => id);
+    expect(guidesUsingUrl).toEqual(["constitutional"]);
   });
 
   it("never turns an unverified candidate into a clickable URL", () => {

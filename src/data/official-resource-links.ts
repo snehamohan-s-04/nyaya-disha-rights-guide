@@ -9,10 +9,10 @@ export type AuditedResource = ResourceDestination & { title: Bilingual };
 export const verifiedResources = {
   constitution: {
     title: {
-      en: "Constitution of India (2026) — Legislative Department",
-      kn: "ಭಾರತದ ಸಂವಿಧಾನ (2026) — ಶಾಸನ ಇಲಾಖೆ",
+      en: "Constitution of India — Legislative Department (Official Documents)",
+      kn: "ಭಾರತದ ಸಂವಿಧಾನ — ಶಾಸನ ಇಲಾಖೆ (ಅಧಿಕೃತ ದಾಖಲೆಗಳು)",
     },
-    url: "https://www.legislative.gov.in/static/uploads/2025/07/95ef471035ee0b5e4e5b1cac3d3584c1.pdf",
+    url: "https://www.legislative.gov.in/documents",
   },
   it: {
     title: {
