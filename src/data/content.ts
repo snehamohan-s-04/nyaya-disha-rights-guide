@@ -825,8 +825,8 @@ export const officialResources: OfficialResource[] = [
     url: verifiedResources.consumerHelp.url,
   },
   {
-    name: reviewResources.indiaCode.title,
-    desc: { en: "Official catalogue of Indian legislation; website access needs review.", kn: "ಭಾರತೀಯ ಕಾನೂನುಗಳ ಅಧಿಕೃತ ಪಟ್ಟಿಕೆ; ಜಾಲತಾಣದ ಪ್ರವೇಶ ಪರಿಶೀಲನೆ ಅಗತ್ಯ." },
-    review: reviewResources.indiaCode.review,
+    name: verifiedResources.indiaCode.title,
+    desc: { en: "Official catalogue of Indian legislation.", kn: "ಭಾರತೀಯ ಕಾನೂನುಗಳ ಅಧಿಕೃತ ಪಟ್ಟಿಕೆ." },
+    url: verifiedResources.indiaCode.url,
   },
 ];

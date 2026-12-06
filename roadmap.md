@@ -1,5 +1,7 @@
 # NyayaDisha feature roadmap
 
+- [x] Recheck all official destinations across eight categories and fifteen guides; discover current India Code records, repair only verified links, and report checked/replaced/verified/review totals. Completed: 40 checked, 19 changed, 35 verified, 5 review-only.
+
 - [x] Audit and replace official-resource links across all eight categories, every topic guide, helplines, footer, and Legal Help; verify replacements and provide a complete report. Seven inaccessible/unconfirmed destinations are explicitly marked for manual review in the report.
 
 - [ ] Complete the five bilingual navigation pages and verify routing, navigation, and preview diagnostics.

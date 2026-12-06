@@ -16,17 +16,17 @@ export const verifiedResources = {
   },
   it: {
     title: {
-      en: "Information Technology Act, 2000 — MeitY",
-      kn: "ಮಾಹಿತಿ ತಂತ್ರಜ್ಞಾನ ಕಾಯ್ದೆ, 2000 — MeitY",
+      en: "Information Technology Act, 2000 — India Code",
+      kn: "ಮಾಹಿತಿ ತಂತ್ರಜ್ಞಾನ ಕಾಯ್ದೆ, 2000 — ಇಂಡಿಯಾ ಕೋಡ್",
     },
-    url: "https://www.meity.gov.in/static/uploads/2024/03/ITbill_2000.pdf",
+    url: "https://indiacode.gov.in/act/d41fe391-b9c0-40b1-afdc-ad034c7ac62f/sections",
   },
   consumer: {
     title: {
-      en: "Consumer Protection Act, 2019 — Department of Consumer Affairs",
-      kn: "ಗ್ರಾಹಕ ಸಂರಕ್ಷಣಾ ಕಾಯ್ದೆ, 2019 — ಗ್ರಾಹಕ ವ್ಯವಹಾರಗಳ ಇಲಾಖೆ",
+      en: "Consumer Protection Act, 2019 — India Code",
+      kn: "ಗ್ರಾಹಕ ಸಂರಕ್ಷಣಾ ಕಾಯ್ದೆ, 2019 — ಇಂಡಿಯಾ ಕೋಡ್",
     },
-    url: "https://consumeraffairs.gov.in/public/upload/files/CP%20Act%202019_1732700731.pdf",
+    url: "https://indiacode.gov.in/act/1b6c1754-47b1-411e-9607-1712a9caf368/sections",
   },
   consumerHelp: {
     title: {
@@ -37,25 +37,25 @@ export const verifiedResources = {
   },
   posh: {
     title: {
-      en: "POSH Act, 2013 — Ministry of Women and Child Development",
-      kn: "ಕಾರ್ಯಸ್ಥಳದ ಲೈಂಗಿಕ ಕಿರುಕುಳ ತಡೆ ಕಾಯ್ದೆ, 2013 — ಮಹಿಳಾ ಮತ್ತು ಮಕ್ಕಳ ಅಭಿವೃದ್ಧಿ ಸಚಿವಾಲಯ",
+      en: "POSH Act, 2013 — India Code",
+      kn: "ಕಾರ್ಯಸ್ಥಳದ ಲೈಂಗಿಕ ಕಿರುಕುಳ ತಡೆ ಕಾಯ್ದೆ, 2013 — ಇಂಡಿಯಾ ಕೋಡ್",
     },
-    url: "https://wcd.gov.in/documents/uploaded/1710219823.pdf",
+    url: "https://indiacode.gov.in/act/6497706b-d8a5-4486-a968-9975498de966/sections",
   },
   dv: {
     title: {
-      en: "Protection of Women from Domestic Violence Act, 2005 — MWCD",
-      kn: "ಮಹಿಳೆಯರ ಗೃಹ ಹಿಂಸೆಯಿಂದ ರಕ್ಷಣಾ ಕಾಯ್ದೆ, 2005 — MWCD",
+      en: "Protection of Women from Domestic Violence Act, 2005 — India Code",
+      kn: "ಮಹಿಳೆಯರ ಗೃಹ ಹಿಂಸೆಯಿಂದ ರಕ್ಷಣಾ ಕಾಯ್ದೆ, 2005 — ಇಂಡಿಯಾ ಕೋಡ್",
     },
-    url: "https://wcd.gov.in/documents/uploaded/1710219616.pdf",
+    url: "https://indiacode.gov.in/act/4311e86f-7d98-40b6-8a80-2195278207cb/sections",
   },
   womenHelp: {
     title: { en: "Women Helpline 181 — MWCD", kn: "ಮಹಿಳಾ ಸಹಾಯವಾಣಿ 181 — MWCD" },
     url: "https://wcd.gov.in/offerings/women--helpline--scheme",
   },
   rte: {
-    title: { en: "Right to Education Act, 2009 — NCPCR", kn: "ಶಿಕ್ಷಣದ ಹಕ್ಕು ಕಾಯ್ದೆ, 2009 — NCPCR" },
-    url: "https://ncpcr.gov.in/public/viewPdf/165648731362bbfd919b782_right-of-children-to-free-and-compulsory-education-act-2009.pdf",
+    title: { en: "Right to Education Act, 2009 — India Code", kn: "ಶಿಕ್ಷಣದ ಹಕ್ಕು ಕಾಯ್ದೆ, 2009 — ಇಂಡಿಯಾ ಕೋಡ್" },
+    url: "https://indiacode.gov.in/act/f56d1ae7-9bbb-40cd-95ab-193eb5a5daaa/sections",
   },
   rteRules: {
     title: {
@@ -80,24 +80,24 @@ export const verifiedResources = {
   },
   wages: {
     title: {
-      en: "Code on Wages, 2019 — Ministry of Labour and Employment",
-      kn: "ವೇತನ ಸಂಹಿತೆ, 2019 — ಕಾರ್ಮಿಕ ಮತ್ತು ಉದ್ಯೋಗ ಸಚಿವಾಲಯ",
+      en: "Code on Wages, 2019 — India Code",
+      kn: "ವೇತನ ಸಂಹಿತೆ, 2019 — ಇಂಡಿಯಾ ಕೋಡ್",
     },
-    url: "https://www.labour.gov.in/static/uploads/2025/06/c328da14bbb15fc4ad571dc33e7a4ab3.pdf",
+    url: "https://indiacode.gov.in/act/77a51a9b-c4c0-455c-809c-13d2efb3c8e5/sections",
   },
   osh: {
     title: {
-      en: "Occupational Safety, Health and Working Conditions Code, 2020",
-      kn: "ಔದ್ಯೋಗಿಕ ಸುರಕ್ಷತೆ, ಆರೋಗ್ಯ ಮತ್ತು ಕೆಲಸದ ಪರಿಸ್ಥಿತಿಗಳ ಸಂಹಿತೆ, 2020",
+      en: "Occupational Safety, Health and Working Conditions Code, 2020 — India Code",
+      kn: "ಔದ್ಯೋಗಿಕ ಸುರಕ್ಷತೆ, ಆರೋಗ್ಯ ಮತ್ತು ಕೆಲಸದ ಪರಿಸ್ಥಿತಿಗಳ ಸಂಹಿತೆ, 2020 — ಇಂಡಿಯಾ ಕೋಡ್",
     },
-    url: "https://www.labour.gov.in/static/uploads/2025/07/e0971b414d2951d58dd958ecec9c8c09.pdf",
+    url: "https://indiacode.gov.in/act/68f0e43a-9120-4028-8e08-0f63f5a0e061/sections",
   },
   social: {
     title: {
-      en: "Code on Social Security, 2020 — maternity benefits (Chapter VI)",
-      kn: "ಸಾಮಾಜಿಕ ಭದ್ರತಾ ಸಂಹಿತೆ, 2020 — ಮಾತೃತ್ವ ಸೌಲಭ್ಯಗಳು (ಅಧ್ಯಾಯ VI)",
+      en: "Code on Social Security, 2020 — India Code",
+      kn: "ಸಾಮಾಜಿಕ ಭದ್ರತಾ ಸಂಹಿತೆ, 2020 — ಇಂಡಿಯಾ ಕೋಡ್",
     },
-    url: "https://www.labour.gov.in/static/uploads/2025/07/b0620548445580767b5c0d18c95c26f7.pdf",
+    url: "https://indiacode.gov.in/act/1105cbcb-a765-4321-9758-8b92289371ac/sections",
   },
   compliance: {
     title: {
@@ -108,24 +108,24 @@ export const verifiedResources = {
   },
   bnss: {
     title: {
-      en: "Bharatiya Nagarik Suraksha Sanhita, 2023 — NCRB",
-      kn: "ಭಾರತೀಯ ನಾಗರಿಕ ಸುರಕ್ಷಾ ಸಂಹಿತೆ, 2023 — NCRB",
+      en: "Bharatiya Nagarik Suraksha Sanhita, 2023 — India Code",
+      kn: "ಭಾರತೀಯ ನಾಗರಿಕ ಸುರಕ್ಷಾ ಸಂಹಿತೆ, 2023 — ಇಂಡಿಯಾ ಕೋಡ್",
     },
-    url: "https://www.ncrb.mha.gov.in/uploads/SankalanPortal/DownloadPDF/BNSS2023.pdf",
+    url: "https://indiacode.gov.in/act/72592ac7-d084-4545-95d3-0c98dc49fac3/sections",
   },
   motor: {
     title: {
-      en: "Motor Vehicles Act, 1988 — Parivahan",
-      kn: "ಮೋಟಾರು ವಾಹನಗಳ ಕಾಯ್ದೆ, 1988 — ಪರಿವಹನ",
+      en: "Motor Vehicles Act, 1988 — India Code",
+      kn: "ಮೋಟಾರು ವಾಹನಗಳ ಕಾಯ್ದೆ, 1988 — ಇಂಡಿಯಾ ಕೋಡ್",
     },
-    url: "https://sarathi.parivahan.gov.in/sarathicms/api/v1/get-resource/VnNmVWpLTGdwSGpib001NHNyMnMxRVRYbiszV281MFpzandIMno1WXFjaz0=",
+    url: "https://indiacode.gov.in/act/2bbbcc40-38f1-4b15-ae94-646b85db4ee7/sections",
   },
   marriage: {
     title: {
-      en: "Hindu Marriage Act, 1955 — official statutory text (where applicable)",
-      kn: "ಹಿಂದೂ ವಿವಾಹ ಕಾಯ್ದೆ, 1955 — ಅಧಿಕೃತ ಕಾನೂನು ಪಠ್ಯ (ಅನ್ವಯಿಸಿದಲ್ಲಿ)",
+      en: "Hindu Marriage Act, 1955 — India Code",
+      kn: "ಹಿಂದೂ ವಿವಾಹ ಕಾಯ್ದೆ, 1955 — ಇಂಡಿಯಾ ಕೋಡ್",
     },
-    url: "https://igrsup.gov.in/prernadoc/Adhiniyam/pdfMarriage/hinduMarriageAct.pdf",
+    url: "https://indiacode.gov.in/act/33e4083a-e967-4091-b91f-915b4d3f95a8/sections",
   },
   aid: {
     title: {
@@ -136,10 +136,10 @@ export const verifiedResources = {
   },
   legalAct: {
     title: {
-      en: "Legal Services Authorities Act, 1987 — NALSA",
-      kn: "ಕಾನೂನು ಸೇವಾ ಪ್ರಾಧಿಕಾರಗಳ ಕಾಯ್ದೆ, 1987 — NALSA",
+      en: "Legal Services Authorities Act, 1987 — India Code",
+      kn: "ಕಾನೂನು ಸೇವಾ ಪ್ರಾಧಿಕಾರಗಳ ಕಾಯ್ದೆ, 1987 — ಇಂಡಿಯಾ ಕೋಡ್",
     },
-    url: "https://cdnbbsr.s3waas.gov.in/s32e45f93088c7db59767efef516b306aa/uploads/2025/04/202504081796627129.pdf",
+    url: "https://indiacode.gov.in/act/a742f03e-3129-4b8d-8dda-af2a36190b18/sections",
   },
   karnatakaAid: {
     title: {
@@ -157,17 +157,17 @@ export const verifiedResources = {
   },
   jj: {
     title: {
-      en: "Juvenile Justice (Care and Protection of Children) Act, 2015 — CARA",
-      kn: "ಬಾಲ ನ್ಯಾಯ (ಮಕ್ಕಳ ಆರೈಕೆ ಮತ್ತು ರಕ್ಷಣೆ) ಕಾಯ್ದೆ, 2015 — CARA",
+      en: "Juvenile Justice (Care and Protection of Children) Act, 2015 — India Code",
+      kn: "ಬಾಲ ನ್ಯಾಯ (ಮಕ್ಕಳ ಆರೈಕೆ ಮತ್ತು ರಕ್ಷಣೆ) ಕಾಯ್ದೆ, 2015 — ಇಂಡಿಯಾ ಕೋಡ್",
     },
-    url: "https://cara.wcd.gov.in/pdf/jj%20act%202015.pdf",
+    url: "https://indiacode.gov.in/act/bfa75673-9ac9-4ce8-b5cf-836472c94203/sections",
   },
   childLabour: {
     title: {
-      en: "Child and Adolescent Labour (Prohibition and Regulation) Act, 1986",
-      kn: "ಬಾಲ ಮತ್ತು ಕಿಶೋರ ಕಾರ್ಮಿಕ (ನಿಷೇಧ ಮತ್ತು ನಿಯಂತ್ರಣ) ಕಾಯ್ದೆ, 1986",
+      en: "Child and Adolescent Labour (Prohibition and Regulation) Act, 1986 — India Code",
+      kn: "ಬಾಲ ಮತ್ತು ಕಿಶೋರ ಕಾರ್ಮಿಕ (ನಿಷೇಧ ಮತ್ತು ನಿಯಂತ್ರಣ) ಕಾಯ್ದೆ, 1986 — ಇಂಡಿಯಾ ಕೋಡ್",
     },
-    url: "https://www.labour.gov.in/static/uploads/2025/06/2e8a5a3a8a785a9a96569af94290aee7.pdf",
+    url: "https://indiacode.gov.in/act/1fe940f9-b6ed-4d97-871c-587007b16632/sections",
   },
   childHelp: {
     title: {
@@ -178,10 +178,10 @@ export const verifiedResources = {
   },
   senior: {
     title: {
-      en: "Maintenance and Welfare of Parents and Senior Citizens Act, 2007 — APSLSA",
-      kn: "ಪೋಷಕರು ಮತ್ತು ಹಿರಿಯ ನಾಗರಿಕರ ಪಾಲನೆ ಮತ್ತು ಕಲ್ಯಾಣ ಕಾಯ್ದೆ, 2007 — APSLSA",
+      en: "Maintenance and Welfare of Parents and Senior Citizens Act, 2007 — India Code",
+      kn: "ಪೋಷಕರು ಮತ್ತು ಹಿರಿಯ ನಾಗರಿಕರ ಪಾಲನೆ ಮತ್ತು ಕಲ್ಯಾಣ ಕಾಯ್ದೆ, 2007 — ಇಂಡಿಯಾ ಕೋಡ್",
     },
-    url: "https://cdnbbsr.s3waas.gov.in/s39b6309f409265da22b33fecebd858e04/uploads/2025/09/20250926292846188.pdf",
+    url: "https://indiacode.gov.in/act/2cc52f43-b784-447c-b84e-38cebfda552e/sections",
   },
   seniorSupport: {
     title: {
@@ -192,10 +192,10 @@ export const verifiedResources = {
   },
   ppv: {
     title: {
-      en: "Protection of Plant Varieties and Farmers’ Rights Act, 2001 — PPV&FR Authority",
-      kn: "ಸಸ್ಯ ತಳಿಗಳು ಮತ್ತು ರೈತರ ಹಕ್ಕುಗಳ ಸಂರಕ್ಷಣಾ ಕಾಯ್ದೆ, 2001 — PPV&FR ಪ್ರಾಧಿಕಾರ",
+      en: "Protection of Plant Varieties and Farmers’ Rights Act, 2001 — India Code",
+      kn: "ಸಸ್ಯ ತಳಿಗಳು ಮತ್ತು ರೈತರ ಹಕ್ಕುಗಳ ಸಂರಕ್ಷಣಾ ಕಾಯ್ದೆ, 2001 — ಇಂಡಿಯಾ ಕೋಡ್",
     },
-    url: "https://plantauthority.gov.in/sites/default/files/ppvfract2001.pdf",
+    url: "https://indiacode.gov.in/act/66408705-b196-477f-9229-dc633f393a23/sections",
   },
   ppvAuthority: {
     title: {
@@ -213,10 +213,10 @@ export const verifiedResources = {
   },
   msme: {
     title: {
-      en: "MSME Development Act, 2006 — Development Commissioner, MSME",
-      kn: "MSME ಅಭಿವೃದ್ಧಿ ಕಾಯ್ದೆ, 2006 — ಅಭಿವೃದ್ಧಿ ಆಯುಕ್ತರು, MSME",
+      en: "MSME Development Act, 2006 — India Code",
+      kn: "MSME ಅಭಿವೃದ್ಧಿ ಕಾಯ್ದೆ, 2006 — ಇಂಡಿಯಾ ಕೋಡ್",
     },
-    url: "https://www.dcmsme.gov.in/msmed2006.pdf",
+    url: "https://indiacode.gov.in/act/86ae7935-56dd-41ee-b005-64e41f8548e3/sections",
   },
   msmeHelp: {
     title: {
@@ -231,6 +231,20 @@ export const verifiedResources = {
       kn: "MSME ತಡವಾದ ಪಾವತಿ ನಿಯಮಗಳು ಮತ್ತು ಸೌಲಭ್ಯ ಮಂಡಳಿಯ ಮಾರ್ಗದರ್ಶನ",
     },
     url: "https://ramp.msme.gov.in/ramp/sites/default/files/2026-05/msefc.pdf",
+  },
+  inheritance: {
+    title: {
+      en: "Hindu Succession Act, 1956 — India Code (where applicable)",
+      kn: "ಹಿಂದೂ ಉತ್ತರಾಧಿಕಾರ ಕಾಯ್ದೆ, 1956 — ಇಂಡಿಯಾ ಕೋಡ್ (ಅನ್ವಯಿಸಿದಲ್ಲಿ)",
+    },
+    url: "https://indiacode.gov.in/act/3371dabc-b1ab-4bb1-874d-0411dd1c44bd/sections",
+  },
+  indiaCode: {
+    title: {
+      en: "India Code — official legislation catalogue",
+      kn: "ಇಂಡಿಯಾ ಕೋಡ್ — ಅಧಿಕೃತ ಕಾನೂನುಗಳ ಪಟ್ಟಿಕೆ",
+    },
+    url: "https://indiacode.gov.in/collections/69a0c1fb-7b22-4481-b16a-1dc59b5d02e6",
   },
 } satisfies Record<string, AuditedResource>;
 
@@ -250,26 +264,6 @@ export const reviewResources = {
     title: {
       en: "Emergency Response Support System — 112 website",
       kn: "ತುರ್ತು ಪ್ರತಿಕ್ರಿಯೆ ಬೆಂಬಲ ವ್ಯವಸ್ಥೆ — 112 ಜಾಲತಾಣ",
-    },
-    review: {
-      en: "Link needs review — access or current document could not be confirmed.",
-      kn: "ಲಿಂಕ್ ಪರಿಶೀಲನೆ ಅಗತ್ಯ — ಪ್ರವೇಶ ಅಥವಾ ಪ್ರಸ್ತುತ ದಾಖಲೆಯನ್ನು ದೃಢೀಕರಿಸಲಾಗಿಲ್ಲ.",
-    },
-  },
-  indiaCode: {
-    title: {
-      en: "India Code — official legislation catalogue",
-      kn: "ಇಂಡಿಯಾ ಕೋಡ್ — ಅಧಿಕೃತ ಕಾನೂನುಗಳ ಪಟ್ಟಿಕೆ",
-    },
-    review: {
-      en: "Link needs review — access or current document could not be confirmed.",
-      kn: "ಲಿಂಕ್ ಪರಿಶೀಲನೆ ಅಗತ್ಯ — ಪ್ರವೇಶ ಅಥವಾ ಪ್ರಸ್ತುತ ದಾಖಲೆಯನ್ನು ದೃಢೀಕರಿಸಲಾಗಿಲ್ಲ.",
-    },
-  },
-  inheritance: {
-    title: {
-      en: "Hindu Succession Act, 1956 — current consolidated text (where applicable)",
-      kn: "ಹಿಂದೂ ಉತ್ತರಾಧಿಕಾರ ಕಾಯ್ದೆ, 1956 — ಪ್ರಸ್ತುತ ಸಂಯೋಜಿತ ಪಠ್ಯ (ಅನ್ವಯಿಸಿದಲ್ಲಿ)",
     },
     review: {
       en: "Link needs review — access or current document could not be confirmed.",

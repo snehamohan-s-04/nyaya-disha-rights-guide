@@ -232,7 +232,7 @@ export const topicGuideDetails: Record<string, TopicGuideDetails> = {
     law: { en: "Property and tenancy rules vary by state, type of property and personal-law context", kn: "ಆಸ್ತಿ ಮತ್ತು ಬಾಡಿಗೆ ನಿಯಮಗಳು ರಾಜ್ಯ, ಆಸ್ತಿಯ ವಿಧ ಮತ್ತು ವೈಯಕ್ತಿಕ ಕಾನೂನು ಸಂದರ್ಭದಂತೆ ಬದಲಾಗುತ್ತವೆ" },
     purpose: { en: "Written records and applicable local rules help clarify ownership, tenancy and inheritance questions. No single rule covers every property dispute.", kn: "ಬರಹದ ದಾಖಲೆಗಳು ಮತ್ತು ಅನ್ವಯಿಸುವ ಸ್ಥಳೀಯ ನಿಯಮಗಳು ಒಡೆತನ, ಬಾಡಿಗೆ ಮತ್ತು ಆನುವಂಶಿಕ ಪ್ರಶ್ನೆಗಳನ್ನು ಸ್ಪಷ್ಟಪಡಿಸುತ್ತವೆ. ಒಂದೇ ನಿಯಮ ಎಲ್ಲ ಆಸ್ತಿ ವಿವಾದಗಳಿಗೂ ಅನ್ವಯಿಸುವುದಿಲ್ಲ." },
     situations: [{ en: "A tenant is asked to leave unexpectedly. They can keep the rental agreement, receipts and notices, and seek local advice before taking action because state rules and the agreement matter.", kn: "ಬಾಡಿಗೆದಾರರನ್ನು ಅನಿರೀಕ್ಷಿತವಾಗಿ ಮನೆ ಖಾಲಿ ಮಾಡಲು ಕೇಳಿದರೆ, ಬಾಡಿಗೆ ಒಪ್ಪಂದ, ರಸೀದಿ ಮತ್ತು ನೋಟಿಸ್ ಉಳಿಸಿ, ಕ್ರಮ ಕೈಗೊಳ್ಳುವ ಮೊದಲು ಸ್ಥಳೀಯ ಸಲಹೆ ಪಡೆಯಬಹುದು; ರಾಜ್ಯದ ನಿಯಮ ಮತ್ತು ಒಪ್ಪಂದ ಮುಖ್ಯ." }],
-    resources: [verifiedResources.aid, verifiedResources.karnatakaAid, reviewResources.inheritance, reviewResources.land],
+    resources: [verifiedResources.aid, verifiedResources.karnatakaAid, verifiedResources.inheritance, reviewResources.land],
   },
   police: {
     law: { en: "Bharatiya Nagarik Suraksha Sanhita, 2023 and other applicable criminal laws", kn: "ಭಾರತೀಯ ನಾಗರಿಕ ಸುರಕ್ಷಾ ಸಂಹಿತೆ, 2023 ಮತ್ತು ಅನ್ವಯಿಸುವ ಇತರ ಅಪರಾಧ ಕಾನೂನುಗಳು" },

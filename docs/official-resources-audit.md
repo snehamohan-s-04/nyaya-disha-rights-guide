@@ -2,6 +2,8 @@
 
 Checked: **6 December 2026 (UTC)**.
 
+**Historical audit:** superseded by [the India Code migration repair report](official-resource-migration-audit.md), which restores verified new-portal records and updates the totals to 35 verified / 5 review-only resources.
+
 ## Scope and result
 
 - All **8 citizen categories**, **26 category-to-topic entries**, and **15 distinct topic detail pages** audited, including the traffic guide accessible outside category cards.

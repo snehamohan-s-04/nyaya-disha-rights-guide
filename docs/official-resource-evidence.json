@@ -1,5 +1,6 @@
 {
   "checkedAt": "2026-12-06",
+  "checkedAtUtc": "2026-12-06T06:53:57.841645+00:00",
   "verified": {
     "constitution": {
       "url": "https://www.legislative.gov.in/static/uploads/2025/07/95ef471035ee0b5e4e5b1cac3d3584c1.pdf",
@@ -9,30 +10,34 @@
       },
       "checkedAt": "2026-12-06",
       "expectedContent": "THE CONSTITUTION OF INDIA",
-      "method": "Live website-fetch rendered page or PDF text; successful response and topic/title match inspected",
+      "method": "Rechecked with live zero-cache rendered page/PDF fetch; named Act, service or government guidance matched extracted content",
       "status": 200
     },
     "it": {
-      "url": "https://www.meity.gov.in/static/uploads/2024/03/ITbill_2000.pdf",
+      "url": "https://indiacode.gov.in/act/d41fe391-b9c0-40b1-afdc-ad034c7ac62f/sections",
       "title": {
-        "en": "Information Technology Act, 2000 — MeitY",
-        "kn": "ಮಾಹಿತಿ ತಂತ್ರಜ್ಞಾನ ಕಾಯ್ದೆ, 2000 — MeitY"
+        "en": "Information Technology Act, 2000 — India Code",
+        "kn": "ಮಾಹಿತಿ ತಂತ್ರಜ್ಞಾನ ಕಾಯ್ದೆ, 2000 — ಇಂಡಿಯಾ ಕೋಡ್"
       },
       "checkedAt": "2026-12-06",
-      "expectedContent": "INFORMATION TECHNOLOGY ACT",
-      "method": "Live website-fetch rendered page or PDF text; successful response and topic/title match inspected",
-      "status": 200
+      "expectedContent": "The Information Technology Act, 2000",
+      "method": "Discovered via live India Code central-law search; Act title/year and sections opened in Chromium; independent zero-cache rendered fetch confirmed named Act, not homepage",
+      "status": 200,
+      "previousDestination": "https://www.meity.gov.in/static/uploads/2024/03/ITbill_2000.pdf",
+      "discoveryCollection": "https://indiacode.gov.in/collections/69a0c1fb-7b22-4481-b16a-1dc59b5d02e6"
     },
     "consumer": {
-      "url": "https://consumeraffairs.gov.in/public/upload/files/CP%20Act%202019_1732700731.pdf",
+      "url": "https://indiacode.gov.in/act/1b6c1754-47b1-411e-9607-1712a9caf368/sections",
       "title": {
-        "en": "Consumer Protection Act, 2019 — Department of Consumer Affairs",
-        "kn": "ಗ್ರಾಹಕ ಸಂರಕ್ಷಣಾ ಕಾಯ್ದೆ, 2019 — ಗ್ರಾಹಕ ವ್ಯವಹಾರಗಳ ಇಲಾಖೆ"
+        "en": "Consumer Protection Act, 2019 — India Code",
+        "kn": "ಗ್ರಾಹಕ ಸಂರಕ್ಷಣಾ ಕಾಯ್ದೆ, 2019 — ಇಂಡಿಯಾ ಕೋಡ್"
       },
       "checkedAt": "2026-12-06",
-      "expectedContent": "CONSUMER PROTECTION ACT",
-      "method": "Live website-fetch rendered page or PDF text; successful response and topic/title match inspected",
-      "status": 200
+      "expectedContent": "The Consumer Protection Act, 2019",
+      "method": "Discovered via live India Code central-law search; Act title/year and sections opened in Chromium; independent zero-cache rendered fetch confirmed named Act, not homepage",
+      "status": 200,
+      "previousDestination": "https://consumeraffairs.gov.in/public/upload/files/CP%20Act%202019_1732700731.pdf",
+      "discoveryCollection": "https://indiacode.gov.in/collections/69a0c1fb-7b22-4481-b16a-1dc59b5d02e6"
     },
     "consumerHelp": {
       "url": "https://consumerhelpline.gov.in/public/about",
@@ -42,30 +47,34 @@
       },
       "checkedAt": "2026-12-06",
       "expectedContent": "About this portal",
-      "method": "Live website-fetch rendered page or PDF text; successful response and topic/title match inspected",
+      "method": "Rechecked with live zero-cache rendered page/PDF fetch; named Act, service or government guidance matched extracted content",
       "status": 200
     },
     "posh": {
-      "url": "https://wcd.gov.in/documents/uploaded/1710219823.pdf",
+      "url": "https://indiacode.gov.in/act/6497706b-d8a5-4486-a968-9975498de966/sections",
       "title": {
-        "en": "POSH Act, 2013 — Ministry of Women and Child Development",
-        "kn": "ಕಾರ್ಯಸ್ಥಳದ ಲೈಂಗಿಕ ಕಿರುಕುಳ ತಡೆ ಕಾಯ್ದೆ, 2013 — ಮಹಿಳಾ ಮತ್ತು ಮಕ್ಕಳ ಅಭಿವೃದ್ಧಿ ಸಚಿವಾಲಯ"
+        "en": "POSH Act, 2013 — India Code",
+        "kn": "ಕಾರ್ಯಸ್ಥಳದ ಲೈಂಗಿಕ ಕಿರುಕುಳ ತಡೆ ಕಾಯ್ದೆ, 2013 — ಇಂಡಿಯಾ ಕೋಡ್"
       },
       "checkedAt": "2026-12-06",
-      "expectedContent": "SEXUAL HARASSMENT OF WOMEN AT WORKPLACE",
-      "method": "Live website-fetch rendered page or PDF text; successful response and topic/title match inspected",
-      "status": 200
+      "expectedContent": "The Sexual Harassment of Women at Workplace (Prevention, Prohibition and Redressal) Act, 2013",
+      "method": "Discovered via live India Code central-law search; Act title/year and sections opened in Chromium; independent zero-cache rendered fetch confirmed named Act, not homepage",
+      "status": 200,
+      "previousDestination": "https://wcd.gov.in/documents/uploaded/1710219823.pdf",
+      "discoveryCollection": "https://indiacode.gov.in/collections/69a0c1fb-7b22-4481-b16a-1dc59b5d02e6"
     },
     "dv": {
-      "url": "https://wcd.gov.in/documents/uploaded/1710219616.pdf",
+      "url": "https://indiacode.gov.in/act/4311e86f-7d98-40b6-8a80-2195278207cb/sections",
       "title": {
-        "en": "Protection of Women from Domestic Violence Act, 2005 — MWCD",
-        "kn": "ಮಹಿಳೆಯರ ಗೃಹ ಹಿಂಸೆಯಿಂದ ರಕ್ಷಣಾ ಕಾಯ್ದೆ, 2005 — MWCD"
+        "en": "Protection of Women from Domestic Violence Act, 2005 — India Code",
+        "kn": "ಮಹಿಳೆಯರ ಗೃಹ ಹಿಂಸೆಯಿಂದ ರಕ್ಷಣಾ ಕಾಯ್ದೆ, 2005 — ಇಂಡಿಯಾ ಕೋಡ್"
       },
       "checkedAt": "2026-12-06",
-      "expectedContent": "PROTECTION OF WOMEN FROM DOMESTIC VIOLENCE ACT",
-      "method": "Live website-fetch rendered page or PDF text; successful response and topic/title match inspected",
-      "status": 200
+      "expectedContent": "The Protection of Women from Domestic Violence Act, 2005",
+      "method": "Discovered via live India Code central-law search; Act title/year and sections opened in Chromium; independent zero-cache rendered fetch confirmed named Act, not homepage",
+      "status": 200,
+      "previousDestination": "https://wcd.gov.in/documents/uploaded/1710219616.pdf",
+      "discoveryCollection": "https://indiacode.gov.in/collections/69a0c1fb-7b22-4481-b16a-1dc59b5d02e6"
     },
     "womenHelp": {
       "url": "https://wcd.gov.in/offerings/women--helpline--scheme",
@@ -75,19 +84,21 @@
       },
       "checkedAt": "2026-12-06",
       "expectedContent": "Women Helpline 181",
-      "method": "Live website-fetch rendered page or PDF text; successful response and topic/title match inspected",
+      "method": "Rechecked with live zero-cache rendered page/PDF fetch; named Act, service or government guidance matched extracted content",
       "status": 200
     },
     "rte": {
-      "url": "https://ncpcr.gov.in/public/viewPdf/165648731362bbfd919b782_right-of-children-to-free-and-compulsory-education-act-2009.pdf",
+      "url": "https://indiacode.gov.in/act/f56d1ae7-9bbb-40cd-95ab-193eb5a5daaa/sections",
       "title": {
-        "en": "Right to Education Act, 2009 — NCPCR",
-        "kn": "ಶಿಕ್ಷಣದ ಹಕ್ಕು ಕಾಯ್ದೆ, 2009 — NCPCR"
+        "en": "Right to Education Act, 2009 — India Code",
+        "kn": "ಶಿಕ್ಷಣದ ಹಕ್ಕು ಕಾಯ್ದೆ, 2009 — ಇಂಡಿಯಾ ಕೋಡ್"
       },
       "checkedAt": "2026-12-06",
-      "expectedContent": "FREE AND COMPULSORY EDUCATION",
-      "method": "Live website-fetch rendered page or PDF text; successful response and topic/title match inspected",
-      "status": 200
+      "expectedContent": "The Right of Children to Free and Compulsory Education Act, 2009",
+      "method": "Discovered via live India Code central-law search; Act title/year and sections opened in Chromium; independent zero-cache rendered fetch confirmed named Act, not homepage",
+      "status": 200,
+      "previousDestination": "https://ncpcr.gov.in/public/viewPdf/165648731362bbfd919b782_right-of-children-to-free-and-compulsory-education-act-2009.pdf",
+      "discoveryCollection": "https://indiacode.gov.in/collections/69a0c1fb-7b22-4481-b16a-1dc59b5d02e6"
     },
     "rteRules": {
       "url": "https://ncpcr.gov.in/public/viewPdf/165648735562bbfdbb1b959_right-of-children-to-free-and-compulsory-education-rules-2010-english-and-hindi.pdf",
@@ -97,7 +108,7 @@
       },
       "checkedAt": "2026-12-06",
       "expectedContent": "Free and Compulsory Education Rules",
-      "method": "Live website-fetch rendered page or PDF text; successful response and topic/title match inspected",
+      "method": "Rechecked with live zero-cache rendered page/PDF fetch; named Act, service or government guidance matched extracted content",
       "status": 200
     },
     "anti": {
@@ -108,7 +119,7 @@
       },
       "checkedAt": "2026-12-06",
       "expectedContent": "1800-180-5522",
-      "method": "Live website-fetch rendered page or PDF text; successful response and topic/title match inspected",
+      "method": "Rechecked with live zero-cache rendered page/PDF fetch; named Act, service or government guidance matched extracted content",
       "status": 200
     },
     "antiRules": {
@@ -119,41 +130,47 @@
       },
       "checkedAt": "2026-12-06",
       "expectedContent": "Regulations on curbing",
-      "method": "Live website-fetch rendered page or PDF text; successful response and topic/title match inspected",
+      "method": "Rechecked with live zero-cache rendered page/PDF fetch; named Act, service or government guidance matched extracted content",
       "status": 200
     },
     "wages": {
-      "url": "https://www.labour.gov.in/static/uploads/2025/06/c328da14bbb15fc4ad571dc33e7a4ab3.pdf",
+      "url": "https://indiacode.gov.in/act/77a51a9b-c4c0-455c-809c-13d2efb3c8e5/sections",
       "title": {
-        "en": "Code on Wages, 2019 — Ministry of Labour and Employment",
-        "kn": "ವೇತನ ಸಂಹಿತೆ, 2019 — ಕಾರ್ಮಿಕ ಮತ್ತು ಉದ್ಯೋಗ ಸಚಿವಾಲಯ"
+        "en": "Code on Wages, 2019 — India Code",
+        "kn": "ವೇತನ ಸಂಹಿತೆ, 2019 — ಇಂಡಿಯಾ ಕೋಡ್"
       },
       "checkedAt": "2026-12-06",
-      "expectedContent": "CODE ON WAGES",
-      "method": "Live website-fetch rendered page or PDF text; successful response and topic/title match inspected",
-      "status": 200
+      "expectedContent": "The Code on Wages, 2019",
+      "method": "Discovered via live India Code central-law search; Act title/year and sections opened in Chromium; independent zero-cache rendered fetch confirmed named Act, not homepage",
+      "status": 200,
+      "previousDestination": "https://www.labour.gov.in/static/uploads/2025/06/c328da14bbb15fc4ad571dc33e7a4ab3.pdf",
+      "discoveryCollection": "https://indiacode.gov.in/collections/69a0c1fb-7b22-4481-b16a-1dc59b5d02e6"
     },
     "osh": {
-      "url": "https://www.labour.gov.in/static/uploads/2025/07/e0971b414d2951d58dd958ecec9c8c09.pdf",
+      "url": "https://indiacode.gov.in/act/68f0e43a-9120-4028-8e08-0f63f5a0e061/sections",
       "title": {
-        "en": "Occupational Safety, Health and Working Conditions Code, 2020",
-        "kn": "ಔದ್ಯೋಗಿಕ ಸುರಕ್ಷತೆ, ಆರೋಗ್ಯ ಮತ್ತು ಕೆಲಸದ ಪರಿಸ್ಥಿತಿಗಳ ಸಂಹಿತೆ, 2020"
+        "en": "Occupational Safety, Health and Working Conditions Code, 2020 — India Code",
+        "kn": "ಔದ್ಯೋಗಿಕ ಸುರಕ್ಷತೆ, ಆರೋಗ್ಯ ಮತ್ತು ಕೆಲಸದ ಪರಿಸ್ಥಿತಿಗಳ ಸಂಹಿತೆ, 2020 — ಇಂಡಿಯಾ ಕೋಡ್"
       },
       "checkedAt": "2026-12-06",
-      "expectedContent": "OCCUPATIONAL SAFETY",
-      "method": "Live website-fetch rendered page or PDF text; successful response and topic/title match inspected",
-      "status": 200
+      "expectedContent": "The Occupational Safety, Health and Working Conditions Code, 2020",
+      "method": "Discovered via live India Code central-law search; Act title/year and sections opened in Chromium; independent zero-cache rendered fetch confirmed named Act, not homepage",
+      "status": 200,
+      "previousDestination": "https://www.labour.gov.in/static/uploads/2025/07/e0971b414d2951d58dd958ecec9c8c09.pdf",
+      "discoveryCollection": "https://indiacode.gov.in/collections/69a0c1fb-7b22-4481-b16a-1dc59b5d02e6"
     },
     "social": {
-      "url": "https://www.labour.gov.in/static/uploads/2025/07/b0620548445580767b5c0d18c95c26f7.pdf",
+      "url": "https://indiacode.gov.in/act/1105cbcb-a765-4321-9758-8b92289371ac/sections",
       "title": {
-        "en": "Code on Social Security, 2020 — maternity benefits (Chapter VI)",
-        "kn": "ಸಾಮಾಜಿಕ ಭದ್ರತಾ ಸಂಹಿತೆ, 2020 — ಮಾತೃತ್ವ ಸೌಲಭ್ಯಗಳು (ಅಧ್ಯಾಯ VI)"
+        "en": "Code on Social Security, 2020 — India Code",
+        "kn": "ಸಾಮಾಜಿಕ ಭದ್ರತಾ ಸಂಹಿತೆ, 2020 — ಇಂಡಿಯಾ ಕೋಡ್"
       },
       "checkedAt": "2026-12-06",
-      "expectedContent": "CODE ON SOCIAL SECURITY",
-      "method": "Live website-fetch rendered page or PDF text; successful response and topic/title match inspected",
-      "status": 200
+      "expectedContent": "The Code on Social Security, 2020",
+      "method": "Discovered via live India Code central-law search; Act title/year and sections opened in Chromium; independent zero-cache rendered fetch confirmed named Act, not homepage",
+      "status": 200,
+      "previousDestination": "https://www.labour.gov.in/static/uploads/2025/07/b0620548445580767b5c0d18c95c26f7.pdf",
+      "discoveryCollection": "https://indiacode.gov.in/collections/69a0c1fb-7b22-4481-b16a-1dc59b5d02e6"
     },
     "compliance": {
       "url": "https://www.labour.gov.in/static/uploads/2026/02/83978455025732b99b0165def80ab171.pdf",
@@ -163,41 +180,47 @@
       },
       "checkedAt": "2026-12-06",
       "expectedContent": "Compliance Handbook for Employers",
-      "method": "Live website-fetch rendered page or PDF text; successful response and topic/title match inspected",
+      "method": "Rechecked with live zero-cache rendered page/PDF fetch; named Act, service or government guidance matched extracted content",
       "status": 200
     },
     "bnss": {
-      "url": "https://www.ncrb.mha.gov.in/uploads/SankalanPortal/DownloadPDF/BNSS2023.pdf",
+      "url": "https://indiacode.gov.in/act/72592ac7-d084-4545-95d3-0c98dc49fac3/sections",
       "title": {
-        "en": "Bharatiya Nagarik Suraksha Sanhita, 2023 — NCRB",
-        "kn": "ಭಾರತೀಯ ನಾಗರಿಕ ಸುರಕ್ಷಾ ಸಂಹಿತೆ, 2023 — NCRB"
+        "en": "Bharatiya Nagarik Suraksha Sanhita, 2023 — India Code",
+        "kn": "ಭಾರತೀಯ ನಾಗರಿಕ ಸುರಕ್ಷಾ ಸಂಹಿತೆ, 2023 — ಇಂಡಿಯಾ ಕೋಡ್"
       },
       "checkedAt": "2026-12-06",
-      "expectedContent": "BHARATIYA NAGARIK SURAKSHA SANHITA",
-      "method": "Live website-fetch rendered page or PDF text; successful response and topic/title match inspected",
-      "status": 200
+      "expectedContent": "The Bharatiya Nagarik Suraksha Sanhita, 2023",
+      "method": "Discovered via live India Code central-law search; Act title/year and sections opened in Chromium; independent zero-cache rendered fetch confirmed named Act, not homepage",
+      "status": 200,
+      "previousDestination": "https://www.ncrb.mha.gov.in/uploads/SankalanPortal/DownloadPDF/BNSS2023.pdf",
+      "discoveryCollection": "https://indiacode.gov.in/collections/69a0c1fb-7b22-4481-b16a-1dc59b5d02e6"
     },
     "motor": {
-      "url": "https://sarathi.parivahan.gov.in/sarathicms/api/v1/get-resource/VnNmVWpLTGdwSGpib001NHNyMnMxRVRYbiszV281MFpzandIMno1WXFjaz0=",
+      "url": "https://indiacode.gov.in/act/2bbbcc40-38f1-4b15-ae94-646b85db4ee7/sections",
       "title": {
-        "en": "Motor Vehicles Act, 1988 — Parivahan",
-        "kn": "ಮೋಟಾರು ವಾಹನಗಳ ಕಾಯ್ದೆ, 1988 — ಪರಿವಹನ"
+        "en": "Motor Vehicles Act, 1988 — India Code",
+        "kn": "ಮೋಟಾರು ವಾಹನಗಳ ಕಾಯ್ದೆ, 1988 — ಇಂಡಿಯಾ ಕೋಡ್"
       },
       "checkedAt": "2026-12-06",
-      "expectedContent": "THE MOTOR VEHICLES ACT",
-      "method": "Live website-fetch rendered page or PDF text; successful response and topic/title match inspected",
-      "status": 200
+      "expectedContent": "The Motor Vehicles Act, 1988",
+      "method": "Discovered via live India Code central-law search; Act title/year and sections opened in Chromium; independent zero-cache rendered fetch confirmed named Act, not homepage",
+      "status": 200,
+      "previousDestination": "https://sarathi.parivahan.gov.in/sarathicms/api/v1/get-resource/VnNmVWpLTGdwSGpib001NHNyMnMxRVRYbiszV281MFpzandIMno1WXFjaz0=",
+      "discoveryCollection": "https://indiacode.gov.in/collections/69a0c1fb-7b22-4481-b16a-1dc59b5d02e6"
     },
     "marriage": {
-      "url": "https://igrsup.gov.in/prernadoc/Adhiniyam/pdfMarriage/hinduMarriageAct.pdf",
+      "url": "https://indiacode.gov.in/act/33e4083a-e967-4091-b91f-915b4d3f95a8/sections",
       "title": {
-        "en": "Hindu Marriage Act, 1955 — official statutory text (where applicable)",
-        "kn": "ಹಿಂದೂ ವಿವಾಹ ಕಾಯ್ದೆ, 1955 — ಅಧಿಕೃತ ಕಾನೂನು ಪಠ್ಯ (ಅನ್ವಯಿಸಿದಲ್ಲಿ)"
+        "en": "Hindu Marriage Act, 1955 — India Code",
+        "kn": "ಹಿಂದೂ ವಿವಾಹ ಕಾಯ್ದೆ, 1955 — ಇಂಡಿಯಾ ಕೋಡ್"
       },
       "checkedAt": "2026-12-06",
-      "expectedContent": "Hindu Marriage Act, 1955",
-      "method": "Live website-fetch rendered page or PDF text; successful response and topic/title match inspected",
-      "status": 200
+      "expectedContent": "The Hindu Marriage Act, 1955",
+      "method": "Discovered via live India Code central-law search; Act title/year and sections opened in Chromium; independent zero-cache rendered fetch confirmed named Act, not homepage",
+      "status": 200,
+      "previousDestination": "https://igrsup.gov.in/prernadoc/Adhiniyam/pdfMarriage/hinduMarriageAct.pdf",
+      "discoveryCollection": "https://indiacode.gov.in/collections/69a0c1fb-7b22-4481-b16a-1dc59b5d02e6"
     },
     "aid": {
       "url": "https://nalsa.gov.in/legal-aid/",
@@ -207,19 +230,21 @@
       },
       "checkedAt": "2026-12-06",
       "expectedContent": "Legal Aid",
-      "method": "Live website-fetch rendered page or PDF text; successful response and topic/title match inspected",
+      "method": "Rechecked with live zero-cache rendered page/PDF fetch; named Act, service or government guidance matched extracted content",
       "status": 200
     },
     "legalAct": {
-      "url": "https://cdnbbsr.s3waas.gov.in/s32e45f93088c7db59767efef516b306aa/uploads/2025/04/202504081796627129.pdf",
+      "url": "https://indiacode.gov.in/act/a742f03e-3129-4b8d-8dda-af2a36190b18/sections",
       "title": {
-        "en": "Legal Services Authorities Act, 1987 — NALSA",
-        "kn": "ಕಾನೂನು ಸೇವಾ ಪ್ರಾಧಿಕಾರಗಳ ಕಾಯ್ದೆ, 1987 — NALSA"
+        "en": "Legal Services Authorities Act, 1987 — India Code",
+        "kn": "ಕಾನೂನು ಸೇವಾ ಪ್ರಾಧಿಕಾರಗಳ ಕಾಯ್ದೆ, 1987 — ಇಂಡಿಯಾ ಕೋಡ್"
       },
       "checkedAt": "2026-12-06",
-      "expectedContent": "THE LEGAL SERVICES AUTHORITIES ACT",
-      "method": "Live website-fetch rendered page or PDF text; successful response and topic/title match inspected",
-      "status": 200
+      "expectedContent": "The Legal Services Authorities Act, 1987",
+      "method": "Discovered via live India Code central-law search; Act title/year and sections opened in Chromium; independent zero-cache rendered fetch confirmed named Act, not homepage",
+      "status": 200,
+      "previousDestination": "https://cdnbbsr.s3waas.gov.in/s32e45f93088c7db59767efef516b306aa/uploads/2025/04/202504081796627129.pdf",
+      "discoveryCollection": "https://indiacode.gov.in/collections/69a0c1fb-7b22-4481-b16a-1dc59b5d02e6"
     },
     "karnatakaAid": {
       "url": "https://karnataka.nalsa.gov.in/acts-and-rules/",
@@ -229,7 +254,7 @@
       },
       "checkedAt": "2026-12-06",
       "expectedContent": "Acts and Rules",
-      "method": "Live website-fetch rendered page or PDF text; successful response and topic/title match inspected",
+      "method": "Rechecked with live zero-cache rendered page/PDF fetch; named Act, service or government guidance matched extracted content",
       "status": 200
     },
     "pocso": {
@@ -240,30 +265,34 @@
       },
       "checkedAt": "2026-12-06",
       "expectedContent": "POCSO",
-      "method": "Live website-fetch rendered page or PDF text; successful response and topic/title match inspected",
+      "method": "Rechecked with live zero-cache rendered page/PDF fetch; named Act, service or government guidance matched extracted content",
       "status": 200
     },
     "jj": {
-      "url": "https://cara.wcd.gov.in/pdf/jj%20act%202015.pdf",
+      "url": "https://indiacode.gov.in/act/bfa75673-9ac9-4ce8-b5cf-836472c94203/sections",
       "title": {
-        "en": "Juvenile Justice (Care and Protection of Children) Act, 2015 — CARA",
-        "kn": "ಬಾಲ ನ್ಯಾಯ (ಮಕ್ಕಳ ಆರೈಕೆ ಮತ್ತು ರಕ್ಷಣೆ) ಕಾಯ್ದೆ, 2015 — CARA"
+        "en": "Juvenile Justice (Care and Protection of Children) Act, 2015 — India Code",
+        "kn": "ಬಾಲ ನ್ಯಾಯ (ಮಕ್ಕಳ ಆರೈಕೆ ಮತ್ತು ರಕ್ಷಣೆ) ಕಾಯ್ದೆ, 2015 — ಇಂಡಿಯಾ ಕೋಡ್"
       },
       "checkedAt": "2026-12-06",
-      "expectedContent": "JUVENILE JUSTICE",
-      "method": "Live website-fetch rendered page or PDF text; successful response and topic/title match inspected",
-      "status": 200
+      "expectedContent": "The Juvenile Justice (Care and Protection of Children) Act, 2015",
+      "method": "Discovered via live India Code central-law search; Act title/year and sections opened in Chromium; independent zero-cache rendered fetch confirmed named Act, not homepage",
+      "status": 200,
+      "previousDestination": "https://cara.wcd.gov.in/pdf/jj%20act%202015.pdf",
+      "discoveryCollection": "https://indiacode.gov.in/collections/69a0c1fb-7b22-4481-b16a-1dc59b5d02e6"
     },
     "childLabour": {
-      "url": "https://www.labour.gov.in/static/uploads/2025/06/2e8a5a3a8a785a9a96569af94290aee7.pdf",
+      "url": "https://indiacode.gov.in/act/1fe940f9-b6ed-4d97-871c-587007b16632/sections",
       "title": {
-        "en": "Child and Adolescent Labour (Prohibition and Regulation) Act, 1986",
-        "kn": "ಬಾಲ ಮತ್ತು ಕಿಶೋರ ಕಾರ್ಮಿಕ (ನಿಷೇಧ ಮತ್ತು ನಿಯಂತ್ರಣ) ಕಾಯ್ದೆ, 1986"
+        "en": "Child and Adolescent Labour (Prohibition and Regulation) Act, 1986 — India Code",
+        "kn": "ಬಾಲ ಮತ್ತು ಕಿಶೋರ ಕಾರ್ಮಿಕ (ನಿಷೇಧ ಮತ್ತು ನಿಯಂತ್ರಣ) ಕಾಯ್ದೆ, 1986 — ಇಂಡಿಯಾ ಕೋಡ್"
       },
       "checkedAt": "2026-12-06",
-      "expectedContent": "CHILD AND ADOLESCENT LABOUR",
-      "method": "Live website-fetch rendered page or PDF text; successful response and topic/title match inspected",
-      "status": 200
+      "expectedContent": "The Child and Adolescent Labour (Prohibition and Regulation) Act, 1986",
+      "method": "Discovered via live India Code central-law search; Act title/year and sections opened in Chromium; independent zero-cache rendered fetch confirmed named Act, not homepage",
+      "status": 200,
+      "previousDestination": "https://www.labour.gov.in/static/uploads/2025/06/2e8a5a3a8a785a9a96569af94290aee7.pdf",
+      "discoveryCollection": "https://indiacode.gov.in/collections/69a0c1fb-7b22-4481-b16a-1dc59b5d02e6"
     },
     "childHelp": {
       "url": "https://wcd.gov.in/offerings/mission-vatsalya-scheme",
@@ -273,19 +302,21 @@
       },
       "checkedAt": "2026-12-06",
       "expectedContent": "Child Helpline",
-      "method": "Live website-fetch rendered page or PDF text; successful response and topic/title match inspected",
+      "method": "Rechecked with live zero-cache rendered page/PDF fetch; named Act, service or government guidance matched extracted content",
       "status": 200
     },
     "senior": {
-      "url": "https://cdnbbsr.s3waas.gov.in/s39b6309f409265da22b33fecebd858e04/uploads/2025/09/20250926292846188.pdf",
+      "url": "https://indiacode.gov.in/act/2cc52f43-b784-447c-b84e-38cebfda552e/sections",
       "title": {
-        "en": "Maintenance and Welfare of Parents and Senior Citizens Act, 2007 — APSLSA",
-        "kn": "ಪೋಷಕರು ಮತ್ತು ಹಿರಿಯ ನಾಗರಿಕರ ಪಾಲನೆ ಮತ್ತು ಕಲ್ಯಾಣ ಕಾಯ್ದೆ, 2007 — APSLSA"
+        "en": "Maintenance and Welfare of Parents and Senior Citizens Act, 2007 — India Code",
+        "kn": "ಪೋಷಕರು ಮತ್ತು ಹಿರಿಯ ನಾಗರಿಕರ ಪಾಲನೆ ಮತ್ತು ಕಲ್ಯಾಣ ಕಾಯ್ದೆ, 2007 — ಇಂಡಿಯಾ ಕೋಡ್"
       },
       "checkedAt": "2026-12-06",
-      "expectedContent": "MAINTENANCE AND WELFARE OF PARENTS",
-      "method": "Live website-fetch rendered page or PDF text; successful response and topic/title match inspected",
-      "status": 200
+      "expectedContent": "The Maintenance and Welfare of Parents and Senior Citizens Act, 2007",
+      "method": "Discovered via live India Code central-law search; Act title/year and sections opened in Chromium; independent zero-cache rendered fetch confirmed named Act, not homepage",
+      "status": 200,
+      "previousDestination": "https://cdnbbsr.s3waas.gov.in/s39b6309f409265da22b33fecebd858e04/uploads/2025/09/20250926292846188.pdf",
+      "discoveryCollection": "https://indiacode.gov.in/collections/69a0c1fb-7b22-4481-b16a-1dc59b5d02e6"
     },
     "seniorSupport": {
       "url": "https://haryana.nalsa.gov.in/scheme/nalsa-legal-services-to-senior-citizens-scheme-2016-2/",
@@ -295,19 +326,21 @@
       },
       "checkedAt": "2026-12-06",
       "expectedContent": "Legal Services to Senior Citizens",
-      "method": "Live website-fetch rendered page or PDF text; successful response and topic/title match inspected",
+      "method": "Rechecked with live zero-cache rendered page/PDF fetch; named Act, service or government guidance matched extracted content",
       "status": 200
     },
     "ppv": {
-      "url": "https://plantauthority.gov.in/sites/default/files/ppvfract2001.pdf",
+      "url": "https://indiacode.gov.in/act/66408705-b196-477f-9229-dc633f393a23/sections",
       "title": {
-        "en": "Protection of Plant Varieties and Farmers’ Rights Act, 2001 — PPV&FR Authority",
-        "kn": "ಸಸ್ಯ ತಳಿಗಳು ಮತ್ತು ರೈತರ ಹಕ್ಕುಗಳ ಸಂರಕ್ಷಣಾ ಕಾಯ್ದೆ, 2001 — PPV&FR ಪ್ರಾಧಿಕಾರ"
+        "en": "Protection of Plant Varieties and Farmers’ Rights Act, 2001 — India Code",
+        "kn": "ಸಸ್ಯ ತಳಿಗಳು ಮತ್ತು ರೈತರ ಹಕ್ಕುಗಳ ಸಂರಕ್ಷಣಾ ಕಾಯ್ದೆ, 2001 — ಇಂಡಿಯಾ ಕೋಡ್"
       },
       "checkedAt": "2026-12-06",
-      "expectedContent": "PLANT VARIETIES",
-      "method": "Live website-fetch rendered page or PDF text; successful response and topic/title match inspected",
-      "status": 200
+      "expectedContent": "The Protection of Plant Varieties and Farmers’ Rights Act, 2001",
+      "method": "Discovered via live India Code central-law search; Act title/year and sections opened in Chromium; independent zero-cache rendered fetch confirmed named Act, not homepage",
+      "status": 200,
+      "previousDestination": "https://plantauthority.gov.in/sites/default/files/ppvfract2001.pdf",
+      "discoveryCollection": "https://indiacode.gov.in/collections/69a0c1fb-7b22-4481-b16a-1dc59b5d02e6"
     },
     "ppvAuthority": {
       "url": "https://plantauthority.gov.in/protection-plant-varieties-and-farmers-rights-act-2001",
@@ -317,7 +350,7 @@
       },
       "checkedAt": "2026-12-06",
       "expectedContent": "Farmers Rights Act",
-      "method": "Live website-fetch rendered page or PDF text; successful response and topic/title match inspected",
+      "method": "Rechecked with live zero-cache rendered page/PDF fetch; named Act, service or government guidance matched extracted content",
       "status": 200
     },
     "pmKisan": {
@@ -328,19 +361,21 @@
       },
       "checkedAt": "2026-12-06",
       "expectedContent": "Know Your Status",
-      "method": "Live website-fetch rendered page or PDF text; successful response and topic/title match inspected",
+      "method": "Rechecked with live zero-cache rendered page/PDF fetch; named Act, service or government guidance matched extracted content",
       "status": 200
     },
     "msme": {
-      "url": "https://www.dcmsme.gov.in/msmed2006.pdf",
+      "url": "https://indiacode.gov.in/act/86ae7935-56dd-41ee-b005-64e41f8548e3/sections",
       "title": {
-        "en": "MSME Development Act, 2006 — Development Commissioner, MSME",
-        "kn": "MSME ಅಭಿವೃದ್ಧಿ ಕಾಯ್ದೆ, 2006 — ಅಭಿವೃದ್ಧಿ ಆಯುಕ್ತರು, MSME"
+        "en": "MSME Development Act, 2006 — India Code",
+        "kn": "MSME ಅಭಿವೃದ್ಧಿ ಕಾಯ್ದೆ, 2006 — ಇಂಡಿಯಾ ಕೋಡ್"
       },
       "checkedAt": "2026-12-06",
-      "expectedContent": "MICRO, SMALL AND MEDIUM ENTERPRISES DEVELOPMENT",
-      "method": "Live website-fetch rendered page or PDF text; successful response and topic/title match inspected",
-      "status": 200
+      "expectedContent": "The Micro, Small and Medium Enterprises Development Act, 2006",
+      "method": "Discovered via live India Code central-law search; Act title/year and sections opened in Chromium; independent zero-cache rendered fetch confirmed named Act, not homepage",
+      "status": 200,
+      "previousDestination": "https://www.dcmsme.gov.in/msmed2006.pdf",
+      "discoveryCollection": "https://indiacode.gov.in/collections/69a0c1fb-7b22-4481-b16a-1dc59b5d02e6"
     },
     "msmeHelp": {
       "url": "https://ramp.msme.gov.in/ramp/RAMP-initiative/msme-samadhaan/msme-samadhaan",
@@ -350,7 +385,7 @@
       },
       "checkedAt": "2026-12-06",
       "expectedContent": "MSME Samadhaan",
-      "method": "Live website-fetch rendered page or PDF text; successful response and topic/title match inspected",
+      "method": "Rechecked with live zero-cache rendered page/PDF fetch; named Act, service or government guidance matched extracted content",
       "status": 200
     },
     "msmeGuidance": {
@@ -361,8 +396,35 @@
       },
       "checkedAt": "2026-12-06",
       "expectedContent": "Delayed Payments",
-      "method": "Live website-fetch rendered page or PDF text; successful response and topic/title match inspected",
+      "method": "Rechecked with live zero-cache rendered page/PDF fetch; named Act, service or government guidance matched extracted content",
       "status": 200
+    },
+    "inheritance": {
+      "url": "https://indiacode.gov.in/act/3371dabc-b1ab-4bb1-874d-0411dd1c44bd/sections",
+      "title": {
+        "en": "Hindu Succession Act, 1956 — India Code (where applicable)",
+        "kn": "ಹಿಂದೂ ಉತ್ತರಾಧಿಕಾರ ಕಾಯ್ದೆ, 1956 — ಇಂಡಿಯಾ ಕೋಡ್ (ಅನ್ವಯಿಸಿದಲ್ಲಿ)"
+      },
+      "checkedAt": "2026-12-06",
+      "expectedContent": "The Hindu Succession Act, 1956",
+      "method": "Discovered via live India Code central-law search; Act title/year and sections opened in Chromium; independent zero-cache rendered fetch confirmed named Act, not homepage",
+      "status": 200,
+      "sectionEvidence": "Section 6 expanded in Chromium: Hindu Succession (Amendment) Act, 2005 (39 of 2005); daughter by birth becomes a coparcener in her own right in the same manner as the son.",
+      "previousDestination": "https://www.indiacode.nic.in/handle/123456789/1713",
+      "discoveryCollection": "https://indiacode.gov.in/collections/69a0c1fb-7b22-4481-b16a-1dc59b5d02e6"
+    },
+    "indiaCode": {
+      "url": "https://indiacode.gov.in/collections/69a0c1fb-7b22-4481-b16a-1dc59b5d02e6",
+      "title": {
+        "en": "India Code — official legislation catalogue",
+        "kn": "ಇಂಡಿಯಾ ಕೋಡ್ — ಅಧಿಕೃತ ಕಾನೂನುಗಳ ಪಟ್ಟಿಕೆ"
+      },
+      "checkedAt": "2026-12-06",
+      "expectedContent": "India Code",
+      "method": "Portal-provided Central Laws collection opened in zero-cache rendered fetch; CENTRAL Laws and actual Act listings inspected, not homepage",
+      "status": 200,
+      "previousDestination": "https://www.indiacode.gov.in/",
+      "discoveryCollection": "https://indiacode.gov.in/collections/69a0c1fb-7b22-4481-b16a-1dc59b5d02e6"
     }
   },
   "review": {
@@ -372,7 +434,8 @@
         "kn": "ರಾಷ್ಟ್ರೀಯ ಸೈಬರ್ ಅಪರಾಧ ವರದಿ ಪೋರ್ಟಲ್"
       },
       "candidateUrl": "https://cybercrime.gov.in",
-      "reason": "The official reporting portal timed out or could not connect during live tests."
+      "reason": "All scraping engines failed to retrieve content from this URL. Engines tried: [fire-engine;chrome-cdp;stealth, fire-engine(retry);chrome-cdp;stealth, pdf, document, image]. This usually happens when: (1) The URL is invalid or the page doesn't exist (404), (2) The website is blocking automated access, (3) The website is down or unreachable, (4) The page requires authentication. Double check the URL is correct and accessible in a browser. If the issue persists, contact us at help@firecrawl.com with your request ID for investigation.",
+      "checkedAt": "2026-12-06"
     },
     "emergency": {
       "title": {
@@ -380,23 +443,8 @@
         "kn": "ತುರ್ತು ಪ್ರತಿಕ್ರಿಯೆ ಬೆಂಬಲ ವ್ಯವಸ್ಥೆ — 112 ಜಾಲತಾಣ"
       },
       "candidateUrl": "https://112.gov.in",
-      "reason": "The official website could not connect during live tests; phone links are unchanged."
-    },
-    "indiaCode": {
-      "title": {
-        "en": "India Code — official legislation catalogue",
-        "kn": "ಇಂಡಿಯಾ ಕೋಡ್ — ಅಧಿಕೃತ ಕಾನೂನುಗಳ ಪಟ್ಟಿಕೆ"
-      },
-      "candidateUrl": "https://www.indiacode.gov.in/",
-      "reason": "The requested current domain failed TLS certificate checks in both fetch and Chromium; no security bypass was used."
-    },
-    "inheritance": {
-      "title": {
-        "en": "Hindu Succession Act, 1956 — current consolidated text (where applicable)",
-        "kn": "ಹಿಂದೂ ಉತ್ತರಾಧಿಕಾರ ಕಾಯ್ದೆ, 1956 — ಪ್ರಸ್ತುತ ಸಂಯೋಜಿತ ಪಠ್ಯ (ಅನ್ವಯಿಸಿದಲ್ಲಿ)"
-      },
-      "candidateUrl": "https://www.indiacode.nic.in/handle/123456789/1713",
-      "reason": "India Code was unreachable; accessible alternative scans were not confirmed to include the 2005 amendments. NALSA assistance remains available."
+      "reason": "All scraping engines failed to retrieve content from this URL. Engines tried: [fire-engine;chrome-cdp;stealth, fire-engine(retry);chrome-cdp;stealth, pdf, document, image]. This usually happens when: (1) The URL is invalid or the page doesn't exist (404), (2) The website is blocking automated access, (3) The website is down or unreachable, (4) The page requires authentication. Double check the URL is correct and accessible in a browser. If the issue persists, contact us at help@firecrawl.com with your request ID for investigation.",
+      "checkedAt": "2026-12-06"
     },
     "land": {
       "title": {
@@ -404,7 +452,8 @@
         "kn": "ಕರ್ನಾಟಕ ಭೂ ದಾಖಲೆಗಳು — ಸ್ಥಳೀಯ ಆಸ್ತಿ ಮತ್ತು ಭೂ ಸೇವೆಗಳು"
       },
       "candidateUrl": "https://landrecords.karnataka.gov.in/service3",
-      "reason": "Karnataka land-record and Revenue Commissionerate pages could not connect during live tests."
+      "reason": "The URL failed to load in the browser with error code \"ERR_TUNNEL_CONNECTION_FAILED\". Firecrawl encountered an internal proxy error while establishing the tunnel. This is an internal Firecrawl proxy error. Please retry or contact support.",
+      "checkedAt": "2026-12-06"
     },
     "fir": {
       "title": {
@@ -412,7 +461,8 @@
         "kn": "ಕರ್ನಾಟಕ ಪೊಲೀಸ್ — FIR ಮಾಹಿತಿ ಮತ್ತು ಪ್ರತಿ ಸೇವೆ"
       },
       "candidateUrl": "https://ksp.karnataka.gov.in/page/Crime/FIR+Cases/en",
-      "reason": "The official police FIR information and copy-service pages could not connect; the tested BNSS document remains available."
+      "reason": "The URL failed to load in the browser with error code \"ERR_TUNNEL_CONNECTION_FAILED\". Firecrawl encountered an internal proxy error while establishing the tunnel. This is an internal Firecrawl proxy error. Please retry or contact support.",
+      "checkedAt": "2026-12-06"
     },
     "msmeFiling": {
       "title": {
@@ -420,7 +470,852 @@
         "kn": "MSME ಸಮಾಧಾನ — ಅರ್ಜಿ ಪೋರ್ಟಲ್ ಮತ್ತು ಸಾಮಾನ್ಯ ಪ್ರಶ್ನೆಗಳು"
       },
       "candidateUrl": "https://samadhaan.msme.gov.in/MyMsme/MSEFC/FAQ.aspx",
-      "reason": "The filing/FAQ host closed or reset connections in live fetch and browser tests; tested Ministry guidance is available."
+      "reason": "The URL failed to load in the browser with error code \"ERR_CONNECTION_CLOSED\". The connection was closed unexpectedly by the server. Please verify the URL is correct and the website is accessible.",
+      "checkedAt": "2026-12-06"
     }
+  },
+  "migrationAudit": {
+    "resourcesChecked": 40,
+    "resourceDestinationsChanged": 19,
+    "existingClickableDestinationsReplaced": 17,
+    "reviewEntriesRestored": 2,
+    "verifiedFinalDestinations": 35,
+    "flaggedFinalDestinations": 5,
+    "newActRecordsVerified": 18,
+    "categoriesAudited": 8,
+    "guidesAudited": 15,
+    "categoryTopicJourneys": 26,
+    "wwwPortalFailure": "https://www.indiacode.gov.in/ failed SSL/TLS; non-www https://indiacode.gov.in/ opened securely.",
+    "originalLiveRechecks": [
+      {
+        "key": "constitution",
+        "url": "https://www.legislative.gov.in/static/uploads/2025/07/95ef471035ee0b5e4e5b1cac3d3584c1.pdf",
+        "gatewayStatus": 200,
+        "metadata": {
+          "scrapeId": "01a24a19-99dd-706d-b287-f2945c443150",
+          "sourceURL": "https://www.legislative.gov.in/static/uploads/2025/07/95ef471035ee0b5e4e5b1cac3d3584c1.pdf",
+          "url": "https://www.legislative.gov.in/static/uploads/2025/07/95ef471035ee0b5e4e5b1cac3d3584c1.pdf",
+          "statusCode": 200,
+          "numPages": 402,
+          "contentType": "application/pdf",
+          "proxyUsed": "basic",
+          "totalPages": 402,
+          "title": "Constitution of India_ 20 MAY 2026 (final).pdf",
+          "indexId": "7c6784bd-668c-49d8-b062-deaf543e207f",
+          "creditsUsed": 402,
+          "concurrencyLimited": false
+        },
+        "match": true,
+        "expected": "THE CONSTITUTION OF INDIA",
+        "error": ""
+      },
+      {
+        "key": "it",
+        "url": "https://www.meity.gov.in/static/uploads/2024/03/ITbill_2000.pdf",
+        "gatewayStatus": 200,
+        "metadata": {
+          "scrapeId": "01a24a19-99dc-72fb-9bed-ab83749260d1",
+          "sourceURL": "https://www.meity.gov.in/static/uploads/2024/03/ITbill_2000.pdf",
+          "url": "https://www.meity.gov.in/static/uploads/2024/03/ITbill_2000.pdf",
+          "statusCode": 200,
+          "numPages": 34,
+          "contentType": "application/pdf",
+          "proxyUsed": "basic",
+          "totalPages": 34,
+          "indexId": "9654ed07-b2a0-4c28-9b28-99a913c98788",
+          "creditsUsed": 34,
+          "concurrencyLimited": false
+        },
+        "match": true,
+        "expected": "INFORMATION TECHNOLOGY ACT",
+        "error": ""
+      },
+      {
+        "key": "consumer",
+        "url": "https://consumeraffairs.gov.in/public/upload/files/CP%20Act%202019_1732700731.pdf",
+        "gatewayStatus": 200,
+        "metadata": {
+          "scrapeId": "01a24a19-99dc-723b-befd-ca3631bb9557",
+          "sourceURL": "https://consumeraffairs.gov.in/public/upload/files/CP%20Act%202019_1732700731.pdf",
+          "url": "https://consumeraffairs.gov.in/public/upload/files/CP%20Act%202019_1732700731.pdf",
+          "statusCode": 200,
+          "numPages": 40,
+          "contentType": "application/pdf",
+          "proxyUsed": "basic",
+          "totalPages": 40,
+          "title": "2606GI.p65",
+          "indexId": "3e53f495-f75f-4c99-b27d-99abc4db2e50",
+          "creditsUsed": 40,
+          "concurrencyLimited": false
+        },
+        "match": true,
+        "expected": "CONSUMER PROTECTION ACT",
+        "error": ""
+      },
+      {
+        "key": "consumerHelp",
+        "url": "https://consumerhelpline.gov.in/public/about",
+        "gatewayStatus": 200,
+        "metadata": {
+          "viewport": "width=device-width, initial-scale=1",
+          "language": "en",
+          "title": "    About Us | National Consumer Helpline\n",
+          "favicon": "https://consumerhelpline.gov.in/public/assets/favicon-32x32.png",
+          "scrapeId": "01a24a19-99e2-719d-a07c-a34d7e853481",
+          "sourceURL": "https://consumerhelpline.gov.in/public/about",
+          "url": "https://consumerhelpline.gov.in/public/about",
+          "statusCode": 200,
+          "contentType": "text/html; charset=UTF-8",
+          "timezone": "America/New_York",
+          "proxyUsed": "basic",
+          "indexId": "9d290aa2-a474-42bf-8f20-050ab0da0ff7",
+          "creditsUsed": 1,
+          "concurrencyLimited": false
+        },
+        "match": true,
+        "expected": "About this portal",
+        "error": ""
+      },
+      {
+        "key": "posh",
+        "url": "https://wcd.gov.in/documents/uploaded/1710219823.pdf",
+        "gatewayStatus": 200,
+        "metadata": {
+          "scrapeId": "01a24a19-99ea-736d-b103-2e93be497c43",
+          "sourceURL": "https://wcd.gov.in/documents/uploaded/1710219823.pdf",
+          "url": "https://wcd.gov.in/documents/uploaded/1710219823.pdf",
+          "statusCode": 200,
+          "numPages": 13,
+          "contentType": "application/pdf",
+          "proxyUsed": "basic",
+          "totalPages": 13,
+          "indexId": "a5692e70-3519-43ae-a5ee-b65591ff22b6",
+          "creditsUsed": 13,
+          "concurrencyLimited": false
+        },
+        "match": true,
+        "expected": "SEXUAL HARASSMENT OF WOMEN AT WORKPLACE",
+        "error": ""
+      },
+      {
+        "key": "dv",
+        "url": "https://wcd.gov.in/documents/uploaded/1710219616.pdf",
+        "gatewayStatus": 200,
+        "metadata": {
+          "scrapeId": "01a24a19-9cf8-75bd-8455-7163f49db3a6",
+          "sourceURL": "https://wcd.gov.in/documents/uploaded/1710219616.pdf",
+          "url": "https://wcd.gov.in/documents/uploaded/1710219616.pdf",
+          "statusCode": 200,
+          "numPages": 12,
+          "contentType": "application/pdf",
+          "proxyUsed": "basic",
+          "totalPages": 12,
+          "indexId": "4cf04f96-3325-4a3e-9259-55d1fc52c22c",
+          "creditsUsed": 12,
+          "concurrencyLimited": false
+        },
+        "match": true,
+        "expected": "PROTECTION OF WOMEN FROM DOMESTIC VIOLENCE ACT",
+        "error": ""
+      },
+      {
+        "key": "womenHelp",
+        "url": "https://wcd.gov.in/offerings/women--helpline--scheme",
+        "gatewayStatus": 200,
+        "metadata": {
+          "title": "Women Helpline 181 | Ministry of Women and Child Development",
+          "description": "Government of India,Ministry of Women and Child Development.",
+          "viewport": "width=device-width, initial-scale=1",
+          "language": "en",
+          "keywords": "Government of India, Ministry of Women,Child Development, Ministry of Women and Child Development",
+          "favicon": "https://wcd.gov.in/img/favicon.png",
+          "scrapeId": "01a24a19-a79c-715f-a465-2f0e0c9c0c08",
+          "sourceURL": "https://wcd.gov.in/offerings/women--helpline--scheme",
+          "url": "https://wcd.gov.in/offerings/women--helpline--scheme",
+          "statusCode": 200,
+          "contentType": "text/html; charset=utf-8",
+          "timezone": "America/New_York",
+          "proxyUsed": "basic",
+          "indexId": "ae1f4d99-2425-46eb-b0d3-f0a20610e374",
+          "creditsUsed": 1,
+          "concurrencyLimited": false
+        },
+        "match": true,
+        "expected": "Women Helpline 181",
+        "error": ""
+      },
+      {
+        "key": "rte",
+        "url": "https://ncpcr.gov.in/public/viewPdf/165648731362bbfd919b782_right-of-children-to-free-and-compulsory-education-act-2009.pdf",
+        "gatewayStatus": 200,
+        "metadata": {
+          "scrapeId": "01a24a19-ab9c-741a-8d67-ca8e8eb2f3a1",
+          "sourceURL": "https://ncpcr.gov.in/public/viewPdf/165648731362bbfd919b782_right-of-children-to-free-and-compulsory-education-act-2009.pdf",
+          "url": "https://ncpcr.gov.in/public/viewPdf/165648731362bbfd919b782_right-of-children-to-free-and-compulsory-education-act-2009.pdf",
+          "statusCode": 200,
+          "numPages": 13,
+          "contentType": "application/pdf",
+          "proxyUsed": "basic",
+          "totalPages": 13,
+          "indexId": "98e91d39-29b0-46ee-808a-bdfe51e4ba02",
+          "creditsUsed": 13,
+          "concurrencyLimited": false
+        },
+        "match": true,
+        "expected": "FREE AND COMPULSORY EDUCATION",
+        "error": ""
+      },
+      {
+        "key": "rteRules",
+        "url": "https://ncpcr.gov.in/public/viewPdf/165648735562bbfdbb1b959_right-of-children-to-free-and-compulsory-education-rules-2010-english-and-hindi.pdf",
+        "gatewayStatus": 200,
+        "metadata": {
+          "scrapeId": "01a24a19-ace4-731d-ab75-387340e99d52",
+          "sourceURL": "https://ncpcr.gov.in/public/viewPdf/165648735562bbfdbb1b959_right-of-children-to-free-and-compulsory-education-rules-2010-english-and-hindi.pdf",
+          "url": "https://ncpcr.gov.in/public/viewPdf/165648735562bbfdbb1b959_right-of-children-to-free-and-compulsory-education-rules-2010-english-and-hindi.pdf",
+          "statusCode": 200,
+          "numPages": 43,
+          "contentType": "application/pdf",
+          "proxyUsed": "basic",
+          "totalPages": 43,
+          "indexId": "331e5cbd-c310-4cf4-8a78-d6018a35ac86",
+          "creditsUsed": 43,
+          "concurrencyLimited": false
+        },
+        "match": true,
+        "expected": "Free and Compulsory Education Rules",
+        "error": ""
+      },
+      {
+        "key": "anti",
+        "url": "https://www.antiragging.in/",
+        "gatewayStatus": 200,
+        "metadata": {
+          "language": "en",
+          "title": "Anti Ragging | Ragging in college | Anti Ragging Affidavit",
+          "viewport": "width=device-width, initial-scale=1.0",
+          "robots": "index",
+          "favicon": "https://www.antiragging.in/assets/img/logo/logo.png",
+          "scrapeId": "01a24a19-b515-7691-80e3-42d528df96d5",
+          "sourceURL": "https://www.antiragging.in/",
+          "url": "https://www.antiragging.in/",
+          "statusCode": 200,
+          "contentType": "text/html; charset=UTF-8",
+          "timezone": "America/New_York",
+          "proxyUsed": "basic",
+          "indexId": "ba04b726-883b-4985-b926-31d003aea6cd",
+          "creditsUsed": 1,
+          "concurrencyLimited": false
+        },
+        "match": true,
+        "expected": "1800-180-5522",
+        "error": ""
+      },
+      {
+        "key": "antiRules",
+        "url": "https://antiragging.in/assets/pdf/annexure/Annexure-I.pdf",
+        "gatewayStatus": 200,
+        "metadata": {
+          "scrapeId": "01a24a19-bad5-751a-9bb5-8055ff6db33c",
+          "sourceURL": "https://antiragging.in/assets/pdf/annexure/Annexure-I.pdf",
+          "url": "https://antiragging.in/assets/pdf/annexure/Annexure-I.pdf",
+          "statusCode": 200,
+          "numPages": 49,
+          "contentType": "application/pdf",
+          "proxyUsed": "basic",
+          "totalPages": 49,
+          "indexId": "60adbb27-d881-42d8-af38-ca6aebd46d4c",
+          "creditsUsed": 49,
+          "concurrencyLimited": false
+        },
+        "match": true,
+        "expected": "Regulations on curbing",
+        "error": ""
+      },
+      {
+        "key": "wages",
+        "url": "https://www.labour.gov.in/static/uploads/2025/06/c328da14bbb15fc4ad571dc33e7a4ab3.pdf",
+        "gatewayStatus": 200,
+        "metadata": {
+          "scrapeId": "01a24a19-bc43-7794-a9e3-457ad29e2ec9",
+          "sourceURL": "https://www.labour.gov.in/static/uploads/2025/06/c328da14bbb15fc4ad571dc33e7a4ab3.pdf",
+          "url": "https://www.labour.gov.in/static/uploads/2025/06/c328da14bbb15fc4ad571dc33e7a4ab3.pdf",
+          "statusCode": 200,
+          "numPages": 29,
+          "contentType": "application/pdf",
+          "proxyUsed": "basic",
+          "totalPages": 29,
+          "title": "The Code on Wages 2019 No. 29 of 2019",
+          "indexId": "3435293f-43e8-4080-831a-0c7db6cae07b",
+          "creditsUsed": 29,
+          "concurrencyLimited": false
+        },
+        "match": true,
+        "expected": "CODE ON WAGES",
+        "error": ""
+      },
+      {
+        "key": "osh",
+        "url": "https://www.labour.gov.in/static/uploads/2025/07/e0971b414d2951d58dd958ecec9c8c09.pdf",
+        "gatewayStatus": 200,
+        "metadata": {
+          "scrapeId": "01a24a19-bc91-74ac-ba93-3fbbf3099083",
+          "sourceURL": "https://www.labour.gov.in/static/uploads/2025/07/e0971b414d2951d58dd958ecec9c8c09.pdf",
+          "url": "https://www.labour.gov.in/static/uploads/2025/07/e0971b414d2951d58dd958ecec9c8c09.pdf",
+          "statusCode": 200,
+          "numPages": 86,
+          "contentType": "application/pdf",
+          "proxyUsed": "basic",
+          "totalPages": 86,
+          "indexId": "b3f92f11-8e84-41bb-a8ac-662c5e4f2a26",
+          "creditsUsed": 86,
+          "concurrencyLimited": false
+        },
+        "match": true,
+        "expected": "OCCUPATIONAL SAFETY",
+        "error": ""
+      },
+      {
+        "key": "social",
+        "url": "https://www.labour.gov.in/static/uploads/2025/07/b0620548445580767b5c0d18c95c26f7.pdf",
+        "gatewayStatus": 200,
+        "metadata": {
+          "scrapeId": "01a24a19-bdf2-7147-90e6-e0af390c0161",
+          "sourceURL": "https://www.labour.gov.in/static/uploads/2025/07/b0620548445580767b5c0d18c95c26f7.pdf",
+          "url": "https://www.labour.gov.in/static/uploads/2025/07/b0620548445580767b5c0d18c95c26f7.pdf",
+          "statusCode": 200,
+          "numPages": 116,
+          "contentType": "application/pdf",
+          "proxyUsed": "basic",
+          "totalPages": 116,
+          "indexId": "626446a9-7879-466b-976e-08a0469b60e3",
+          "creditsUsed": 116,
+          "concurrencyLimited": false
+        },
+        "match": true,
+        "expected": "CODE ON SOCIAL SECURITY",
+        "error": ""
+      },
+      {
+        "key": "compliance",
+        "url": "https://www.labour.gov.in/static/uploads/2026/02/83978455025732b99b0165def80ab171.pdf",
+        "gatewayStatus": 200,
+        "metadata": {
+          "scrapeId": "01a24a19-c1a1-70cb-a077-62585cb6a35f",
+          "sourceURL": "https://www.labour.gov.in/static/uploads/2026/02/83978455025732b99b0165def80ab171.pdf",
+          "url": "https://www.labour.gov.in/static/uploads/2026/02/83978455025732b99b0165def80ab171.pdf",
+          "statusCode": 200,
+          "numPages": 38,
+          "contentType": "application/pdf",
+          "proxyUsed": "basic",
+          "totalPages": 38,
+          "indexId": "4a0a9451-b1c3-4644-a2e4-afdacbc9eaed",
+          "creditsUsed": 38,
+          "concurrencyLimited": false
+        },
+        "match": true,
+        "expected": "Compliance Handbook for Employers",
+        "error": ""
+      },
+      {
+        "key": "bnss",
+        "url": "https://www.ncrb.mha.gov.in/uploads/SankalanPortal/DownloadPDF/BNSS2023.pdf",
+        "gatewayStatus": 200,
+        "metadata": {
+          "scrapeId": "01a24a19-c6f6-7228-891b-7892828f900a",
+          "sourceURL": "https://www.ncrb.mha.gov.in/uploads/SankalanPortal/DownloadPDF/BNSS2023.pdf",
+          "url": "https://www.ncrb.mha.gov.in/uploads/SankalanPortal/DownloadPDF/BNSS2023.pdf",
+          "statusCode": 200,
+          "numPages": 400,
+          "contentType": "application/pdf",
+          "proxyUsed": "basic",
+          "totalPages": 400,
+          "indexId": "49530d1a-637a-46b2-97ba-889a1eee3775",
+          "creditsUsed": 400,
+          "concurrencyLimited": false
+        },
+        "match": true,
+        "expected": "BHARATIYA NAGARIK SURAKSHA SANHITA",
+        "error": ""
+      },
+      {
+        "key": "motor",
+        "url": "https://sarathi.parivahan.gov.in/sarathicms/api/v1/get-resource/VnNmVWpLTGdwSGpib001NHNyMnMxRVRYbiszV281MFpzandIMno1WXFjaz0=",
+        "gatewayStatus": 200,
+        "metadata": {
+          "scrapeId": "01a24a19-c799-7294-ba44-ccf1fdf1e999",
+          "sourceURL": "https://sarathi.parivahan.gov.in/sarathicms/api/v1/get-resource/VnNmVWpLTGdwSGpib001NHNyMnMxRVRYbiszV281MFpzandIMno1WXFjaz0=",
+          "url": "https://sarathi.parivahan.gov.in/sarathicms/api/v1/get-resource/VnNmVWpLTGdwSGpib001NHNyMnMxRVRYbiszV281MFpzandIMno1WXFjaz0=",
+          "statusCode": 206,
+          "numPages": 121,
+          "contentType": "application/pdf",
+          "proxyUsed": "basic",
+          "totalPages": 121,
+          "indexId": "04ff8170-bc9d-421e-81ed-e85543b3c3f8",
+          "creditsUsed": 121,
+          "concurrencyLimited": false
+        },
+        "match": true,
+        "expected": "THE MOTOR VEHICLES ACT",
+        "error": ""
+      },
+      {
+        "key": "marriage",
+        "url": "https://igrsup.gov.in/prernadoc/Adhiniyam/pdfMarriage/hinduMarriageAct.pdf",
+        "gatewayStatus": 200,
+        "metadata": {
+          "scrapeId": "01a24a19-c96a-775d-8a72-2b4aa1483070",
+          "sourceURL": "https://igrsup.gov.in/prernadoc/Adhiniyam/pdfMarriage/hinduMarriageAct.pdf",
+          "url": "https://igrsup.gov.in/prernadoc/Adhiniyam/pdfMarriage/hinduMarriageAct.pdf",
+          "statusCode": 200,
+          "numPages": 15,
+          "contentType": "application/pdf",
+          "proxyUsed": "basic",
+          "totalPages": 15,
+          "indexId": "d6fbc76a-3d4f-477a-b13f-2ad173b5dab0",
+          "creditsUsed": 15,
+          "concurrencyLimited": false
+        },
+        "match": true,
+        "expected": "Hindu Marriage Act, 1955",
+        "error": ""
+      },
+      {
+        "key": "aid",
+        "url": "https://nalsa.gov.in/legal-aid/",
+        "gatewayStatus": 200,
+        "metadata": {
+          "keywords": "Legal, Aid, Legal Aid",
+          "robots": "max-image-preview:large",
+          "language": "en-US",
+          "generator": "Powered by WPBakery Page Builder - drag and drop page builder for WordPress.",
+          "title": "Legal Aid | NATIONAL LEGAL SERVICES AUTHORITY (NALSA) | India",
+          "lang": "en",
+          "viewport": "width=device-width, initial-scale=1",
+          "scrapeId": "01a24a19-ca71-74bc-baf6-983128f5b048",
+          "sourceURL": "https://nalsa.gov.in/legal-aid/",
+          "url": "https://nalsa.gov.in/legal-aid/",
+          "statusCode": 200,
+          "contentType": "text/html; charset=UTF-8",
+          "timezone": "America/New_York",
+          "proxyUsed": "basic",
+          "indexId": "814e7fcc-7709-4819-9c00-e3c3842e8d0d",
+          "creditsUsed": 1,
+          "concurrencyLimited": false
+        },
+        "match": true,
+        "expected": "Legal Aid",
+        "error": ""
+      },
+      {
+        "key": "legalAct",
+        "url": "https://cdnbbsr.s3waas.gov.in/s32e45f93088c7db59767efef516b306aa/uploads/2025/04/202504081796627129.pdf",
+        "gatewayStatus": 200,
+        "metadata": {
+          "scrapeId": "01a24a19-d5eb-732b-a12a-28f3a9f1f7c3",
+          "sourceURL": "https://cdnbbsr.s3waas.gov.in/s32e45f93088c7db59767efef516b306aa/uploads/2025/04/202504081796627129.pdf",
+          "url": "https://cdnbbsr.s3waas.gov.in/s32e45f93088c7db59767efef516b306aa/uploads/2025/04/202504081796627129.pdf",
+          "statusCode": 200,
+          "numPages": 19,
+          "contentType": "application/pdf",
+          "proxyUsed": "basic",
+          "totalPages": 19,
+          "title": "Microsoft Word - The Legal Service Authorities Act, 1987.docx",
+          "indexId": "b38a3c2b-8cf8-459a-a432-d1ceb8f7ea1f",
+          "creditsUsed": 19,
+          "concurrencyLimited": false
+        },
+        "match": true,
+        "expected": "THE LEGAL SERVICES AUTHORITIES ACT",
+        "error": ""
+      },
+      {
+        "key": "karnatakaAid",
+        "url": "https://karnataka.nalsa.gov.in/acts-and-rules/",
+        "gatewayStatus": 200,
+        "metadata": {
+          "title": "Acts and Rules | Karnataka State Legal Services Authority (KSLSA) | India",
+          "generator": "Powered by WPBakery Page Builder - drag and drop page builder for WordPress.",
+          "keywords": "Acts, And, Rules, Acts and Rules",
+          "lang": "en",
+          "msapplication-TileImage": "https://cdnbbsr.s3waas.gov.in/s38182fa34e3615c643a9dddca59ab80f9/uploads/2025/11/20260207539182021-270x270.jpeg",
+          "robots": "max-image-preview:large",
+          "language": "en-US",
+          "viewport": "width=device-width, initial-scale=1",
+          "favicon": "https://cdnbbsr.s3waas.gov.in/s38182fa34e3615c643a9dddca59ab80f9/uploads/2025/11/20260207539182021-32x32.jpeg",
+          "scrapeId": "01a24a19-d62e-75ba-8664-81fe6c4a21c4",
+          "sourceURL": "https://karnataka.nalsa.gov.in/acts-and-rules/",
+          "url": "https://karnataka.nalsa.gov.in/acts-and-rules/",
+          "statusCode": 200,
+          "contentType": "text/html; charset=UTF-8",
+          "timezone": "America/New_York",
+          "proxyUsed": "basic",
+          "indexId": "191787f9-7b38-4398-8001-fa02b3c94375",
+          "creditsUsed": 1,
+          "concurrencyLimited": false
+        },
+        "match": true,
+        "expected": "Acts and Rules",
+        "error": ""
+      },
+      {
+        "key": "pocso",
+        "url": "https://www.ncpcr.gov.in/public/pocso",
+        "gatewayStatus": 200,
+        "metadata": {
+          "viewport": "width=device-width, initial-scale=1.0",
+          "facebook-domain-verification": "cuhoaejt6ahjc0pzl53uzd0jlm9bci",
+          "description": "POCSO -  Official website of the National Commission for Protection of Child Rights (NCPCR), Ministry of Women and Child Development, Government of India. Explore child rights, child protection initiatives, policies, guidelines and commission activities..",
+          "title": "POCSO | National Commission for Protection of Child Rights",
+          "keywords": "POCSO, NCPCR, National Commission for Protection of Child Rights, child rights, child protection, child welfare, Government of India",
+          "language": "en",
+          "favicon": "https://www.ncpcr.gov.in/public/images/ncpcr-logo.png",
+          "scrapeId": "01a24a19-d7fb-758c-9319-7976c035ee23",
+          "sourceURL": "https://www.ncpcr.gov.in/public/pocso",
+          "url": "https://www.ncpcr.gov.in/public/pocso",
+          "statusCode": 200,
+          "contentType": "text/html; charset=UTF-8",
+          "timezone": "America/New_York",
+          "proxyUsed": "basic",
+          "indexId": "8b293fa9-9e05-4ada-a0bb-9b00a78d4b44",
+          "creditsUsed": 1,
+          "concurrencyLimited": false
+        },
+        "match": true,
+        "expected": "POCSO",
+        "error": ""
+      },
+      {
+        "key": "jj",
+        "url": "https://cara.wcd.gov.in/pdf/jj%20act%202015.pdf",
+        "gatewayStatus": 200,
+        "metadata": {
+          "scrapeId": "01a24a19-eb7f-7337-9256-91aff2e461a5",
+          "sourceURL": "https://cara.wcd.gov.in/pdf/jj%20act%202015.pdf",
+          "url": "https://cara.wcd.gov.in/pdf/jj%20act%202015.pdf",
+          "statusCode": 200,
+          "numPages": 44,
+          "contentType": "application/pdf",
+          "proxyUsed": "basic",
+          "totalPages": 44,
+          "title": "3980GI.p65",
+          "indexId": "a1e3466d-8bb0-4560-bbba-b86922918ba5",
+          "creditsUsed": 44,
+          "concurrencyLimited": false
+        },
+        "match": true,
+        "expected": "JUVENILE JUSTICE",
+        "error": ""
+      },
+      {
+        "key": "childLabour",
+        "url": "https://www.labour.gov.in/static/uploads/2025/06/2e8a5a3a8a785a9a96569af94290aee7.pdf",
+        "gatewayStatus": 200,
+        "metadata": {
+          "scrapeId": "01a24a19-ebb0-7108-aa1d-34f6d022dc0b",
+          "sourceURL": "https://www.labour.gov.in/static/uploads/2025/06/2e8a5a3a8a785a9a96569af94290aee7.pdf",
+          "url": "https://www.labour.gov.in/static/uploads/2025/06/2e8a5a3a8a785a9a96569af94290aee7.pdf",
+          "statusCode": 200,
+          "numPages": 18,
+          "contentType": "application/pdf",
+          "proxyUsed": "basic",
+          "totalPages": 18,
+          "indexId": "37464338-6151-450c-b6ef-e31ef61810bd",
+          "creditsUsed": 18,
+          "concurrencyLimited": false
+        },
+        "match": true,
+        "expected": "CHILD AND ADOLESCENT LABOUR",
+        "error": ""
+      },
+      {
+        "key": "childHelp",
+        "url": "https://wcd.gov.in/offerings/mission-vatsalya-scheme",
+        "gatewayStatus": 200,
+        "metadata": {
+          "language": "en",
+          "keywords": "Government of India, Ministry of Women,Child Development, Ministry of Women and Child Development",
+          "viewport": "width=device-width, initial-scale=1",
+          "description": "Government of India,Ministry of Women and Child Development.",
+          "title": "Mission Vatsalya | Ministry of Women and Child Development",
+          "favicon": "https://wcd.gov.in/img/favicon.png",
+          "scrapeId": "01a24a19-f5f0-748c-864a-d179f7feba72",
+          "sourceURL": "https://wcd.gov.in/offerings/mission-vatsalya-scheme",
+          "url": "https://wcd.gov.in/offerings/mission-vatsalya-scheme",
+          "statusCode": 200,
+          "contentType": "text/html; charset=utf-8",
+          "timezone": "America/New_York",
+          "proxyUsed": "basic",
+          "indexId": "b2bd748d-ffbc-4762-9ed4-7589f8a07543",
+          "creditsUsed": 1,
+          "concurrencyLimited": false
+        },
+        "match": true,
+        "expected": "Child Helpline",
+        "error": ""
+      },
+      {
+        "key": "senior",
+        "url": "https://cdnbbsr.s3waas.gov.in/s39b6309f409265da22b33fecebd858e04/uploads/2025/09/20250926292846188.pdf",
+        "gatewayStatus": 200,
+        "metadata": {
+          "scrapeId": "01a24a19-f679-72ba-ba49-77926464e85a",
+          "sourceURL": "https://cdnbbsr.s3waas.gov.in/s39b6309f409265da22b33fecebd858e04/uploads/2025/09/20250926292846188.pdf",
+          "url": "https://cdnbbsr.s3waas.gov.in/s39b6309f409265da22b33fecebd858e04/uploads/2025/09/20250926292846188.pdf",
+          "statusCode": 200,
+          "numPages": 9,
+          "contentType": "application/pdf",
+          "proxyUsed": "basic",
+          "totalPages": 9,
+          "title": "MINISTRY OF LAW AND JUSTICE",
+          "indexId": "bb198975-9eee-40c7-af4b-0c70dc57c384",
+          "creditsUsed": 9,
+          "concurrencyLimited": false
+        },
+        "match": true,
+        "expected": "MAINTENANCE AND WELFARE OF PARENTS",
+        "error": ""
+      },
+      {
+        "key": "seniorSupport",
+        "url": "https://haryana.nalsa.gov.in/scheme/nalsa-legal-services-to-senior-citizens-scheme-2016-2/",
+        "gatewayStatus": 200,
+        "metadata": {
+          "language": "en-US",
+          "msapplication-TileImage": "https://cdnbbsr.s3waas.gov.in/s3e8ec28c8ef3e3c68482eef793edf3e50/uploads/2025/06/20250630642076807.jpg",
+          "lang": "en",
+          "title": "NALSA (Legal Services to Senior Citizens) Scheme, 2016 | NATIONAL LEGAL SERVICES AUTHORITY | India",
+          "viewport": "width=device-width, initial-scale=1",
+          "robots": "max-image-preview:large",
+          "keywords": "NALSA (Legal Services To Senior Citizens) Scheme, 2016, NALSA, (Legal, Services, To, Senior, Citizens), Scheme,, 2016",
+          "generator": "Powered by WPBakery Page Builder - drag and drop page builder for WordPress.",
+          "favicon": "https://cdnbbsr.s3waas.gov.in/s3e8ec28c8ef3e3c68482eef793edf3e50/uploads/2025/06/20250630642076807.jpg",
+          "scrapeId": "01a24a19-f79b-71be-8c73-cf7e319a00b9",
+          "sourceURL": "https://haryana.nalsa.gov.in/scheme/nalsa-legal-services-to-senior-citizens-scheme-2016-2/",
+          "url": "https://haryana.nalsa.gov.in/scheme/nalsa-legal-services-to-senior-citizens-scheme-2016-2/",
+          "statusCode": 200,
+          "contentType": "text/html; charset=UTF-8",
+          "timezone": "America/New_York",
+          "proxyUsed": "basic",
+          "indexId": "2635d922-73f3-458f-b867-f8d33193a187",
+          "creditsUsed": 1,
+          "concurrencyLimited": false
+        },
+        "match": true,
+        "expected": "Legal Services to Senior Citizens",
+        "error": ""
+      },
+      {
+        "key": "ppv",
+        "url": "https://plantauthority.gov.in/sites/default/files/ppvfract2001.pdf",
+        "gatewayStatus": 200,
+        "metadata": {
+          "scrapeId": "01a24a19-fdcf-7798-aa1d-b837e0f2c96b",
+          "sourceURL": "https://plantauthority.gov.in/sites/default/files/ppvfract2001.pdf",
+          "url": "https://plantauthority.gov.in/sites/default/files/ppvfract2001.pdf",
+          "statusCode": 200,
+          "numPages": 50,
+          "contentType": "application/pdf",
+          "proxyUsed": "basic",
+          "totalPages": 50,
+          "indexId": "843479fa-2088-45aa-91ab-48f10711a3a5",
+          "creditsUsed": 50,
+          "concurrencyLimited": false
+        },
+        "match": true,
+        "expected": "PLANT VARIETIES",
+        "error": ""
+      },
+      {
+        "key": "ppvAuthority",
+        "url": "https://plantauthority.gov.in/protection-plant-varieties-and-farmers-rights-act-2001",
+        "gatewayStatus": 200,
+        "metadata": {
+          "viewport": "width=device-width, initial-scale=1, maximum-scale=1",
+          "description": "Sr. No. Title Document 1. The Protection of Plant Varieties and Farmers Rights Act, 2001",
+          "title": "The Protection of Plant Varieties and Farmers Rights Act, 2001 | Official website of Protection of Plant Varieties and Farmers' Rights Authority, Ministry of Agriculture and Farmers Welfare",
+          "language": "en",
+          "favicon": "https://plantauthority.gov.in/sites/default/files/ppv-brand_updated.jpg",
+          "scrapeId": "01a24a1a-0959-7151-945f-0a78ef45428d",
+          "sourceURL": "https://plantauthority.gov.in/protection-plant-varieties-and-farmers-rights-act-2001",
+          "url": "https://plantauthority.gov.in/protection-plant-varieties-and-farmers-rights-act-2001",
+          "statusCode": 200,
+          "contentType": "text/html; charset=utf-8",
+          "timezone": "America/New_York",
+          "proxyUsed": "basic",
+          "indexId": "ea014166-4b63-4640-91f5-7ad057b4a351",
+          "creditsUsed": 1,
+          "concurrencyLimited": false
+        },
+        "match": true,
+        "expected": "Farmers Rights Act",
+        "error": ""
+      },
+      {
+        "key": "pmKisan",
+        "url": "https://pmkisan.gov.in/beneficiarystatus_new.aspx",
+        "gatewayStatus": 200,
+        "metadata": {
+          "viewport": "width=device-width, initial-scale=1",
+          "title": "\n\tKnow Your Status :: PMKisan Samman Nidhi\n",
+          "scrapeId": "01a24a1a-0a88-75e7-9895-e37cb57cb3ff",
+          "sourceURL": "https://pmkisan.gov.in/beneficiarystatus_new.aspx",
+          "url": "https://pmkisan.gov.in/beneficiarystatus_new.aspx",
+          "statusCode": 200,
+          "contentType": "text/html; charset=utf-8",
+          "timezone": "America/New_York",
+          "proxyUsed": "basic",
+          "indexId": "1387ca4c-25d2-4b22-8a35-924655125163",
+          "creditsUsed": 1,
+          "concurrencyLimited": false
+        },
+        "match": true,
+        "expected": "Know Your Status",
+        "error": ""
+      },
+      {
+        "key": "msme",
+        "url": "https://www.dcmsme.gov.in/msmed2006.pdf",
+        "gatewayStatus": 200,
+        "metadata": {
+          "scrapeId": "01a24a1a-13d6-73f9-96cb-0dfcef4a3414",
+          "sourceURL": "https://www.dcmsme.gov.in/msmed2006.pdf",
+          "url": "https://www.dcmsme.gov.in/msmed2006.pdf",
+          "statusCode": 200,
+          "numPages": 11,
+          "contentType": "application/pdf",
+          "proxyUsed": "basic",
+          "totalPages": 11,
+          "indexId": "ef07247d-2f16-42d6-a8c4-65ec8bfc651c",
+          "creditsUsed": 11,
+          "concurrencyLimited": false
+        },
+        "match": true,
+        "expected": "MICRO, SMALL AND MEDIUM ENTERPRISES DEVELOPMENT",
+        "error": ""
+      },
+      {
+        "key": "msmeHelp",
+        "url": "https://ramp.msme.gov.in/ramp/RAMP-initiative/msme-samadhaan/msme-samadhaan",
+        "gatewayStatus": 200,
+        "metadata": {
+          "language": "en",
+          "HandheldFriendly": "true",
+          "viewport": [
+            "width=device-width, initial-scale=1.0",
+            "width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no"
+          ],
+          "description": "The Micro, Small and Medium Enterprise Development (MSMED) Act, 2006 contains provisions relating to delayed payments to Micro...,  MSME Samadhaan | MSME RAMP PORTAL",
+          "title": "MSME Samadhaan | MSME RAMP PORTAL",
+          "MobileOptimized": "width",
+          "keywords": " MSME Samadhaan | MSME RAMP PORTAL",
+          "google": "notranslate",
+          "favicon": "https://ramp.msme.gov.in/ramp/themes/custom/unee/favicon.ico",
+          "scrapeId": "01a24a1a-1bbb-76e4-84c6-65379c8b5f34",
+          "sourceURL": "https://ramp.msme.gov.in/ramp/RAMP-initiative/msme-samadhaan/msme-samadhaan",
+          "url": "https://ramp.msme.gov.in/ramp/RAMP-initiative/msme-samadhaan/msme-samadhaan",
+          "statusCode": 200,
+          "contentType": "text/html; charset=utf-8",
+          "timezone": "America/New_York",
+          "proxyUsed": "basic",
+          "indexId": "d5c716c7-2761-4b25-a172-841014fbdbdc",
+          "creditsUsed": 1,
+          "concurrencyLimited": false
+        },
+        "match": true,
+        "expected": "MSME Samadhaan",
+        "error": ""
+      },
+      {
+        "key": "msmeGuidance",
+        "url": "https://ramp.msme.gov.in/ramp/sites/default/files/2026-05/msefc.pdf",
+        "gatewayStatus": 200,
+        "metadata": {
+          "scrapeId": "01a24a1a-1d04-7278-a25c-b97b30ba7a05",
+          "sourceURL": "https://ramp.msme.gov.in/ramp/sites/default/files/2026-05/msefc.pdf",
+          "url": "https://ramp.msme.gov.in/ramp/sites/default/files/2026-05/msefc.pdf",
+          "statusCode": 200,
+          "numPages": 2,
+          "contentType": "application/pdf",
+          "proxyUsed": "basic",
+          "totalPages": 2,
+          "title": "Microsoft Word - Delayed Payment to MSEs",
+          "indexId": "5f88d192-e99f-4ef1-9457-936833009059",
+          "creditsUsed": 2,
+          "concurrencyLimited": false
+        },
+        "match": true,
+        "expected": "Delayed Payments",
+        "error": ""
+      },
+      {
+        "key": "cyber",
+        "url": "https://cybercrime.gov.in",
+        "gatewayStatus": 500,
+        "metadata": null,
+        "match": false,
+        "expected": "",
+        "error": "All scraping engines failed to retrieve content from this URL. Engines tried: [fire-engine;chrome-cdp;stealth, fire-engine(retry);chrome-cdp;stealth, pdf, document, image]. This usually happens when: (1) The URL is invalid or the page doesn't exist (404), (2) The website is blocking automated access, (3) The website is down or unreachable, (4) The page requires authentication. Double check the URL is correct and accessible in a browser. If the issue persists, contact us at help@firecrawl.com with your request ID for investigation."
+      },
+      {
+        "key": "emergency",
+        "url": "https://112.gov.in",
+        "gatewayStatus": 500,
+        "metadata": null,
+        "match": false,
+        "expected": "",
+        "error": "All scraping engines failed to retrieve content from this URL. Engines tried: [fire-engine;chrome-cdp;stealth, fire-engine(retry);chrome-cdp;stealth, pdf, document, image]. This usually happens when: (1) The URL is invalid or the page doesn't exist (404), (2) The website is blocking automated access, (3) The website is down or unreachable, (4) The page requires authentication. Double check the URL is correct and accessible in a browser. If the issue persists, contact us at help@firecrawl.com with your request ID for investigation."
+      },
+      {
+        "key": "indiaCode",
+        "url": "https://www.indiacode.gov.in/",
+        "gatewayStatus": 500,
+        "metadata": null,
+        "match": false,
+        "expected": "",
+        "error": "An SSL/TLS certificate error occurred while trying to establish a secure connection to this website. This usually happens when a website has an expired, self-signed, or misconfigured SSL certificate. If you trust this website and are not submitting sensitive data, you can bypass this error by setting `skipTlsVerification: true` in your scrape request. Note: Only do this for trusted sites as it disables certificate validation."
+      },
+      {
+        "key": "inheritance",
+        "url": "https://www.indiacode.nic.in/handle/123456789/1713",
+        "gatewayStatus": 500,
+        "metadata": null,
+        "match": false,
+        "expected": "",
+        "error": "The URL failed to load in the browser with error code \"ERR_TUNNEL_CONNECTION_FAILED\". Firecrawl encountered an internal proxy error while establishing the tunnel. This is an internal Firecrawl proxy error. Please retry or contact support."
+      },
+      {
+        "key": "land",
+        "url": "https://landrecords.karnataka.gov.in/service3",
+        "gatewayStatus": 500,
+        "metadata": null,
+        "match": false,
+        "expected": "",
+        "error": "The URL failed to load in the browser with error code \"ERR_TUNNEL_CONNECTION_FAILED\". Firecrawl encountered an internal proxy error while establishing the tunnel. This is an internal Firecrawl proxy error. Please retry or contact support."
+      },
+      {
+        "key": "fir",
+        "url": "https://ksp.karnataka.gov.in/page/Crime/FIR+Cases/en",
+        "gatewayStatus": 500,
+        "metadata": null,
+        "match": false,
+        "expected": "",
+        "error": "The URL failed to load in the browser with error code \"ERR_TUNNEL_CONNECTION_FAILED\". Firecrawl encountered an internal proxy error while establishing the tunnel. This is an internal Firecrawl proxy error. Please retry or contact support."
+      },
+      {
+        "key": "msmeFiling",
+        "url": "https://samadhaan.msme.gov.in/MyMsme/MSEFC/FAQ.aspx",
+        "gatewayStatus": 500,
+        "metadata": null,
+        "match": false,
+        "expected": "",
+        "error": "The URL failed to load in the browser with error code \"ERR_CONNECTION_CLOSED\". The connection was closed unexpectedly by the server. Please verify the URL is correct and the website is accessible."
+      }
+    ],
+    "additionalRejectedCandidate": {
+      "url": "https://incometaxindia.gov.in/pages/acts/hindu-succession-act.aspx",
+      "reason": "Redirected to Income Tax homepage; no Hindu Succession Act text. Rejected despite successful response."
+    },
+    "constitutionFallback": "Existing verified Legislative Department English 2026 PDF retained; new portal viewer showed Page 1 of 0 in browser, so not used as a document replacement."
   }
 }
