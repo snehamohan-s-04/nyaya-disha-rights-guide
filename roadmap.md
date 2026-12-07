@@ -1,6 +1,7 @@
 # NyayaDisha feature roadmap
 
-- [ ] Build the frontend-only Legal Updates listing with curated bilingual data, search, filters and pagination; verify genuine India-wide/Karnataka candidates and obtain human sign-off before publication. No Cloud, staff tools or discovery jobs.
+- [x] Build the frontend-only Legal Updates listing with curated bilingual data, search, filters and pagination; verify source checks and preserve existing features. No Cloud, staff tools or discovery jobs. Relevant 37 tests and public-page desktop/mobile checks passed.
+- [ ] Publish the five genuine India-wide/Karnataka Legal Updates candidates only after human review of sources and English/Kannada summaries. Blocked: user requested keeping all five unpublished pending human verification.
 
 - [x] Recheck all official destinations across eight categories and fifteen guides; discover current India Code records, repair only verified links, and report checked/replaced/verified/review totals. Completed: 40 checked, 19 changed, 35 verified, 5 review-only.
 

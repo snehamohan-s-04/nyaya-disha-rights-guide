@@ -14,3 +14,4 @@
 
 - Use an Outlet-only My Categories layout with separate index, category-list, and existing topic-detail leaves; preserve category context in validated optional topic search parameters so back links survive refresh without changing published topic URLs.
 - Keep official-resource destinations in the audited shared catalogue and render unverified entries as bilingual, non-clickable review notices; recorded live evidence prevents broken candidates from being presented as verified links.
+- Keep Legal Updates in a dedicated bilingual curated model behind a browser-safe data adapter and pure query helpers; only human-approved entries enter public data, while candidate copy and review evidence stay outside the client bundle, so later backend integration can preserve the public listing contract.

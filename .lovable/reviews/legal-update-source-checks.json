@@ -1,0 +1,59 @@
+{
+  "humanApproval": "pending",
+  "checks": [
+    {
+      "url": "https://cdnbbsr.s3waas.gov.in/s38182fa34e3615c643a9dddca59ab80f9/uploads/2026/10/202610271340383456.pdf",
+      "finalUrl": "https://cdnbbsr.s3waas.gov.in/s38182fa34e3615c643a9dddca59ab80f9/uploads/2026/10/202610271340383456.pdf",
+      "status": 200,
+      "contentType": "application/pdf",
+      "checkedAt": "2026-12-07T15:48:46.176537+00:00"
+    },
+    {
+      "url": "https://www.barandbench.com/news/litigation/karnataka-high-court-grants-277-crore-to-man-paralysed-after-tree-branch-fell-on-him-calls-for-use-of-ai-to-identify-hazards",
+      "finalUrl": "https://www.barandbench.com/news/litigation/karnataka-high-court-grants-277-crore-to-man-paralysed-after-tree-branch-fell-on-him-calls-for-use-of-ai-to-identify-hazards",
+      "status": 200,
+      "contentType": "text/html; charset=utf-8",
+      "checkedAt": "2026-12-07T15:48:43.089940+00:00"
+    },
+    {
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2248925",
+      "finalUrl": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2248925&reg=48&lang=2",
+      "status": 200,
+      "contentType": "text/html; charset=utf-8",
+      "checkedAt": "2026-12-07T15:48:43.758306+00:00"
+    },
+    {
+      "url": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2192463",
+      "finalUrl": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2192463&reg=48&lang=2",
+      "status": 200,
+      "contentType": "text/html; charset=utf-8",
+      "checkedAt": "2026-12-07T15:48:45.808635+00:00"
+    },
+    {
+      "url": "https://www.thehindu.com/news/national/sc-upholds-inclusive-digital-access-as-a-part-of-fundamental-right-to-life/article69508394.ece",
+      "finalUrl": "https://www.thehindu.com/news/national/sc-upholds-inclusive-digital-access-as-a-part-of-fundamental-right-to-life/article69508394.ece",
+      "status": 200,
+      "contentType": "text/html; charset=UTF-8",
+      "checkedAt": "2026-12-07T15:48:43.938886+00:00"
+    },
+    {
+      "url": "https://www.sci.gov.in/sci-get-pdf/?diary_no=178792024&from=latest_judgements_order&order_date=2025-04-30&type=j",
+      "finalUrl": "https://www.sci.gov.in/sci-get-pdf/?diary_no=178792024&from=latest_judgements_order&order_date=2025-04-30&type=j",
+      "status": 200,
+      "contentType": "application/pdf",
+      "checkedAt": "2026-12-07T15:48:51.059002+00:00"
+    },
+    {
+      "url": "https://karnataka.nalsa.gov.in/document/fourth-national-lok-adalat-on-12-02-2026/",
+      "finalUrl": "https://karnataka.nalsa.gov.in/document/fourth-national-lok-adalat-on-12-02-2026/",
+      "status": 200,
+      "contentType": "text/html; charset=UTF-8",
+      "checkedAt": "2026-12-07T15:48:47.879771+00:00"
+    }
+  ],
+  "notes": [
+    "KSLSA scanned letter dated 2026-10-01 schedules 2026-12-12; listing dated 2026-10-27 has a title typo. OCR used and human visual review requested.",
+    "Supreme Court original judgment 2025 INSC 599 dated 2025-04-30 corroborates the attributed digital-access report.",
+    "Source HTTP checks complement content reading; they do not establish human approval or exhaustive current legal status."
+  ]
+}
