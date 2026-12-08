@@ -15,6 +15,21 @@ describe("curated Legal Updates", () => {
     expect(selectLegalUpdates(approved, {}).total).toBe(5);
   });
 
+  it("preserves the specified source corrections while candidates remain pending", () => {
+    const lokAdalat = pending.find((item) => item.id === "karnataka-fourth-lok-adalat-2026");
+    expect(lokAdalat?.headline.en).toContain("12 December 2026");
+    expect(lokAdalat?.headline.en).not.toContain("12.02.2026");
+    expect(lokAdalat?.source.url).toBe("https://cdnbbsr.s3waas.gov.in/s38182fa34e3615c643a9dddca59ab80f9/uploads/2026/10/202610271340383456.pdf");
+
+    const labourCodes = pending.find((item) => item.id === "four-labour-codes-announcement-2025");
+    expect(labourCodes?.source.url).toBe("https://www.pib.gov.in/PressReleasePage.aspx?PRID=2192463");
+
+    const digitalAccess = pending.find((item) => item.id === "supreme-court-digital-access-2025");
+    expect(digitalAccess?.source.url).toContain("thehindu.com/");
+    expect(digitalAccess?.supportingSources?.[0]?.url).toContain("sci.gov.in/sci-get-pdf/");
+    expect(pending.every((item) => item.review.status === "pending")).toBe(true);
+  });
+
   it("orders Latest by original publication date, not source check date", () => {
     expect(selectLegalUpdates(approved, {}).items.map((item) => item.id)).toEqual([
       "karnataka-fourth-lok-adalat-2026", "karnataka-public-safety-report-2026",

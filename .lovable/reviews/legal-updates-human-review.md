@@ -50,7 +50,7 @@ The Supreme Court entry uses The Hindu's original publication date, not its next
 
 **Publication date:** 2025-11-21 · **Category:** new-laws · **Source type:** official-announcement
 
-**Original:** [Ministry of Labour & Employment · PIB](https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2192463)
+**Original:** [Ministry of Labour & Employment · PIB](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2192463)
 
 **English summary:** The Ministry of Labour and Employment’s PIB release of 21 November 2025 announces that the Code on Wages, Industrial Relations Code, Code on Social Security and Occupational Safety, Health and Working Conditions Code are being made effective from that date. The announcement describes the consolidation of 29 labour laws and changes affecting wages, safety and social protection. It is a government announcement, not the statutory text; application to a particular worker or employer requires checking the relevant code, rules and notifications.
 
