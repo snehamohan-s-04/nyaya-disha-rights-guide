@@ -1,7 +1,7 @@
 import { describe, expect, it } from "vitest";
 import candidateData from "../../.lovable/reviews/legal-update-candidates.json";
-import type { LegalUpdate } from "@/data/legal-updates";
-import { isPublishableLegalUpdate, normalizeLegalUpdateSearch, selectLegalUpdates, validateLegalUpdateSearch } from "@/lib/legal-updates";
+import { curatedLegalUpdates, type LegalUpdate } from "@/data/legal-updates";
+import { getLegalUpdates, isPublishableLegalUpdate, normalizeLegalUpdateSearch, selectLegalUpdates, validateLegalUpdateSearch } from "@/lib/legal-updates";
 
 // Genuine research candidates, approved only in this isolated test fixture.
 // These fixtures never populate the app's curated published data.
@@ -9,7 +9,22 @@ const pending = candidateData as LegalUpdate[];
 const approved: LegalUpdate[] = pending.map((update) => ({ ...update, review: { ...update.review, status: "approved" } }));
 
 describe("curated Legal Updates", () => {
-  it("excludes every candidate awaiting human approval", () => {
+  it("publishes exactly the five owner-authorized candidates without changing their content or review status", () => {
+    expect(curatedLegalUpdates.map(({ ownerAuthorized, ...update }) => update)).toEqual(pending);
+    expect(curatedLegalUpdates.every((update) => update.ownerAuthorized === true)).toBe(true);
+    expect(curatedLegalUpdates.every((update) => update.review.status === "pending")).toBe(true);
+    expect(getLegalUpdates().map((update) => update.id)).toEqual(pending.map((update) => update.id));
+  });
+
+  it("makes all five public records available through Latest and their relevant filters", () => {
+    expect(selectLegalUpdates(curatedLegalUpdates, { filter: "latest" }).total).toBe(5);
+    expect(selectLegalUpdates(curatedLegalUpdates, { filter: "supreme-court" }).items.map((update) => update.id)).toEqual(["supreme-court-digital-access-2025"]);
+    expect(selectLegalUpdates(curatedLegalUpdates, { filter: "karnataka" }).total).toBe(2);
+    expect(selectLegalUpdates(curatedLegalUpdates, { filter: "new-laws" }).items.map((update) => update.id)).toEqual(["four-labour-codes-announcement-2025"]);
+    expect(selectLegalUpdates(curatedLegalUpdates, { filter: "notifications" }).items.map((update) => update.id)).toEqual(["karnataka-fourth-lok-adalat-2026"]);
+  });
+
+  it("excludes every private candidate without review approval or owner authorization", () => {
     expect(pending).toHaveLength(5);
     expect(selectLegalUpdates(pending, {}).total).toBe(0);
     expect(selectLegalUpdates(approved, {}).total).toBe(5);

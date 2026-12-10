@@ -42,7 +42,8 @@ function validDate(value: string): boolean {
 export function isPublishableLegalUpdate(update: LegalUpdate): boolean {
   const languagesComplete = [update.headline, update.summary, update.source.publisher, update.jurisdiction]
     .every((value) => value.en.trim().length > 0 && value.kn.trim().length > 0);
-  return update.review.status === "approved" && languagesComplete && validDate(update.publishedOn)
+  const publicationApproved = update.review.status === "approved" || update.ownerAuthorized === true;
+  return publicationApproved && languagesComplete && validDate(update.publishedOn)
     && validDate(update.review.checkedOn) && /^https:\/\//.test(update.source.url)
     && (update.supportingSources ?? []).every((source) => /^https:\/\//.test(source.url));
 }
