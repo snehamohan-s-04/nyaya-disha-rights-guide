@@ -1,5 +1,7 @@
 # NyayaDisha feature roadmap
 
+- [ ] Build the approved bilingual Combined Legal Aid Navigator with eight custom situation images, shareable visual action maps, verified Section 12 legal-aid guidance, and economical asset generation; preserve all existing features and do not add a backend.
+
 - [x] Build the frontend-only Legal Updates listing with curated bilingual data, search, filters and pagination; verify source checks and preserve existing features. No Cloud, staff tools or discovery jobs. Relevant 37 tests and public-page desktop/mobile checks passed.
 - [x] Move all five existing candidates into the public Preview listing with explicit owner authorization while preserving their pending human-review status, corrected dates/links, bilingual copy, and existing features. Do not publish the live website until the owner checks Preview.
 
