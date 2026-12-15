@@ -3,7 +3,7 @@ import childrenImage from "@/assets/navigator/children-rights-illustration.webp.
 import consumerImage from "@/assets/navigator/consumer-complaints-illustration.webp.asset.json";
 import familyImage from "@/assets/navigator/family-matrimonial-matters-illustration.webp.asset.json";
 import propertyImage from "@/assets/navigator/land-property-disputes-illustration.webp.asset.json";
-import cyberImage from "@/assets/navigator/online-fraud-digital-problems.webp.asset.json";
+import cyberImage from "@/assets/navigator/online-fraud-digital-problems-illustration.webp.asset.json";
 import seniorsImage from "@/assets/navigator/senior-citizens-rights-illustration.webp.asset.json";
 import womenImage from "@/assets/navigator/women-domestic-safety-illustration.webp.asset.json";
 import workplaceImage from "@/assets/navigator/workplace-unpaid-wages-illustration.webp.asset.json";
