@@ -19,6 +19,8 @@ import { Route as LegalHelpRouteImport } from './routes/legal-help'
 import { Route as LegalUpdatesRouteImport } from './routes/legal-updates'
 import { Route as MyCategoriesRouteImport } from './routes/my-categories'
 import { Route as UpcomingEventsRouteImport } from './routes/upcoming-events'
+import { Route as LegalAidNavigatorIndexRouteImport } from './routes/legal-aid-navigator.index'
+import { Route as LegalAidNavigatorSituationIdRouteImport } from './routes/legal-aid-navigator.$situationId'
 import { Route as MyCategoriesIndexRouteImport } from './routes/my-categories.index'
 import { Route as MyCategoriesTopicIdRouteImport } from './routes/my-categories.$topicId'
 import { Route as MyCategoriesCategoryCategoryIdRouteImport } from './routes/my-categories.category.$categoryId'
@@ -74,6 +76,17 @@ const UpcomingEventsRoute = UpcomingEventsRouteImport.update({
   path: '/upcoming-events',
   getParentRoute: () => rootRouteImport,
 } as any)
+const LegalAidNavigatorIndexRoute = LegalAidNavigatorIndexRouteImport.update({
+  id: '/legal-aid-navigator/',
+  path: '/legal-aid-navigator/',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const LegalAidNavigatorSituationIdRoute =
+  LegalAidNavigatorSituationIdRouteImport.update({
+    id: '/legal-aid-navigator/$situationId',
+    path: '/legal-aid-navigator/$situationId',
+    getParentRoute: () => rootRouteImport,
+  } as any)
 const MyCategoriesIndexRoute = MyCategoriesIndexRouteImport.update({
   id: '/',
   path: '/',
@@ -102,7 +115,9 @@ export interface FileRoutesByFullPath {
   '/legal-updates': typeof LegalUpdatesRoute
   '/my-categories': typeof MyCategoriesRouteWithChildren
   '/upcoming-events': typeof UpcomingEventsRoute
+  '/legal-aid-navigator/$situationId': typeof LegalAidNavigatorSituationIdRoute
   '/my-categories/$topicId': typeof MyCategoriesTopicIdRoute
+  '/legal-aid-navigator/': typeof LegalAidNavigatorIndexRoute
   '/my-categories/': typeof MyCategoriesIndexRoute
   '/my-categories/category/$categoryId': typeof MyCategoriesCategoryCategoryIdRoute
 }
@@ -116,7 +131,9 @@ export interface FileRoutesByTo {
   '/legal-help': typeof LegalHelpRoute
   '/legal-updates': typeof LegalUpdatesRoute
   '/upcoming-events': typeof UpcomingEventsRoute
+  '/legal-aid-navigator/$situationId': typeof LegalAidNavigatorSituationIdRoute
   '/my-categories/$topicId': typeof MyCategoriesTopicIdRoute
+  '/legal-aid-navigator': typeof LegalAidNavigatorIndexRoute
   '/my-categories': typeof MyCategoriesIndexRoute
   '/my-categories/category/$categoryId': typeof MyCategoriesCategoryCategoryIdRoute
 }
@@ -132,7 +149,9 @@ export interface FileRoutesById {
   '/legal-updates': typeof LegalUpdatesRoute
   '/my-categories': typeof MyCategoriesRouteWithChildren
   '/upcoming-events': typeof UpcomingEventsRoute
+  '/legal-aid-navigator/$situationId': typeof LegalAidNavigatorSituationIdRoute
   '/my-categories/$topicId': typeof MyCategoriesTopicIdRoute
+  '/legal-aid-navigator/': typeof LegalAidNavigatorIndexRoute
   '/my-categories/': typeof MyCategoriesIndexRoute
   '/my-categories/category/$categoryId': typeof MyCategoriesCategoryCategoryIdRoute
 }
@@ -149,7 +168,9 @@ export interface FileRouteTypes {
     | '/legal-updates'
     | '/my-categories'
     | '/upcoming-events'
+    | '/legal-aid-navigator/$situationId'
     | '/my-categories/$topicId'
+    | '/legal-aid-navigator/'
     | '/my-categories/'
     | '/my-categories/category/$categoryId'
   fileRoutesByTo: FileRoutesByTo
@@ -163,7 +184,9 @@ export interface FileRouteTypes {
     | '/legal-help'
     | '/legal-updates'
     | '/upcoming-events'
+    | '/legal-aid-navigator/$situationId'
     | '/my-categories/$topicId'
+    | '/legal-aid-navigator'
     | '/my-categories'
     | '/my-categories/category/$categoryId'
   id:
@@ -178,7 +201,9 @@ export interface FileRouteTypes {
     | '/legal-updates'
     | '/my-categories'
     | '/upcoming-events'
+    | '/legal-aid-navigator/$situationId'
     | '/my-categories/$topicId'
+    | '/legal-aid-navigator/'
     | '/my-categories/'
     | '/my-categories/category/$categoryId'
   fileRoutesById: FileRoutesById
@@ -194,6 +219,8 @@ export interface RootRouteChildren {
   LegalUpdatesRoute: typeof LegalUpdatesRoute
   MyCategoriesRoute: typeof MyCategoriesRouteWithChildren
   UpcomingEventsRoute: typeof UpcomingEventsRoute
+  LegalAidNavigatorSituationIdRoute: typeof LegalAidNavigatorSituationIdRoute
+  LegalAidNavigatorIndexRoute: typeof LegalAidNavigatorIndexRoute
 }
 
 declare module '@tanstack/react-router' {
@@ -268,6 +295,20 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof UpcomingEventsRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/legal-aid-navigator/': {
+      id: '/legal-aid-navigator/'
+      path: '/legal-aid-navigator'
+      fullPath: '/legal-aid-navigator/'
+      preLoaderRoute: typeof LegalAidNavigatorIndexRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/legal-aid-navigator/$situationId': {
+      id: '/legal-aid-navigator/$situationId'
+      path: '/legal-aid-navigator/$situationId'
+      fullPath: '/legal-aid-navigator/$situationId'
+      preLoaderRoute: typeof LegalAidNavigatorSituationIdRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/my-categories/': {
       id: '/my-categories/'
       path: '/'
@@ -319,6 +360,8 @@ const rootRouteChildren: RootRouteChildren = {
   LegalUpdatesRoute: LegalUpdatesRoute,
   MyCategoriesRoute: MyCategoriesRouteWithChildren,
   UpcomingEventsRoute: UpcomingEventsRoute,
+  LegalAidNavigatorSituationIdRoute: LegalAidNavigatorSituationIdRoute,
+  LegalAidNavigatorIndexRoute: LegalAidNavigatorIndexRoute,
 }
 export const routeTree = rootRouteImport
   ._addFileChildren(rootRouteChildren)
