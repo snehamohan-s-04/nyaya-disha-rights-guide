@@ -1,12 +1,12 @@
 import type { Bilingual } from "@/lib/i18n";
-import childrenImage from "@/assets/navigator/children-rights-illustration.webp.asset.json";
-import consumerImage from "@/assets/navigator/consumer-complaints-illustration.webp.asset.json";
-import familyImage from "@/assets/navigator/family-matrimonial-matters-illustration.webp.asset.json";
-import propertyImage from "@/assets/navigator/land-property-disputes-illustration.webp.asset.json";
-import cyberImage from "@/assets/navigator/online-fraud-digital-problems-illustration.webp.asset.json";
-import seniorsImage from "@/assets/navigator/senior-citizens-rights-illustration.webp.asset.json";
-import womenImage from "@/assets/navigator/women-domestic-safety-illustration.webp.asset.json";
-import workplaceImage from "@/assets/navigator/workplace-unpaid-wages-illustration.webp.asset.json";
+import childrenImage from "@/assets/navigator/children-rights-illustration.svg";
+import consumerImage from "@/assets/navigator/consumer-complaints-illustration.svg";
+import familyImage from "@/assets/navigator/family-matrimonial-matters-illustration.svg";
+import propertyImage from "@/assets/navigator/land-property-disputes-illustration.svg";
+import cyberImage from "@/assets/navigator/online-fraud-digital-problems-illustration.svg";
+import seniorsImage from "@/assets/navigator/senior-citizens-rights-illustration.svg";
+import womenImage from "@/assets/navigator/women-domestic-safety-illustration.svg";
+import workplaceImage from "@/assets/navigator/workplace-unpaid-wages-illustration.svg";
 
 export interface NavigatorSituation {
   id: string;
@@ -105,7 +105,7 @@ export const navigatorSituations: NavigatorSituation[] = [
     id: "women-domestic-safety",
     title: { en: "Women’s rights and domestic safety", kn: "ಮಹಿಳೆಯರ ಹಕ್ಕುಗಳು ಮತ್ತು ಗೃಹ ಸುರಕ್ಷತೆ" },
     description: { en: "Find safety options, protection routes and support for harassment or domestic violence.", kn: "ಕಿರುಕುಳ ಅಥವಾ ಗೃಹ ಹಿಂಸೆಯ ಸಂದರ್ಭದಲ್ಲಿ ಸುರಕ್ಷತಾ ಆಯ್ಕೆಗಳು, ರಕ್ಷಣಾ ಮಾರ್ಗಗಳು ಮತ್ತು ಬೆಂಬಲವನ್ನು ತಿಳಿಯಿರಿ." },
-    image: womenImage.url,
+    image: womenImage,
     imageAlt: { en: "Illustration of a woman reviewing support options with a community counsellor", kn: "ಸಮುದಾಯ ಸಲಹೆಗಾರರೊಂದಿಗೆ ಬೆಂಬಲದ ಆಯ್ಕೆಗಳನ್ನು ಪರಿಶೀಲಿಸುತ್ತಿರುವ ಮಹಿಳೆಯ ಚಿತ್ರಣ" },
     topicIds: ["women", "legalaid"],
     authorities: [
@@ -129,7 +129,7 @@ export const navigatorSituations: NavigatorSituation[] = [
     id: "workplace-unpaid-wages",
     title: { en: "Workplace issues and unpaid wages", kn: "ಕಾರ್ಯಸ್ಥಳದ ಸಮಸ್ಯೆಗಳು ಮತ್ತು ಬಾಕಿ ವೇತನ" },
     description: { en: "Organise pay records, raise the concern and identify the right labour or workplace support.", kn: "ವೇತನ ದಾಖಲೆಗಳನ್ನು ವ್ಯವಸ್ಥಿತಗೊಳಿಸಿ, ಸಮಸ್ಯೆಯನ್ನು ಮುಂದಿಟ್ಟು ಸೂಕ್ತ ಕಾರ್ಮಿಕ ಅಥವಾ ಕಾರ್ಯಸ್ಥಳದ ಬೆಂಬಲವನ್ನು ಗುರುತಿಸಿ." },
-    image: workplaceImage.url,
+    image: workplaceImage,
     imageAlt: { en: "Illustration of workshop employees discussing a wage record with a legal-aid worker", kn: "ಕಾನೂನು ಸಹಾಯ ಸಿಬ್ಬಂದಿಯೊಂದಿಗೆ ವೇತನ ದಾಖಲೆಯನ್ನು ಚರ್ಚಿಸುತ್ತಿರುವ ಕಾರ್ಯಾಗಾರದ ಉದ್ಯೋಗಿಗಳ ಚಿತ್ರಣ" },
     topicIds: ["workplace", "legalaid"],
     authorities: [
@@ -149,7 +149,7 @@ export const navigatorSituations: NavigatorSituation[] = [
     id: "land-property-disputes",
     title: { en: "Land and property disputes", kn: "ಭೂಮಿ ಮತ್ತು ಆಸ್ತಿ ವಿವಾದಗಳು" },
     description: { en: "Bring together ownership, tenancy or inheritance records before choosing a local remedy.", kn: "ಸ್ಥಳೀಯ ಪರಿಹಾರವನ್ನು ಆಯ್ಕೆಮಾಡುವ ಮೊದಲು ಒಡೆತನ, ಬಾಡಿಗೆ ಅಥವಾ ಉತ್ತರಾಧಿಕಾರ ದಾಖಲೆಗಳನ್ನು ಸಂಗ್ರಹಿಸಿ." },
-    image: propertyImage.url,
+    image: propertyImage,
     imageAlt: { en: "Illustration of a farming couple reviewing a property map with a records assistant", kn: "ದಾಖಲೆ ಸಹಾಯಕರೊಂದಿಗೆ ಆಸ್ತಿ ನಕ್ಷೆಯನ್ನು ಪರಿಶೀಲಿಸುತ್ತಿರುವ ರೈತ ದಂಪತಿಗಳ ಚಿತ್ರಣ" },
     topicIds: ["property", "legalaid"],
     authorities: [
@@ -170,7 +170,7 @@ export const navigatorSituations: NavigatorSituation[] = [
     id: "children-rights",
     title: { en: "Children’s rights", kn: "ಮಕ್ಕಳ ಹಕ್ಕುಗಳು" },
     description: { en: "Find child-sensitive protection, education support and safe routes for a trusted adult to seek help.", kn: "ಮಕ್ಕಳಿಗೆ ಸೂಕ್ತ ರಕ್ಷಣೆ, ಶಿಕ್ಷಣ ಬೆಂಬಲ ಮತ್ತು ನಂಬಿಕಸ್ಥ ವಯಸ್ಕರು ಸುರಕ್ಷಿತವಾಗಿ ಸಹಾಯ ಪಡೆಯುವ ಮಾರ್ಗಗಳನ್ನು ತಿಳಿಯಿರಿ." },
-    image: childrenImage.url,
+    image: childrenImage,
     imageAlt: { en: "Illustration of a teacher sharing books with two children in a safe classroom", kn: "ಸುರಕ್ಷಿತ ತರಗತಿಯಲ್ಲಿ ಇಬ್ಬರು ಮಕ್ಕಳೊಂದಿಗೆ ಪುಸ್ತಕಗಳನ್ನು ಹಂಚಿಕೊಳ್ಳುತ್ತಿರುವ ಶಿಕ್ಷಕಿಯ ಚಿತ್ರಣ" },
     topicIds: ["child-safety", "students", "legalaid"],
     authorities: [
@@ -194,7 +194,7 @@ export const navigatorSituations: NavigatorSituation[] = [
     id: "senior-citizens-rights",
     title: { en: "Senior citizens’ rights", kn: "ಹಿರಿಯ ನಾಗರಿಕರ ಹಕ್ಕುಗಳು" },
     description: { en: "Explore maintenance, welfare, property and family-support options with local guidance.", kn: "ಸ್ಥಳೀಯ ಮಾರ್ಗದರ್ಶನದೊಂದಿಗೆ ಪಾಲನೆ, ಕಲ್ಯಾಣ, ಆಸ್ತಿ ಮತ್ತು ಕುಟುಂಬ ಬೆಂಬಲದ ಆಯ್ಕೆಗಳನ್ನು ಅನ್ವೇಷಿಸಿ." },
-    image: seniorsImage.url,
+    image: seniorsImage,
     imageAlt: { en: "Illustration of an older couple organising documents with family and a support worker", kn: "ಕುಟುಂಬ ಮತ್ತು ಬೆಂಬಲ ಸಿಬ್ಬಂದಿಯೊಂದಿಗೆ ದಾಖಲೆಗಳನ್ನು ವ್ಯವಸ್ಥಿತಗೊಳಿಸುತ್ತಿರುವ ಹಿರಿಯ ದಂಪತಿಗಳ ಚಿತ್ರಣ" },
     topicIds: ["senior-support", "property", "legalaid"],
     authorities: [
@@ -218,7 +218,7 @@ export const navigatorSituations: NavigatorSituation[] = [
     id: "consumer-complaints",
     title: { en: "Consumer complaints", kn: "ಗ್ರಾಹಕ ದೂರುಗಳು" },
     description: { en: "Preserve purchase evidence, contact the seller and find the appropriate consumer-support route.", kn: "ಖರೀದಿ ಪುರಾವೆಗಳನ್ನು ಉಳಿಸಿ, ಮಾರಾಟಗಾರರನ್ನು ಸಂಪರ್ಕಿಸಿ ಮತ್ತು ಸೂಕ್ತ ಗ್ರಾಹಕ ಬೆಂಬಲದ ಮಾರ್ಗವನ್ನು ಹುಡುಕಿ." },
-    image: consumerImage.url,
+    image: consumerImage,
     imageAlt: { en: "Illustration of shoppers presenting an appliance and receipt at a consumer support desk", kn: "ಗ್ರಾಹಕ ಬೆಂಬಲ ಕೌಂಟರಿನಲ್ಲಿ ಉಪಕರಣ ಮತ್ತು ರಸೀದಿಯನ್ನು ತೋರಿಸುತ್ತಿರುವ ಗ್ರಾಹಕರ ಚಿತ್ರಣ" },
     topicIds: ["consumer", "legalaid"],
     authorities: [
@@ -239,7 +239,7 @@ export const navigatorSituations: NavigatorSituation[] = [
     id: "family-matrimonial-matters",
     title: { en: "Family and matrimonial matters", kn: "ಕುಟುಂಬ ಮತ್ತು ವೈವಾಹಿಕ ವಿಷಯಗಳು" },
     description: { en: "Understand maintenance, custody, mediation and family-law support without assuming one rule fits everyone.", kn: "ಪಾಲನೆ, ಮಕ್ಕಳ ಪಾಲುದಾರಿಕೆ, ಮಧ್ಯಸ್ಥಿಕೆ ಮತ್ತು ಕುಟುಂಬ ಕಾನೂನು ಬೆಂಬಲವನ್ನು ತಿಳಿಯಿರಿ; ಒಂದೇ ನಿಯಮ ಎಲ್ಲರಿಗೂ ಅನ್ವಯಿಸುತ್ತದೆ ಎಂದು ಊಹಿಸಬೇಡಿ." },
-    image: familyImage.url,
+    image: familyImage,
     imageAlt: { en: "Illustration of two adults attending a calm family mediation meeting", kn: "ಶಾಂತ ಕುಟುಂಬ ಮಧ್ಯಸ್ಥಿಕೆ ಸಭೆಯಲ್ಲಿ ಪಾಲ್ಗೊಂಡಿರುವ ಇಬ್ಬರು ವಯಸ್ಕರ ಚಿತ್ರಣ" },
     topicIds: ["family", "women", "legalaid"],
     authorities: [
@@ -260,7 +260,7 @@ export const navigatorSituations: NavigatorSituation[] = [
     id: "online-fraud-digital-problems",
     title: { en: "Online fraud and other common digital problems", kn: "ಆನ್‌ಲೈನ್ ವಂಚನೆ ಮತ್ತು ಇತರ ಸಾಮಾನ್ಯ ಡಿಜಿಟಲ್ ಸಮಸ್ಯೆಗಳು" },
     description: { en: "Act quickly to report financial fraud, preserve digital evidence and contact the right support.", kn: "ಆರ್ಥಿಕ ವಂಚನೆಯನ್ನು ಬೇಗ ದೂರು ನೀಡಿ, ಡಿಜಿಟಲ್ ಪುರಾವೆಗಳನ್ನು ಉಳಿಸಿ ಮತ್ತು ಸೂಕ್ತ ಬೆಂಬಲವನ್ನು ಸಂಪರ್ಕಿಸಿ." },
-    image: cyberImage.url,
+    image: cyberImage,
     imageAlt: { en: "Illustration of a woman using a protected phone while a helper calls cyber-fraud support", kn: "ಸಹಾಯಕರು ಸೈಬರ್ ವಂಚನೆ ಬೆಂಬಲಕ್ಕೆ ಕರೆ ಮಾಡುತ್ತಿರುವಾಗ ರಕ್ಷಿತ ಫೋನ್ ಬಳಸುತ್ತಿರುವ ಮಹಿಳೆಯ ಚಿತ್ರಣ" },
     topicIds: ["cyber", "consumer", "legalaid"],
     authorities: [

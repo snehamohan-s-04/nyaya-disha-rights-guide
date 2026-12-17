@@ -14,8 +14,7 @@ const links = [
 const additionalLinks = [
   { to: "/my-categories", key: "nav.categories" },
   { to: "/legal-updates", key: "nav.updates" },
-  { to: "/legal-aid-eligibility-checker", key: "nav.eligibility" },
-  { to: "/upcoming-events", key: "nav.events" },
+  { to: "/legal-aid-navigator", key: "nav.navigator" },
   { to: "/bookmarks", key: "nav.bookmarks" },
 ];
 

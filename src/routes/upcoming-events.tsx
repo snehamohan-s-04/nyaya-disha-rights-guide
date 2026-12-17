@@ -1,7 +1,12 @@
-import { createFileRoute } from "@tanstack/react-router";
+import { createFileRoute, notFound } from "@tanstack/react-router";
 import { SectionPlaceholder } from "@/components/section-placeholder";
 
+const UPCOMING_EVENTS_ENABLED = false;
+
 export const Route = createFileRoute("/upcoming-events")({
+  beforeLoad: () => {
+    if (!UPCOMING_EVENTS_ENABLED) throw notFound();
+  },
   head: () => ({
     meta: [
       { title: "Upcoming Events | NyayaDisha" },

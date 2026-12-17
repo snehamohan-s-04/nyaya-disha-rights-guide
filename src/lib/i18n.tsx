@@ -13,6 +13,7 @@ const en: Record<string, string> = {
   "nav.home": "Home",
   "nav.rights": "Know Your Rights",
   "nav.help": "Legal Help",
+  "nav.navigator": "Legal Aid Navigator",
   "nav.faqs": "FAQs",
   "nav.helplines": "Helplines",
   "nav.more": "More",
@@ -180,6 +181,7 @@ const kn: Record<string, string> = {
   "nav.home": "ಮುಖಪುಟ",
   "nav.rights": "ನಿಮ್ಮ ಹಕ್ಕುಗಳು",
   "nav.help": "ಕಾನೂನು ಸಹಾಯ",
+  "nav.navigator": "ಕಾನೂನು ಸಹಾಯ ನ್ಯಾವಿಗೇಟರ್",
   "nav.faqs": "ಪ್ರಶ್ನೋತ್ತರ",
   "nav.helplines": "ಸಹಾಯವಾಣಿಗಳು",
   "nav.more": "ಇನ್ನಷ್ಟು",
@@ -356,18 +358,21 @@ const LanguageContext = createContext<LanguageContextValue | null>(null);
 
 export function LanguageProvider({ children }: { children: ReactNode }) {
   const [lang, setLangState] = useState<Lang>("en");
+  const [languageReady, setLanguageReady] = useState(false);
 
   // Restore the saved language after mount (hydration-safe).
   useEffect(() => {
     const saved = window.localStorage.getItem(STORAGE_KEY);
     if (saved === "kn" || saved === "en") setLangState(saved);
+    setLanguageReady(true);
   }, []);
 
   // Keep <html lang> and the saved preference in sync.
   useEffect(() => {
     document.documentElement.lang = lang === "kn" ? "kn" : "en";
+    if (!languageReady) return;
     window.localStorage.setItem(STORAGE_KEY, lang);
-  }, [lang]);
+  }, [lang, languageReady]);
 
   const setLang = (next: Lang) => setLangState(next);
 
